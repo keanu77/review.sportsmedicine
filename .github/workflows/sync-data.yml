@@ -73,7 +73,8 @@ jobs:
         run: |
           npm run build
           npm run test:smoke -- --workers=2
-          npm audit --audit-level=moderate
+          # Data-only updates use the production audit. PRs and monthly maintenance audit all dependencies.
+          npm audit --omit=dev --audit-level=moderate
       - name: Record monthly public data health
         if: steps.gate.outputs.run == 'true'
         run: node --import tsx scripts/monthly-report.ts >> "$GITHUB_STEP_SUMMARY"

@@ -42,6 +42,17 @@ test('the workflow keeps a daily catch-up opportunity throughout every month', (
   }), 'A daily Taipei schedule must remain active after the second day of the month');
 });
 
+test('only data sync limits the moderate audit gate to production dependencies', () => {
+  const auditCommands = name => {
+    const workflow = readFileSync(new URL(`../../.github/workflows/${name}.yml`, import.meta.url), 'utf8');
+    return workflow.split('\n').map(line => line.trim()).filter(line => line.startsWith('npm audit'));
+  };
+  assert.deepEqual(auditCommands('sync-data'), ['npm audit --omit=dev --audit-level=moderate']);
+  for (const name of ['monthly-maintenance', 'verify']) {
+    assert.deepEqual(auditCommands(name), ['npm audit --audit-level=moderate'], name);
+  }
+});
+
 test('a batch published after the old retry deadline is caught up once and the next month remains eligible', () => {
   const old = index('2026-10-01'), november = index('2026-11-01');
   for (const today of ['2026-11-05', '2026-11-18', '2026-11-30']) {
