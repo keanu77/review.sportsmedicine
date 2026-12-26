@@ -9,7 +9,7 @@
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43058134/",
       "source": "Nat Rev Dis Primers",
-      "tldr": null,
+      "tldr": "糖尿病足潰瘍患者約半數合併周邊動脈疾病，缺血會妨礙傷口癒合，潰瘍癒合後一年內復發率可達 40%。",
       "free": false,
       "freeUrl": null,
       "journal": "Nature reviews. Disease primers",
@@ -22,14 +22,15 @@
       "impactFactor": 76.9,
       "diseases": [
         "糖尿病足"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Force and Power Testing in Anterior Cruciate Ligament Reconstruction Literature: A Scoping Review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43066901/",
       "source": "Sports Med",
-      "tldr": null,
+      "tldr": "前十字韌帶重建後的肌力與功率測試以等速肌力儀最常見，但各研究使用的測試流程和評估指標差異大。",
       "free": false,
       "freeUrl": null,
       "journal": "Sports medicine (Auckland, N.Z.)",
@@ -42,14 +43,15 @@
       "impactFactor": 9.3,
       "diseases": [
         "前十字韌帶損傷"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Curcuma longa (turmeric) or its active ingredients for osteoarthritis",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051256/",
       "source": "Cochrane Database Syst Rev",
-      "tldr": null,
+      "tldr": "低確定性證據顯示，膝骨關節炎患者口服薑黃製劑三個月內，疼痛、功能與生活品質可能與安慰劑組相近，安全性仍不確定。",
       "free": true,
       "freeUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13781522/",
       "journal": "The Cochrane database of systematic reviews",
@@ -63,14 +65,15 @@
       "diseases": [
         "膝骨關節炎",
         "髖關節骨關節炎"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Effects of Exercise Type and Duration on Pain, Function, and Quality of Life in Patients With Knee Osteoarthritis: A Systematic Review With Bayesian Network Meta-Analysis",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42966901/",
       "source": "J Orthop Sports Phys Ther",
-      "tldr": null,
+      "tldr": "膝骨關節炎的網路統合分析顯示，療程在 12 週內的有氧合併阻力訓練，止痛效果估計值最大，但證據確定性低。",
       "free": false,
       "freeUrl": null,
       "journal": "The Journal of orthopaedic and sports physical therapy",
@@ -83,14 +86,15 @@
       "impactFactor": 6,
       "diseases": [
         "膝骨關節炎"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Can Clinicians Predict Which Patients Respond Best to a Specific Treatment? A Systematic Review of Low Back Pain Moderators in Primary Care",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42966898/",
       "source": "J Orthop Sports Phys Ther",
-      "tldr": null,
+      "tldr": "基層醫療中，尚無可靠證據能根據非特異性下背痛患者的個人特徵，預測哪種治療對其效果較好。",
       "free": false,
       "freeUrl": null,
       "journal": "The Journal of orthopaedic and sports physical therapy",
@@ -103,14 +107,15 @@
       "impactFactor": 6,
       "diseases": [
         "下背痛"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "A comparison of the efficacy and safety of direct oral anticoagulants with low molecular weight heparin for venous thromboembolism prophylaxis after total hip arthroplasty : a systematic review and meta-analysis",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42966367/",
       "source": "Bone Joint J",
-      "tldr": null,
+      "tldr": "擇期全髖關節置換術後，與低分子量肝素相比，直接口服抗凝血劑組靜脈血栓栓塞較少、整體出血較多，但限用英國核准藥物與劑量時出血差異不顯著。",
       "free": false,
       "freeUrl": null,
       "journal": "The bone & joint journal",
@@ -123,14 +128,15 @@
       "impactFactor": 4.9,
       "diseases": [
         "全髖關節置換術"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Radiation in Spine Care: A Comprehensive Review of Radiation Sources, Emerging Technology, Cancer Risk, and Radiation Stewardship",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020286/",
       "source": "Spine J",
-      "tldr": null,
+      "tldr": "脊椎照護回顧指出，相同輻射劑量下的致癌風險因年齡與性別而異，作者提出合計術前、術中與術後輻射劑量的做法。",
       "free": false,
       "freeUrl": null,
       "journal": "The spine journal : official journal of the North American Spine Society",
@@ -143,14 +149,15 @@
       "impactFactor": 4.9,
       "diseases": [
         "青少年特發性脊柱側彎"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "The Molecular Basis of Intervertebral Disc Degeneration: An Updated Narrative Literature Review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43020285/",
       "source": "Spine J",
-      "tldr": null,
+      "tldr": "敘事回顧指出，細胞外基質代謝失衡、發炎及細胞老化都與椎間盤退化有關，椎間盤的生化環境仍限制生物療法的應用。",
       "free": false,
       "freeUrl": null,
       "journal": "The spine journal : official journal of the North American Spine Society",
@@ -163,14 +170,15 @@
       "impactFactor": 4.9,
       "diseases": [
         "椎間盤退化"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Capsular Repair During Hip Arthroscopy for Femoroacetabular Impingement Syndrome Improves Revision Rates and Hip Outcome Score Result but Not Overall Patient-Reported Outcomes: A Systematic Review and Meta-analysis of Randomized Clinical Trials",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42995411/",
       "source": "Arthroscopy",
-      "tldr": null,
+      "tldr": "股骨髖臼夾擠症候群患者接受髖關節鏡手術時，縫合關節囊者再次手術較少，但多數患者自評量表得分與未縫合者無顯著差異。",
       "free": false,
       "freeUrl": null,
       "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
@@ -185,14 +193,15 @@
         "股骨髖臼夾擠症候群",
         "髖關節鏡手術",
         "全髖關節置換術"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "The Current Landscape of Fragility Fracture Care in the People's Republic of China",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42789679/",
       "source": "J Bone Joint Surg Am",
-      "tldr": null,
+      "tldr": "中國脆弱性骨折照護回顧指出，患者常合併肌少症，骨科與老年醫學團隊共同照護是髖部脆弱性骨折處置的重要環節。",
       "free": true,
       "freeUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13750814/",
       "journal": "The Journal of bone and joint surgery. American volume",
@@ -205,14 +214,15 @@
       "impactFactor": 4.4,
       "diseases": [
         "全髖關節置換術"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Growth disturbance following anterior cruciate ligament reconstruction with or without lateral extra-articular procedures in skeletally immature patients: A systematic review and meta-analysis",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43076101/",
       "source": "Knee Surg Sports Traumatol Arthrosc",
-      "tldr": null,
+      "tldr": "骨骼尚未成熟者接受前十字韌帶重建時，加做外側關節外手術與否，膝外翻風險無顯著差異，但僅兩項研究可合併分析。",
       "free": false,
       "freeUrl": null,
       "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
@@ -225,14 +235,15 @@
       "impactFactor": 3.3,
       "diseases": [
         "前十字韌帶損傷"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "A narrative review on the translational and clinical application of platelet-rich plasma, bone marrow concentrate and microfragmented adipose tissue for meniscal tears",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43007302/",
       "source": "Knee Surg Sports Traumatol Arthrosc",
-      "tldr": null,
+      "tldr": "半月板撕裂的敘事回顧顯示，目前缺乏一致證據證明高濃度血小板血漿、骨髓抽吸濃縮液或微碎脂肪組織優於標準治療。",
       "free": false,
       "freeUrl": null,
       "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
@@ -245,14 +256,15 @@
       "impactFactor": 3.3,
       "diseases": [
         "半月板撕裂"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "The 2026 ESSKA-ESA formal consensus on partial-thickness posterosuperior rotator cuff tears (Part 2): Treatment strategies, rehabilitation, return to sport and complications",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42766425/",
       "source": "Knee Surg Sports Traumatol Arthrosc",
-      "tldr": null,
+      "tldr": "歐洲共識指出，後上方旋轉肌袖關節面側部分撕裂若採經腱修補，比先轉為全層撕裂再修補更容易出現術後僵硬。",
       "free": false,
       "freeUrl": null,
       "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
@@ -265,14 +277,15 @@
       "impactFactor": 3.3,
       "diseases": [
         "旋轉肌袖撕裂"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Defining the terminology of hip and groin pain in 2026: A scoping review of consensus statements",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43024645/",
       "source": "Knee Surg Sports Traumatol Arthrosc",
-      "tldr": null,
+      "tldr": "九份共識文件對活躍青壯年髖關節相關疼痛的命名與分類較一致，對鼠蹊部疼痛的用語及分類則分歧較大。",
       "free": false,
       "freeUrl": null,
       "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
@@ -285,14 +298,15 @@
       "impactFactor": 3.3,
       "diseases": [
         "股骨髖臼夾擠症候群"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Prevalence, progression and factors associated with contralateral rotator cuff tears in patients treated for unilateral symptomatic non-traumatic rotator cuff tears: A scoping review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43064012/",
       "source": "J Shoulder Elbow Surg",
-      "tldr": null,
+      "tldr": "單側有症狀的非外傷性旋轉肌袖撕裂患者中，對側撕裂盛行率為 8.7% 至 67.3%，撕裂擴大不一定伴隨疼痛。",
       "free": false,
       "freeUrl": null,
       "journal": "Journal of shoulder and elbow surgery",
@@ -306,14 +320,15 @@
       "diseases": [
         "旋轉肌袖撕裂",
         "肩痛"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Platelet-Rich Plasma versus Corticosteroid Injections for Subacromial Impingement Syndrome: Systematic Review and Meta-analysis",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42988205/",
       "source": "J Shoulder Elbow Surg",
-      "tldr": null,
+      "tldr": "肩峰下夾擠症候群患者接受高濃度血小板血漿或類固醇注射後，短期與中期疼痛分數無顯著差異，但研究間異質性高。",
       "free": false,
       "freeUrl": null,
       "journal": "Journal of shoulder and elbow surgery",
@@ -326,14 +341,15 @@
       "impactFactor": 2.7,
       "diseases": [
         "肩痛"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Prevalence and Characteristics of Asymptomatic Findings on Shoulder Magnetic Resonance Imaging (MRI): A Systematic Review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110193/",
       "source": "J Shoulder Elbow Surg",
-      "tldr": null,
+      "tldr": "系統性回顧發現，無症狀肩膀的磁振造影也可見盂唇撕裂（25.9%）及旋轉肌袖撕裂（11%），各研究盛行率差異大。",
       "free": false,
       "freeUrl": null,
       "journal": "Journal of shoulder and elbow surgery",
@@ -346,14 +362,15 @@
       "impactFactor": 2.7,
       "diseases": [
         "肩關節骨關節炎"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Factors Associated with Functional Improvement After Reverse Shoulder Arthroplasty: A Comprehensive Systematic Review and Meta-analysis",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42988204/",
       "source": "J Shoulder Elbow Surg",
-      "tldr": null,
+      "tldr": "反式全肩關節置換術後，曾接受肩部手術者的功能改善幅度較小，肱骨端採骨水泥固定者的 Constant 評分改善幅度較大。",
       "free": false,
       "freeUrl": null,
       "journal": "Journal of shoulder and elbow surgery",
@@ -366,14 +383,15 @@
       "impactFactor": 2.7,
       "diseases": [
         "反式全肩關節置換術"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Prognostic factors and prognostic models for recovery and treatment response in patients with painful cervical radiculopathy: a systematic review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43073357/",
       "source": "Eur Spine J",
-      "tldr": null,
+      "tldr": "針對伴隨疼痛的頸椎神經根病變，系統性回顧找出五個預測恢復或治療反應的模型，均未經外部驗證。",
       "free": false,
       "freeUrl": null,
       "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
@@ -386,14 +404,15 @@
       "impactFactor": 2.6,
       "diseases": [
         "頸椎神經根病變"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Scoliosis and kyphosis management: current strategies and a proposed closed-loop intelligent wearable system",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43108119/",
       "source": "Eur Spine J",
-      "tldr": null,
+      "tldr": "針對脊椎側彎與後凸，敘事回顧提出以即時感測回饋協調背架與神經肌肉電刺激的構想，尚待臨床前及臨床驗證。",
       "free": false,
       "freeUrl": null,
       "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
@@ -406,14 +425,15 @@
       "impactFactor": 2.6,
       "diseases": [
         "青少年特發性脊柱側彎"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "MRI-assessed paravertebral lumbar muscles and perceived disability in chronic low back pain: a scoping review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43073358/",
       "source": "Eur Spine J",
-      "tldr": null,
+      "tldr": "慢性非特異性下背痛患者的磁振造影研究中，腰椎旁肌肉脂肪含量及橫截面積與自評失能程度的關聯不一致。",
       "free": false,
       "freeUrl": null,
       "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
@@ -426,14 +446,15 @@
       "impactFactor": 2.6,
       "diseases": [
         "下背痛"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "The clinical use and applicability of magnetic resonance spectroscopy of the discovertebral segment: a scoping review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42970112/",
       "source": "Eur Spine J",
-      "tldr": null,
+      "tldr": "磁振頻譜分析可非侵入性評估椎間盤與鄰近椎體的生化指標，但研究少且方法不一，對下背痛的臨床意義仍不明確。",
       "free": false,
       "freeUrl": null,
       "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
@@ -446,14 +467,15 @@
       "impactFactor": 2.6,
       "diseases": [
         "下背痛"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Inflammation-lipid interactions during intervertebral disc degeneration",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42965671/",
       "source": "Eur Spine J",
-      "tldr": null,
+      "tldr": "椎間盤退化研究顯示，脂質異常可能引發發炎反應，但證據多來自細胞與動物實驗，尚無法確立人體中的因果關係。",
       "free": false,
       "freeUrl": null,
       "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
@@ -466,14 +488,15 @@
       "impactFactor": 2.6,
       "diseases": [
         "椎間盤退化"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Paraspinal muscle radiomics from MRI alone or combined with CT for predicting outcomes after degenerative lumbar spine surgery: a scoping review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43037685/",
       "source": "Eur Spine J",
-      "tldr": null,
+      "tldr": "以脊椎旁肌肉影像組學預測腰椎退化性疾病術後結果的六項回溯性研究中，僅兩項經外部驗證，額外預測價值仍不明確。",
       "free": false,
       "freeUrl": null,
       "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
@@ -486,14 +509,15 @@
       "impactFactor": 2.6,
       "diseases": [
         "腰椎退化性疾病"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Sex Does Not Influence Graft Failure or Functional Recovery After Anterior Cruciate Ligament Reconstruction: A Systematic Review and Meta-Analysis",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43048608/",
       "source": "Orthop J Sports Med",
-      "tldr": null,
+      "tldr": "統合分析顯示，前十字韌帶重建後，男女的移植物失敗率和重返運動率均無顯著差異，膝關節功能恢復也相近。",
       "free": true,
       "freeUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13775940/",
       "journal": "Orthopaedic journal of sports medicine",
@@ -506,14 +530,15 @@
       "impactFactor": 2.4,
       "diseases": [
         "前十字韌帶損傷"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Controversies in PCL Reconstruction: Why Does PCL Reconstruction Still Underperform? Failure Mechanisms, Residual Laxity, and a Risk Management Framework: A Current Concepts Review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43048152/",
       "source": "Orthop J Sports Med",
-      "tldr": null,
+      "tldr": "後十字韌帶重建的敘事回顧指出，膝後外側角功能不全未處理、脛骨後傾角偏小及復健時的移植物負荷都可能影響術後穩定性。",
       "free": true,
       "freeUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13775200/",
       "journal": "Orthopaedic journal of sports medicine",
@@ -527,14 +552,15 @@
       "diseases": [
         "前十字韌帶損傷",
         "後十字韌帶損傷"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "The Application of Machine Learning in Sports Medicine: A Scoping Review",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43048126/",
       "source": "Orthop J Sports Med",
-      "tldr": null,
+      "tldr": "運動醫學的機器學習研究多聚焦於前十字韌帶重建與髖關節鏡手術，模型常缺乏外部驗證，臨床價值仍待確認。",
       "free": true,
       "freeUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13775244/",
       "journal": "Orthopaedic journal of sports medicine",
@@ -548,14 +574,15 @@
       "diseases": [
         "前十字韌帶損傷",
         "髖關節鏡手術"
-      ]
+      ],
+      "tldrSource": "local-llm"
     },
     {
       "title": "Surgical Reconstruction of the Lateral Patellofemoral Restraint Complex for Medial Patellar Instability: A Systematic Review of Techniques and Clinical Outcomes",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/43036448/",
       "source": "Orthop J Sports Med",
-      "tldr": null,
+      "tldr": "部分髕骨內側不穩定患者在重建髕股關節外側穩定結構後功能改善，但研究樣本小且多缺乏對照，難以比較術式或確定療效。",
       "free": true,
       "freeUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13769823/",
       "journal": "Orthopaedic journal of sports medicine",
@@ -568,7 +595,10 @@
       "impactFactor": 2.4,
       "diseases": [
         "髕骨不穩定"
-      ]
+      ],
+      "tldrSource": "local-llm"
     }
-  ]
+  ],
+  "summarizedAt": "2026-12-26",
+  "summaryModel": "qwen3.8:27b-mlx"
 }
