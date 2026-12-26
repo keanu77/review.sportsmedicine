@@ -14,6 +14,8 @@ To catch up immediately after inspecting a failed run, dispatch the workflow on 
 
 [Monthly website maintenance](../.github/workflows/monthly-maintenance.yml) runs on day 2 at 03:00 Asia/Taipei. It tests compatible dependency changes and records a separate maintenance report. Check the actual workflow and [dated maintenance reports](maintenance/) before interpreting a scheduled outcome. A configured schedule alone is not evidence of a successful run.
 
+Data sync blocks publication on moderate or higher findings in production dependencies (`npm audit --omit=dev --audit-level=moderate`). It still installs the build tools and runs the application and browser tests. [Application verification](../.github/workflows/verify.yml) on pull requests and pushes to `main`, and monthly maintenance, audit the full dependency tree at the same threshold.
+
 To produce the new-items comparison, keep the previous snapshot before replacing the index:
 
 ```sh
