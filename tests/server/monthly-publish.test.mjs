@@ -91,6 +91,158 @@ test('registry tarballs must match package location, name and version', () => {
   assert.doesNotThrow(() => checkLock(encoded));
 });
 
+test('bundled dependencies omit registry tarballs only inside a verified bundler subtree', () => {
+  const digest = 'sha512-' + Buffer.alloc(64).toString('base64');
+  const validBundledLock = () => {
+    const next = structuredClone(lock);
+    next.packages['node_modules/host'] = {
+      version: '1.2.3',
+      resolved: 'https://registry.npmjs.org/host/-/host-1.2.3.tgz',
+      integrity: digest,
+      bundleDependencies: ['@scope/bundled'],
+      dependencies: { '@scope/bundled': '^1.0.0' },
+    };
+    next.packages['node_modules/host/node_modules/@scope/bundled'] = {
+      version: '1.0.0',
+      inBundle: true,
+      license: 'MIT',
+      dependencies: { 'hoisted-sub': '^1.0.0', 'nested-sub': '^2.0.0', 'registry-sub': '^1.0.0' },
+    };
+    next.packages['node_modules/host/node_modules/hoisted-sub'] = {
+      version: '1.0.0',
+      inBundle: true,
+    };
+    next.packages['node_modules/host/node_modules/transitive-hoisted'] = {
+      version: '1.0.0',
+      inBundle: true,
+    };
+    next.packages['node_modules/host/node_modules/@scope/bundled/node_modules/nested-sub'] = {
+      version: '2.0.0',
+      inBundle: true,
+      dependencies: { 'nested-dep': '^1.0.0', 'transitive-hoisted': '^1.0.0' },
+      bundleDependencies: ['deep-bundled'],
+    };
+    next.packages['node_modules/host/node_modules/@scope/bundled/node_modules/nested-sub/node_modules/nested-dep'] = {
+      version: '1.0.0',
+      inBundle: true,
+    };
+    next.packages['node_modules/host/node_modules/@scope/bundled/node_modules/nested-sub/node_modules/deep-bundled'] = {
+      version: '1.0.0',
+      inBundle: true,
+    };
+    next.packages['node_modules/host/node_modules/@scope/bundled/node_modules/registry-sub'] = {
+      version: '1.0.0',
+      resolved: 'https://registry.npmjs.org/registry-sub/-/registry-sub-1.0.0.tgz',
+      integrity: digest,
+      bundleDependencies: ['sub-bundled'],
+    };
+    next.packages['node_modules/host/node_modules/@scope/bundled/node_modules/registry-sub/node_modules/sub-bundled'] = {
+      version: '1.0.0',
+      inBundle: true,
+    };
+    return next;
+  };
+
+  assert.doesNotThrow(() => checkLock(validBundledLock(), pkg));
+  const reordered = validBundledLock();
+  reordered.packages = Object.fromEntries(Object.entries(reordered.packages).reverse());
+  assert.doesNotThrow(() => checkLock(reordered, pkg));
+
+  for (const [label, edit] of [
+    ['top-level forged inBundle', l => {
+      l.packages['node_modules/react'] = { version: '18.3.1', inBundle: true };
+    }],
+    ['extra top-level forged inBundle', l => {
+      l.packages['node_modules/forged'] = { version: '1.0.0', inBundle: true };
+    }],
+    ['missing bundleDependencies on parent', l => {
+      delete l.packages['node_modules/host'].bundleDependencies;
+    }],
+    ['empty bundleDependencies on parent', l => {
+      l.packages['node_modules/host'].bundleDependencies = [];
+    }],
+    ['undeclared sibling inBundle under bundler', l => {
+      l.packages['node_modules/host/node_modules/undeclared'] = { version: '1.0.0', inBundle: true };
+    }],
+    ['undeclared nested inBundle under bundled child', l => {
+      l.packages['node_modules/host/node_modules/@scope/bundled/node_modules/undeclared'] = { version: '1.0.0', inBundle: true };
+    }],
+    ['unbundled registry child cannot pass parent bundle trust to undeclared children', l => {
+      l.packages['node_modules/host/node_modules/@scope/bundled/node_modules/registry-sub/node_modules/sneaky'] = { version: '1.0.0', inBundle: true };
+    }],
+    ['nested bundler dependency cannot escape above its own bundler boundary', l => {
+      l.packages['node_modules/host/node_modules/@scope/bundled/node_modules/registry-sub/node_modules/sub-bundled'].dependencies = { escaped: '^1.0.0' };
+      l.packages['node_modules/react/node_modules/escaped'] = { version: '1.0.0', inBundle: true };
+    }],
+    ['inBundle entry with integrity but missing resolved', l => {
+      l.packages['node_modules/host/node_modules/hoisted-sub'].integrity = digest;
+    }],
+    ['shadowed registry dependency prevents fake hoisted inBundle of same name', l => {
+      l.packages['node_modules/host/node_modules/registry-sub'] = { version: '1.0.0', inBundle: true };
+    }],
+    ['inBundle false', l => {
+      l.packages['node_modules/host/node_modules/hoisted-sub'].inBundle = false;
+    }],
+    ['inBundle false even with resolved and integrity', l => {
+      l.packages['node_modules/react'].inBundle = false;
+    }],
+    ['inBundle string true', l => {
+      l.packages['node_modules/host/node_modules/hoisted-sub'].inBundle = 'true';
+    }],
+    ['inBundle number 1', l => {
+      l.packages['node_modules/host/node_modules/hoisted-sub'].inBundle = 1;
+    }],
+    ['inBundle null', l => {
+      l.packages['node_modules/host/node_modules/hoisted-sub'].inBundle = null;
+    }],
+    ['bundler missing resolved', l => {
+      delete l.packages['node_modules/host'].resolved;
+    }],
+    ['bundler non-registry resolved', l => {
+      l.packages['node_modules/host'].resolved = 'https://evil.example/host/-/host-1.2.3.tgz';
+    }],
+    ['bundler missing integrity', l => {
+      delete l.packages['node_modules/host'].integrity;
+    }],
+    ['bundler weak integrity', l => {
+      l.packages['node_modules/host'].integrity = 'sha256-' + Buffer.alloc(32).toString('base64');
+    }],
+    ['unverified nested parent forging inBundle and bundleDependencies', l => {
+      l.packages['node_modules/react/node_modules/unverified'] = { version: '1.0.0', inBundle: true, bundleDependencies: ['leaf'] };
+      l.packages['node_modules/react/node_modules/unverified/node_modules/leaf'] = { version: '1.0.0', inBundle: true };
+    }],
+    ['missing bundler parent entry', l => {
+      delete l.packages['node_modules/host'];
+    }],
+    ['top-level normal package missing integrity', l => {
+      delete l.packages['node_modules/react'].integrity;
+    }],
+    ['top-level normal package missing resolved', l => {
+      delete l.packages['node_modules/react'].resolved;
+    }],
+    ['nested normal package inside bundler subtree missing integrity', l => {
+      delete l.packages['node_modules/host/node_modules/@scope/bundled'].inBundle;
+      l.packages['node_modules/host/node_modules/@scope/bundled'].resolved = 'https://registry.npmjs.org/@scope/bundled/-/bundled-1.0.0.tgz';
+    }],
+    ['nested normal package inside bundler subtree missing resolved', l => {
+      delete l.packages['node_modules/host/node_modules/@scope/bundled'].inBundle;
+      l.packages['node_modules/host/node_modules/@scope/bundled'].integrity = digest;
+    }],
+    ['inBundle entry smuggling attacker resolved URL', l => {
+      l.packages['node_modules/host/node_modules/hoisted-sub'].resolved = 'https://evil.example/hoisted-sub-1.0.0.tgz';
+    }],
+    ['inBundle entry smuggling lifecycle script', l => {
+      l.packages['node_modules/host/node_modules/hoisted-sub'].scripts = { postinstall: 'echo bad' };
+    }],
+    ['inBundle entry smuggling bin traversal', l => {
+      l.packages['node_modules/host/node_modules/hoisted-sub'].bin = { sub: '../../scripts/monthly-bundle.mjs' };
+    }],
+  ]) {
+    const next = validBundledLock(); edit(next);
+    assert.throws(() => checkLock(next, pkg), undefined, label);
+  }
+});
+
 test('all declared direct dependencies must remain present within their compatible caret ranges', () => {
   for (const [label, edit] of [
     ['empty graph', l => { l.packages = { '': l.packages[''] }; }],

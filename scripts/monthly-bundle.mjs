@@ -69,20 +69,25 @@ function validateLock(lock, pkg) {
   const rootKeys = ['name', 'version', 'dependencies', 'devDependencies', 'optionalDependencies', 'engines', 'license'];
   keys(root, rootKeys);
   for (const key of rootKeys) if (!isDeepStrictEqual(root[key], pkg[key])) fail();
-  const allowed = ['name', 'version', 'resolved', 'integrity', 'dependencies', 'optionalDependencies', 'peerDependencies',
+  const allowed = ['name', 'version', 'resolved', 'integrity', 'inBundle', 'dependencies', 'optionalDependencies', 'peerDependencies',
     'peerDependenciesMeta', 'bundleDependencies', 'engines', 'dev', 'optional', 'devOptional', 'peer', 'license', 'funding', 'cpu', 'os', 'libc', 'bin', 'hasInstallScript'];
+  const pathFor = parts => parts.map(part => `node_modules/${part}`).join('/');
+  const parsed = new Map();
   for (const [location, item] of Object.entries(lock.packages)) {
     if (!location) continue;
     const names = location.split(/(?:^|\/)node_modules\//);
     if (names.shift() !== '' || !names.length || names.some(name => !packageName.test(name))) fail();
     keys(item, allowed); version(item.version);
-    const name = names.at(-1), basename = name.split('/').at(-1);
+    const name = names.at(-1), basename = name.split('/').at(-1), bundled = Object.hasOwn(item, 'inBundle');
     if (Object.hasOwn(item, 'name') && item.name !== name) fail();
-    if (typeof item.integrity !== 'string' || !/^sha512-[A-Za-z0-9+/]{86}==$/.test(item.integrity)) fail();
-    text(item.resolved);
-    const url = new URL(item.resolved), expected = `https://registry.npmjs.org/${name}/-/${basename}-${item.version}.tgz`;
-    if (url.origin !== 'https://registry.npmjs.org' || url.username || url.password || url.search || url.hash
-      || decodeURIComponent(item.resolved) !== expected) fail();
+    if (bundled && (item.inBundle !== true || names.length < 2)) fail();
+    if (!bundled || Object.hasOwn(item, 'integrity') || Object.hasOwn(item, 'resolved')) {
+      if (typeof item.integrity !== 'string' || !/^sha512-[A-Za-z0-9+/]{86}==$/.test(item.integrity)) fail();
+      text(item.resolved);
+      const url = new URL(item.resolved), expected = `https://registry.npmjs.org/${name}/-/${basename}-${item.version}.tgz`;
+      if (url.origin !== 'https://registry.npmjs.org' || url.username || url.password || url.search || url.hash
+        || decodeURIComponent(item.resolved) !== expected) fail();
+    }
     for (const key of ['dependencies', 'optionalDependencies', 'peerDependencies']) if (Object.hasOwn(item, key)) dependencyMap(item[key]);
     if (Object.hasOwn(item, 'bundleDependencies')) {
       if (!Array.isArray(item.bundleDependencies) || item.bundleDependencies.some(name => typeof name !== 'string' || !packageName.test(name) || ['__proto__', 'prototype', 'constructor'].includes(name))) fail();
@@ -104,7 +109,39 @@ function validateLock(lock, pkg) {
       }
     }
     if (Object.hasOwn(item, 'bin')) bins(item.bin);
+    parsed.set(location, { names, name, item, bundled });
   }
+  const bundlerOf = new Map();
+  for (const [location, { names, name, bundled }] of parsed) {
+    if (!bundled) continue;
+    const parentLoc = pathFor(names.slice(0, -1)), parent = parsed.get(parentLoc);
+    if (parent && !parent.bundled && Array.isArray(parent.item.bundleDependencies) && parent.item.bundleDependencies.includes(name)) {
+      bundlerOf.set(location, parentLoc);
+    }
+  }
+  for (let changed = true; changed;) {
+    changed = false;
+    for (const [locM, bundlerLoc] of bundlerOf) {
+      const { names: namesM, item: itemM } = parsed.get(locM), bundlerDepth = parsed.get(bundlerLoc).names.length;
+      if (Array.isArray(itemM.bundleDependencies)) {
+        for (const dep of itemM.bundleDependencies) {
+          const childLoc = pathFor([...namesM, dep]);
+          if (parsed.get(childLoc)?.bundled && !bundlerOf.has(childLoc)) { bundlerOf.set(childLoc, bundlerLoc); changed = true; }
+        }
+      }
+      const deps = new Set(['dependencies', 'optionalDependencies', 'peerDependencies']
+        .flatMap(key => Object.hasOwn(itemM, key) ? Object.keys(itemM[key]) : []));
+      for (const dep of deps) {
+        for (let level = namesM.length; level >= bundlerDepth; level--) {
+          const candidateLoc = pathFor([...namesM.slice(0, level), dep]), candidate = parsed.get(candidateLoc);
+          if (!candidate) continue;
+          if (candidate.bundled && !bundlerOf.has(candidateLoc)) { bundlerOf.set(candidateLoc, bundlerLoc); changed = true; }
+          break;
+        }
+      }
+    }
+  }
+  for (const [location, { bundled }] of parsed) if (bundled && !bundlerOf.has(location)) fail();
   for (const group of ['dependencies', 'devDependencies', 'optionalDependencies']) {
     if (!pkg[group]) continue;
     dependencyMap(pkg[group]);
