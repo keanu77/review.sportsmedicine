@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T12:56:01.573Z",
+  "generatedAt": "2027-01-01T12:54:09.431Z",
   "records": [
     {
       "title": "Return-to-Play Criteria Following Lower Limb Muscle Injuries in Soccer: A Systematic Review with Evidence Synthesis.",
@@ -38692,6 +38692,1150 @@
         "verifiedAt": "2026-12-26T12:54:13.723Z",
         "excerptOnly": true
       }
+    },
+    {
+      "title": "Ramp Lesions Increase Anterior Tibial Translation and Internal Rotation in Anterior Cruciate Ligament-Deficient Knees: A Systematic Review and Meta-analysis of Biomechanical Studies.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-25",
+      "doi": "10.1002/arj.70881",
+      "pmid": "43242243",
+      "pmcid": null,
+      "authors": [
+        "Moews LD",
+        "Kerzner B",
+        "Thamrongskulsiri N",
+        "Morgan JT",
+        "Ackermann J",
+        "Verma NN",
+        "Chahla J"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43242243",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43242243",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To systematically review and meta-analyze cadaveric biomechanical studies comparing knee kinematics in anterior cruciate ligament (ACL)-deficient versus ACL-deficient knees with concomitant medial meniscal ramp…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43242243",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Low graft rerupture and revision rates at mid- to long-term follow-up after combined anterior cruciate ligament reconstruction and lateral extra-articular tenodesis in athletes: A systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-23",
+      "doi": "10.1002/ksa.70770",
+      "pmid": "43230929",
+      "pmcid": null,
+      "authors": [
+        "Ade-Conde M",
+        "Kamel L",
+        "Khandor A",
+        "Sritharan P",
+        "Hali K",
+        "Macciacchera M",
+        "Daud A",
+        "Abouali J"
+      ],
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43230929",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43230929",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To evaluate mid- to long-term clinical outcomes and sport participation after primary anterior cruciate ligament reconstruction (ACLR) with lateral extra-articular tenodesis (LET) in athletic…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43230929",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Psychological Factors and Return to Sport After Primary Anterior Cruciate Ligament Reconstruction: A Systematic Review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-23",
+      "doi": "10.1177/19417381261510621",
+      "pmid": "43230508",
+      "pmcid": null,
+      "authors": [
+        "Wang O",
+        "Alam A",
+        "Dagher D",
+        "Hantouly A",
+        "Khan M"
+      ],
+      "journal": "Sports health",
+      "volume": null,
+      "issue": null,
+      "pages": "19417381261510621",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43230508",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43230508",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Context Psychological factors may be associated with return to sport (RTS) after anterior cruciate ligament (ACL) reconstruction, yet findings remain inconsistent across studies. Objective To…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43230508",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Lateral extra-articular procedures are associated with lower study-defined failure rates and postoperative laxity after revision anterior cruciate ligament reconstruction: A systematic review with pairwise and exploratory network meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-17",
+      "doi": "10.1002/ksa.70750",
+      "pmid": "43202803",
+      "pmcid": null,
+      "authors": [
+        "Jancevski T",
+        "Bałoniak A",
+        "Martins EC",
+        "Mora L",
+        "Bichay P",
+        "Attal RE",
+        "Klasan A"
+      ],
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43202803",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43202803",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose Revision anterior cruciate ligament reconstruction (ACLR) is associated with persistent knee laxity and inferior outcomes. Although lateral extra-articular procedures (LEAPs) improve outcomes after primary…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43202803",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Return to Sport After Anterior Cruciate Ligament Reconstruction: Evolving Evidence on Criteria, Timing, and Risk Management.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-15",
+      "doi": "10.1177/19417381261508294",
+      "pmid": "43194549",
+      "pmcid": "PMC13877527",
+      "authors": [
+        "Braithwaite JP",
+        "Freiberger C",
+        "Rizzo M",
+        "Ripic Z",
+        "Letter M",
+        "Baraga MG",
+        "Kaplan L"
+      ],
+      "journal": "Sports health",
+      "volume": null,
+      "issue": null,
+      "pages": "19417381261508294",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43194549",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC13877527",
+        "pdfUrl": "https://europepmc.org/articles/PMC13877527?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/43194549",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "license": "cc by",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Context Return to sport (RTS) after anterior cruciate ligament (ACL) reconstruction (ACLR) remains a complex clinical decision. Although historically guided by time-based criteria, contemporary evidence supports a multidimensional approach incorporating biological healing, physical performance, movement quality, psychological readiness, and sport-specific demands. Evidence acquisition A targeted narrative synthesis of the orthopaedic, sports medicine, and rehabilitation literature was performed using MEDLINE, Embase, SPORTDiscus, and Cochrane CENTRAL from inception to April 2026. Emphasis was placed on systematic reviews, meta-analyses, prospective cohort studies, randomized trials, and consensus statements addressing RTS outcomes, reinjury risk, timing, strength and hop testing, limb symmetry, movement quality, psychological readiness, biological healing, and high-risk populations. Study design Narrative review. Level of evidence Level 5. Results RTS outcomes after ACLR vary substantially by endpoint, with higher rates of return to any sport than return to preinjury level or competitive sport. Young athletes, female athletes, and athletes returning to high-demand pivoting sports remain at increased risk for graft rupture and contralateral ACL injury. Evidence supports caution with early RTS, particularly before 9 months in high-risk populations; however, time alone is an incomplete surrogate for biological, functional, psychological, and sport-specific readiness. Strength symmetry, hop testing, and limb symmetry indices provide useful objective information but predict reinjury inconsistently when used in isolation. Psychological readiness, including fear of reinjury, is associated strongly with RTS outcomes, although proposed thresholds should be interpreted as cohort-derived benchmarks rather than universal clearance criteria. Current evidence supports multidomain RTS frameworks that integrate biological healing, physical performance, movement quality, psychological readiness, contextual risk factors, and graded sport-specific exposure. Conclusion Safe RTS after ACLR should be framed as a risk-managed progression rather than a calendar-defined milestone. A staged, multidomain framework progressing from return to participation, to RTS, to return to performance may improve risk stratification, shared decision-making, and individualized sport reintegration.Strength-of-Recommendation Taxonomy (SORT):B.",
+        "sections": [
+          {
+            "label": "Context",
+            "text": "Return to sport (RTS) after anterior cruciate ligament (ACL) reconstruction (ACLR) remains a complex clinical decision. Although historically guided by time-based criteria, contemporary evidence supports a multidimensional approach incorporating biological healing, physical performance, movement quality, psychological readiness, and sport-specific demands."
+          },
+          {
+            "label": "Evidence acquisition",
+            "text": "A targeted narrative synthesis of the orthopaedic, sports medicine, and rehabilitation literature was performed using MEDLINE, Embase, SPORTDiscus, and Cochrane CENTRAL from inception to April 2026. Emphasis was placed on systematic reviews, meta-analyses, prospective cohort studies, randomized trials, and consensus statements addressing RTS outcomes, reinjury risk, timing, strength and hop testing, limb symmetry, movement quality, psychological readiness, biological healing, and high-risk populations."
+          },
+          {
+            "label": "Study design",
+            "text": "Narrative review."
+          },
+          {
+            "label": "Level of evidence",
+            "text": "Level 5."
+          },
+          {
+            "label": "Results",
+            "text": "RTS outcomes after ACLR vary substantially by endpoint, with higher rates of return to any sport than return to preinjury level or competitive sport. Young athletes, female athletes, and athletes returning to high-demand pivoting sports remain at increased risk for graft rupture and contralateral ACL injury. Evidence supports caution with early RTS, particularly before 9 months in high-risk populations; however, time alone is an incomplete surrogate for biological, functional, psychological, and sport-specific readiness. Strength symmetry, hop testing, and limb symmetry indices provide useful objective information but predict reinjury inconsistently when used in isolation. Psychological readiness, including fear of reinjury, is associated strongly with RTS outcomes, although proposed thresholds should be interpreted as cohort-derived benchmarks rather than universal clearance criteria. Current evidence supports multidomain RTS frameworks that integrate biological healing, physical performance, movement quality, psychological readiness, contextual risk factors, and graded sport-specific exposure."
+          },
+          {
+            "label": "Conclusion",
+            "text": "Safe RTS after ACLR should be framed as a risk-managed progression rather than a calendar-defined milestone. A staged, multidomain framework progressing from return to participation, to RTS, to return to performance may improve risk stratification, shared decision-making, and individualized sport reintegration.Strength-of-Recommendation Taxonomy (SORT):B."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43194549",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "The Use of Unloader Bracing in the Management of Knee Osteoarthritis: A Modified Delphi Consensus Study.",
+      "year": 2027,
+      "firstPublicationDate": "2026-09-29",
+      "doi": "10.1002/arj.70579",
+      "pmid": "42809374",
+      "pmcid": null,
+      "authors": [
+        "Super JT",
+        "Tollefson LV",
+        "Murray IR",
+        "Chahla J",
+        "Geeslin AG",
+        "Johnson DL",
+        "Stevenson CM",
+        "LaPrade RF",
+        "\nReykjavik Bracing Consensus Study Group"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": "43",
+      "issue": "1",
+      "pages": "283-295",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42809374",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/42809374",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To develop international expert consensus on the role of unloader bracing in the management of tibiofemoral osteoarthritis (OA) by addressing indications, contraindications, clinical evaluation,…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42809374",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "In vivo tibiofemoral kinematics after total knee arthroplasty across implant philosophies: A systematic review of model-based radiostereometric analysis and radiographic three-dimensional-to-two-dimensional model-tracking studies.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-30",
+      "doi": "10.1002/ksa.70782",
+      "pmid": "43258085",
+      "pmcid": null,
+      "authors": [
+        "Gkekas NK",
+        "Komnos G",
+        "Koutalos A",
+        "Metaxiotis N",
+        "Varitimidis S",
+        "Hantes M",
+        "Karachalios T"
+      ],
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43258085",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43258085",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose High-accuracy imaging permits detailed evaluation of tibiofemoral motion, but evidence is fragmented across implants and tasks. This review synthesized comparative in vivo anteroposterior translation,…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43258085",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Appraisal of Clinical Practice Guideline: clinical practice guideline for physical therapist management of total knee arthroplasty: revision 2026.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-15",
+      "doi": "10.1016/j.jphys.2026.10.004",
+      "pmid": "43193262",
+      "pmcid": null,
+      "authors": [
+        "Wallis JA"
+      ],
+      "journal": "Journal of physiotherapy",
+      "volume": null,
+      "issue": null,
+      "pages": "S1836-9553(26)00133-5",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43193262",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43193262",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": null
+    },
+    {
+      "title": "Comment on: \"A Systematic Review with Meta-analysis of the Association Between Changes in Muscle Strength and Clinical Outcome Changes in Patellofemoral Pain\": Trial-Arm Associations Are Not Participant-Level Associations.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-10",
+      "doi": "10.1007/s40279-026-02596-0",
+      "pmid": "43164955",
+      "pmcid": null,
+      "authors": [
+        "Yan J",
+        "Wang X",
+        "Wu H",
+        "Su B"
+      ],
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43164955",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43164955",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": null
+    },
+    {
+      "title": "Response to: Comment on \"A Systematic Review with Meta-analysis of the Association Between Changes in Muscle Strength and Clinical Outcome Changes in Patellofemoral Pain\".",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-10",
+      "doi": "10.1007/s40279-026-02598-y",
+      "pmid": "43164954",
+      "pmcid": null,
+      "authors": [
+        "Nunes GS",
+        "Solner MW",
+        "de Oliveira J",
+        "Wageck B",
+        "Dangui AJM"
+      ],
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43164954",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43164954",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": null
+    },
+    {
+      "title": "Clinical and biomechanical outcomes following posterior cruciate ligament reconstruction and repair with suture tape augmentation: A systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-09",
+      "doi": "10.1002/ksa.70740",
+      "pmid": "43158040",
+      "pmcid": null,
+      "authors": [
+        "Taoufik T",
+        "Huntley K",
+        "Levens E",
+        "Apseloff NA",
+        "Magnussen RA",
+        "Flanigan DC",
+        "van der List JP"
+      ],
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43158040",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43158040",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To assess failure rates, posterior translation and patient-reported outcome measures (PROMs) following posterior cruciate ligament (PCL) reconstruction or repair with suture tape augmentation (STA).…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43158040",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Diagnosis, outcome measures and study reporting in patellar tendinopathy: a systematic review for clinical translation.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-21",
+      "doi": "10.1136/bjsports-2025-111391",
+      "pmid": "43085803",
+      "pmcid": null,
+      "authors": [
+        "Perrott M",
+        "Murphy MC",
+        "Benny M",
+        "Couch J",
+        "Coventry M",
+        "Girdwood M",
+        "Hoak F",
+        "McMillan RM",
+        "Nasser AM",
+        "Perez Armendariz ML",
+        "Rasti K",
+        "Russell Z",
+        "Sahota B",
+        "Turton K",
+        "van Ark M",
+        "Williams H",
+        "Zwerver J",
+        "Miller SC",
+        "Scattone Silva R",
+        "Rio EK"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": null,
+      "issue": null,
+      "pages": "bjsports-2025-111391",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43085803",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43085803",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To synthesise patellar tendinopathy (PT) research with specific reference to participant characteristics, diagnostic criteria and inclusion-exclusion criteria to aid evaluation of studies by clinicians…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43085803",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Peptide Supplements and Their Therapeutic Applications in Sports Medicine.",
+      "year": 2026,
+      "firstPublicationDate": "2026-08-11",
+      "doi": "10.1177/03635465261464420",
+      "pmid": "42578445",
+      "pmcid": "PMC13812417",
+      "authors": [
+        "Tewari K",
+        "Liu TP",
+        "Im C",
+        "Hamad C",
+        "Petrigliano F",
+        "Cheung EC",
+        "Kremen TJ Jr"
+      ],
+      "journal": "The American journal of sports medicine",
+      "volume": "54",
+      "issue": "14",
+      "pages": "3594-3607",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42578445",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC13812417",
+        "pdfUrl": "https://europepmc.org/articles/PMC13812417?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/42578445",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "license": "cc by",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Background The peptide supplement market has experienced rapid growth due to marketing claims of enhanced performance and accelerated recovery from musculoskeletal injury. These peptides are increasingly popular with patients and athletes and are often perceived as low risk, despite the absence of efficacy or safety data for many emerging peptides. Purpose To summarize existing peer-reviewed data on 6 emerging peptides (BPC-157, thymosin beta-4 or TB-500, CJC-1295, MK-677, ipamorelin, and GHK-Cu [copper peptide]) for musculoskeletal recovery and enhancement in animal and human models. Study design Scoping review. Methods Three independent reviewers searched the PubMed database using permutations of peptide search terms (BPC-157, TB-500, CJC-1295, MK-677 [ibutamoren], ipamorelin, and GHK-Cu) combined with musculoskeletal tissue search terms (bone, fracture, muscle, tendon, ligament, meniscus, and cartilage) following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines. Papers were independently screened by 2 reviewers, with a third serving as a tiebreaker. Papers examining these peptides for musculoskeletal treatment, tissue recovery, or performance in animal or human models were included. Results Overall, 67% of identified publications utilized preclinical animal models. In animal models, most commonly rats, each compound demonstrated unique mechanisms with promising but variable effects on tendon, muscle, bone, and ligament healing. Human clinical studies were limited to a handful of investigations, most lacking robust controls or rigorous study designs. Human data were heterogeneous and revealed modest improvements at best for metabolic bone health and degenerative knee pain. Some peptides such as MK-677 were associated with significant risks including congestive heart failure, and significant heterogeneity existed in dosing and route of administration. Conclusion Despite promising findings in animal studies, the claimed benefits of emerging peptide supplements for musculoskeletal recovery and performance remain unsubstantiated by current human trials. Documented risks include cardiovascular complications and metabolic dysfunction such as insulin resistance. Because of the lack of robust efficacy and safety data, peptide supplements should not currently be recommended as a replacement or adjunct for existing orthopaedic standard of care.",
+        "sections": [
+          {
+            "label": "Background",
+            "text": "The peptide supplement market has experienced rapid growth due to marketing claims of enhanced performance and accelerated recovery from musculoskeletal injury. These peptides are increasingly popular with patients and athletes and are often perceived as low risk, despite the absence of efficacy or safety data for many emerging peptides."
+          },
+          {
+            "label": "Purpose",
+            "text": "To summarize existing peer-reviewed data on 6 emerging peptides (BPC-157, thymosin beta-4 or TB-500, CJC-1295, MK-677, ipamorelin, and GHK-Cu [copper peptide]) for musculoskeletal recovery and enhancement in animal and human models."
+          },
+          {
+            "label": "Study design",
+            "text": "Scoping review."
+          },
+          {
+            "label": "Methods",
+            "text": "Three independent reviewers searched the PubMed database using permutations of peptide search terms (BPC-157, TB-500, CJC-1295, MK-677 [ibutamoren], ipamorelin, and GHK-Cu) combined with musculoskeletal tissue search terms (bone, fracture, muscle, tendon, ligament, meniscus, and cartilage) following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines. Papers were independently screened by 2 reviewers, with a third serving as a tiebreaker. Papers examining these peptides for musculoskeletal treatment, tissue recovery, or performance in animal or human models were included."
+          },
+          {
+            "label": "Results",
+            "text": "Overall, 67% of identified publications utilized preclinical animal models. In animal models, most commonly rats, each compound demonstrated unique mechanisms with promising but variable effects on tendon, muscle, bone, and ligament healing. Human clinical studies were limited to a handful of investigations, most lacking robust controls or rigorous study designs. Human data were heterogeneous and revealed modest improvements at best for metabolic bone health and degenerative knee pain. Some peptides such as MK-677 were associated with significant risks including congestive heart failure, and significant heterogeneity existed in dosing and route of administration."
+          },
+          {
+            "label": "Conclusion",
+            "text": "Despite promising findings in animal studies, the claimed benefits of emerging peptide supplements for musculoskeletal recovery and performance remain unsubstantiated by current human trials. Documented risks include cardiovascular complications and metabolic dysfunction such as insulin resistance. Because of the lack of robust efficacy and safety data, peptide supplements should not currently be recommended as a replacement or adjunct for existing orthopaedic standard of care."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42578445",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Surgical Management of Anterior Shoulder Instability in Contact and Collision Athletes: A Scoping Review of Procedure Selection, Clinical Outcomes, and Return to Sport.",
+      "year": 2026,
+      "firstPublicationDate": "2026-11-09",
+      "doi": "10.1177/23259671261497129",
+      "pmid": "43255817",
+      "pmcid": null,
+      "authors": [
+        "Misir A",
+        "Yuce A"
+      ],
+      "journal": "Orthopaedic journal of sports medicine",
+      "volume": "14",
+      "issue": "11",
+      "pages": "23259671261497129",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43255817",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43255817",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Background The surgical treatment of anterior shoulder instability in contact and collision athletes spans soft tissue repair, humeral-sided augmentation, open capsular procedures, and coracoid transfer.…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43255817",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Low consistency of clinical outcome reporting in anterior shoulder instability literature: A systematic review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-10",
+      "doi": "10.1002/ksa.70736",
+      "pmid": "43162349",
+      "pmcid": null,
+      "authors": [
+        "Mewhinney E",
+        "Ybema S",
+        "Sampalli N",
+        "Al-Shamsi A",
+        "Dagher D",
+        "Woodmass J",
+        "Khan M"
+      ],
+      "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43162349",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43162349",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose Anterior shoulder instability is a common pathology with a wide variety of treatment options that can range from immobilization to open surgery. Many different…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43162349",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Letter to the editor in response to ''Letter to the Editor: Comparison of the efficacy of hyaluronic acid vs corticosteroids, platelet-rich plasma, and physical therapy in chronic shoulder pain: a systematic review and a frequentist network meta-analysis.''.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-15",
+      "doi": "10.1016/j.apmr.2026.11.007",
+      "pmid": "43192692",
+      "pmcid": null,
+      "authors": [
+        "Marra A",
+        "de Siena AU",
+        "Iacovazzo C",
+        "Bianco AR",
+        "Squillacioti F",
+        "Vargas M",
+        "Buonanno P"
+      ],
+      "journal": "Archives of physical medicine and rehabilitation",
+      "volume": null,
+      "issue": null,
+      "pages": "S0003-9993(26)01024-5",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43192692",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43192692",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": null
+    },
+    {
+      "title": "Rotator Cuff Tears Part II: Subscapularis Repair, Augmentation, and Tendon Transfer-An International Expert Consensus Statement.",
+      "year": 2026,
+      "firstPublicationDate": "2026-09-22",
+      "doi": "10.1002/arj.70366",
+      "pmid": "42770381",
+      "pmcid": null,
+      "authors": [
+        "Hurley ET",
+        "Twomey-Kozak J",
+        "Lorentz SG",
+        "Glover MA",
+        "Garrigues GE",
+        "Millett PJ",
+        "Namdari S",
+        "Rossi L",
+        "Waterman BR",
+        "Mullett H",
+        "Dickens JF",
+        "Klifto CS",
+        "Rotator Cuff Tear International Consensus Group"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": "42",
+      "issue": "12",
+      "pages": "2885-2907",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42770381",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/42770381",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To establish updated international consensus statements on subscapularis repair, graft/patch augmentation and superior capsular reconstruction, and tendon transfers for rotator cuff tears, reflecting new…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42770381",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Rotator Cuff Tears Part I: Diagnosis, Nonoperative Management, and Repair of Posterosuperior Tears-An International Expert Consensus Statement.",
+      "year": 2026,
+      "firstPublicationDate": "2026-09-22",
+      "doi": "10.1002/arj.70365",
+      "pmid": "42770373",
+      "pmcid": null,
+      "authors": [
+        "Hurley ET",
+        "Droz LG",
+        "Lorentz SG",
+        "Glover MA",
+        "Garrigues GE",
+        "Millett PJ",
+        "Namdari S",
+        "Rossi L",
+        "Waterman BR",
+        "Mullett H",
+        "Dickens JF",
+        "Klifto CS",
+        "Rotator Cuff Tear International Consensus Group"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": "42",
+      "issue": "12",
+      "pages": "2861-2884",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42770373",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/42770373",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To establish updated international consensus statements on the diagnosis, nonoperative management, and repair of posterosuperior rotator cuff tears, reflecting new evidence, evolving techniques, and…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42770373",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Rotator Cuff Consensus Part III: Reverse Total Shoulder Arthroplasty, Revisions, Rehabilitation, and Follow-Up-An International Consensus Expert Statement.",
+      "year": 2026,
+      "firstPublicationDate": "2026-09-15",
+      "doi": "10.1002/arj.70367",
+      "pmid": "42742935",
+      "pmcid": null,
+      "authors": [
+        "Hurley ET",
+        "Glover MA",
+        "Lorentz SG",
+        "Meyer LE",
+        "Garrigues GE",
+        "Millett PJ",
+        "Namdari S",
+        "Rossi L",
+        "Waterman BR",
+        "Mullett H",
+        "Dickens JF",
+        "Klifto CS",
+        "Rotator Cuff Tear International Consensus Group"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": "42",
+      "issue": "12",
+      "pages": "2908-2928",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42742935",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/42742935",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To establish updated international consensus statements on reverse total shoulder arthroplasty, revision surgery, and rehabilitation, return to play, and follow-up for rotator cuff tears,…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42742935",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Arthroscopic Assistance in the Surgical Management of Distal Radius Fractures Does Not Result in Superior Radiological and Functional Outcomes: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+      "year": 2027,
+      "firstPublicationDate": "2026-12-02",
+      "doi": "10.1002/arj.70732",
+      "pmid": "43127134",
+      "pmcid": null,
+      "authors": [
+        "Seok HG",
+        "Park JJ",
+        "Park SG"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": "43",
+      "issue": "1",
+      "pages": "361-372",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43127134",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43127134",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To evaluate the efficacy of assistant arthroscopy in the surgical treatment of distal radius fractures by comparing the functional and radiological outcomes between the…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43127134",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "High Return to Sport in High-Level and Elite Athletes After Hip Arthroscopy: A Systematic Review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-14",
+      "doi": "10.1002/arj.70737",
+      "pmid": "43183157",
+      "pmcid": null,
+      "authors": [
+        "Maldonado-Rosales A",
+        "Maldonado DR",
+        "King IAM",
+        "Uhlig ZC",
+        "Quesada-Jiménez R",
+        "Sugarman EP",
+        "Domb BG"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43183157",
+      "verifiedAt": "2027-01-01T12:53:52.937Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43183157",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To systematically evaluate return-to-sport (RTS) rates, time to competition, performance outcomes, patient-reported outcome measures, and secondary surgeries after hip arthroscopy in high-level and elite…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43183157",
+        "verifiedAt": "2027-01-01T12:53:52.937Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Capsular Repair Improves 2-Year Activities of Daily Living After Hip Arthroscopy With Interportal Capsulotomy for Femoroacetabular Impingement: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-10",
+      "doi": "10.1002/arj.70869",
+      "pmid": "43165512",
+      "pmcid": null,
+      "authors": [
+        "Zhou K",
+        "Zhang P",
+        "Chen D",
+        "Wang L",
+        "Xie J",
+        "Zhong L",
+        "Li C"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": null,
+      "issue": null,
+      "pages": "e70869",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43165512",
+      "verifiedAt": "2027-01-01T12:53:55.816Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43165512",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "license": "cc by-nc",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To compare the clinical efficacy of capsular repair versus unrepaired capsulotomy in patients undergoing hip arthroscopy with interportal capsulotomy for femoroacetabular impingement through a…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43165512",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Female-Specific Clinical Risk Factors Associated With Hip Osteoarthritis: A Systematic Review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-01",
+      "doi": "10.2519/jospt.2026.14400",
+      "pmid": "43114955",
+      "pmcid": null,
+      "authors": [
+        "Wright AA",
+        "Christopher S",
+        "Burgemeister M",
+        "Sawyer K",
+        "Tillery M",
+        "Trotter S",
+        "Gisselman AS"
+      ],
+      "journal": "The Journal of orthopaedic and sports physical therapy",
+      "volume": "56",
+      "issue": "12",
+      "pages": "754-763",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43114955",
+      "verifiedAt": "2027-01-01T12:53:55.816Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43114955",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "OBJECTIVE: To identify female-specific clinical risk factors that were associated with hip osteoarthritis (OA), identifiable through clinical assessment and relevant to rehabilitation professionals. DESIGN: Systematic…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43114955",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Improved Outcomes and High Return-to-Play Rates After Combined Hip Arthroscopy and Athletic Pubalgia Surgery in Athletes: A Systematic Review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-30",
+      "doi": "10.1002/arj.70905",
+      "pmid": "43257050",
+      "pmcid": null,
+      "authors": [
+        "Maldonado DR",
+        "Tran D",
+        "Lee MS",
+        "Dolson CM",
+        "Jimenez AE",
+        "Hovsepian JM"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43257050",
+      "verifiedAt": "2027-01-01T12:53:55.816Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43257050",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To report patient-reported outcome measures (PROMs), rates of return to play (RTP), and secondary surgeries in athletes who underwent combined (staged or simultaneous) hip…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43257050",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Obese Patients Achieve Inferior Outcomes Compared With Nonobese Patients After Hip Arthroscopy: A Systematic Review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-02",
+      "doi": "10.1002/arj.70751",
+      "pmid": "43123670",
+      "pmcid": null,
+      "authors": [
+        "Bui C",
+        "Dhillon J",
+        "Keeter C",
+        "Kraeutler MJ"
+      ],
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43123670",
+      "verifiedAt": "2027-01-01T12:53:55.816Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43123670",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose To perform a systematic review to compare clinical outcomes and complication rates of obese versus nonobese patients after primary hip arthroscopy. Methods A systematic…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43123670",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Assessing Comparator Interventions in Trials in People With Plantar Heel Pain: A Scoping Review of Usual Care and Guideline Concordance.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-01",
+      "doi": "10.2519/jospt.2026.14309",
+      "pmid": "43114958",
+      "pmcid": null,
+      "authors": [
+        "Elias ARC",
+        "Cleland JA",
+        "McClenahan BJ",
+        "Tillery MB",
+        "Mischke JJ"
+      ],
+      "journal": "The Journal of orthopaedic and sports physical therapy",
+      "volume": "56",
+      "issue": "12",
+      "pages": "764-792",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43114958",
+      "verifiedAt": "2027-01-01T12:53:55.816Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43114958",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "OBJECTIVES: This review aimed to (1) summarize comparator interventions labeled \"usual care\" or with related terms in trials that included people with plantar heel pain…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43114958",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Effect of transcranial direct current stimulation in patients with low back pain: A systematic review and three-level meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-16",
+      "doi": "10.1016/j.apmr.2026.12.004",
+      "pmid": "43198762",
+      "pmcid": null,
+      "authors": [
+        "Zhang S",
+        "Zhang H",
+        "Huang H",
+        "Yu Y",
+        "Yang Y"
+      ],
+      "journal": "Archives of physical medicine and rehabilitation",
+      "volume": null,
+      "issue": null,
+      "pages": "S0003-9993(26)01056-7",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43198762",
+      "verifiedAt": "2027-01-01T12:53:55.816Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43198762",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To evaluate the efficacy of transcranial direct current stimulation (tDCS) for low back pain (LBP) and explore potential moderators and dose-response relationships. Data sources…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43198762",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Smoking-induced intervertebral disc degeneration: a narrative review of endplate dysfunction, cellular stress, matrix dysregulation and pain sensitisation.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-16",
+      "doi": "10.1007/s00586-026-10590-3",
+      "pmid": "43197059",
+      "pmcid": null,
+      "authors": [
+        "Tu J",
+        "Li W",
+        "Sima S",
+        "Gu S",
+        "Rao PJV",
+        "Diwan A"
+      ],
+      "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43197059",
+      "verifiedAt": "2027-01-01T12:53:55.816Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43197059",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Purpose Smoking is consistently associated with low back pain and intervertebral disc (IVD) degeneration (IDD), yet the biological mechanisms linking tobacco exposure to structural disc…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43197059",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Psychosocial prognostic factors for pain and disability following minimally invasive interventional procedures in chronic low back pain: a systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-12-16",
+      "doi": "10.1007/s00586-026-10589-w",
+      "pmid": "43197056",
+      "pmcid": null,
+      "authors": [
+        "HajAli T",
+        "Aouad M",
+        "El Bcherawi N",
+        "Rizk L",
+        "Nseir M",
+        "Naalbandian S",
+        "Al-Jazzar M",
+        "Paul Wolff A",
+        "Soer R"
+      ],
+      "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/43197056",
+      "verifiedAt": "2027-01-01T12:53:55.816Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/43197056",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Introduction Response to minimally invasive interventional procedures for chronic low back pain (CLBP), including epidural, nerve root, facet, medial branch, sacroiliac and radiofrequency-based procedures is…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/43197056",
+        "verifiedAt": "2027-01-01T12:53:55.816Z",
+        "excerptOnly": true
+      }
     }
   ],
   "unresolved": [
@@ -38699,25 +39843,25 @@
       "key": "doi:10.1016/j.apmr.2026.04.026",
       "title": "Comparison of the efficacy of hyaluronic acid vs corticosteroids, platelet-rich plasma, and physical therapy in chronic shoulder pain:: a systematic review and a frequentist network metanalysis.",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:59.602Z"
+      "checkedAt": "2027-01-01T12:54:05.317Z"
     },
     {
       "key": "doi:10.2196/90289",
       "title": "Efficacy of Various Virtual Reality Exposure Therapies for Chronic Low Back Pain: A Systematic Review and Network Meta-Analysis.",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:56:00.258Z"
+      "checkedAt": "2027-01-01T12:54:05.532Z"
     },
     {
       "key": "doi:10.1136/bjsports-2025-110683",
       "title": "Effects of percutaneous platelet-rich plasma injection on return-to-play after acute hamstring muscle injury: systematic review and meta-analysis.",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:56:00.902Z"
+      "checkedAt": "2027-01-01T12:54:06.237Z"
     },
     {
       "key": "doi:10.1053/j.jfas.2026.04.014",
       "title": "Screw Characteristics and Intramedullary Fixation for the Jones Fractures and associated Outcomes: A Systematic Review and Meta-Analysis.",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:56:01.550Z"
+      "checkedAt": "2027-01-01T12:54:09.422Z"
     },
     {
       "key": "title:cammorphologyandtheriskofdevelopingradiographichiposteoarthritiswithin8yearsanindividualparticipantdatametaanalysisof23886hipsfromtheworldcoachconsortium",
@@ -38759,7 +39903,7 @@
       "key": "title:青少年運動員低背痛的發生率incidence流行率prevalence及風險因素riskfactors系統性回顧與統合分析metaanalysis",
       "title": "青少年運動員低背痛的發生率(incidence)、流行率(prevalence)及風險因素(risk factors)：系統性回顧與統合分析(meta-analysis)。",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:09.752Z"
+      "checkedAt": "2027-01-01T12:53:56.311Z"
     },
     {
       "key": "title:promotionofmusclestrengtheningexerciseforpublichealthasystematicreviewofreallifeinterventionsinhealthyadults",
@@ -38819,7 +39963,7 @@
       "key": "title:透過運動改變你的生活針對無家可歸成人的健康與福祉改善的身體活動介入一項混合方法系統性回顧mixedmethodssystematicreview",
       "title": "「透過運動改變你的生活」－ 針對無家可歸成人的健康與福祉改善的身體活動介入：一項混合方法系統性回顧 (mixed-methods systematic review)",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:17.509Z"
+      "checkedAt": "2027-01-01T12:53:57.135Z"
     },
     {
       "key": "title:clinicalimportanceofsimplemuscularfitnessteststopredictlongtermhealthconditionsasystematicreviewandmetaanalysisof94cohortstudies",
@@ -38861,7 +40005,7 @@
       "key": "title:themeasurementandapplicationofcriticalspeedandinrunningascopingreview",
       "title": "The Measurement and Application of Critical Speed and ′ in Running: A Scoping Review",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:36.354Z"
+      "checkedAt": "2027-01-01T12:53:57.635Z"
     },
     {
       "key": "title:howbloodflowrestrictionresistancetraininghasbeenstudiedonnonrestrictedmusclesinhealthyinjuredandclinicalpopulationsascopingreviewandevidencegapmap",
@@ -38891,25 +40035,25 @@
       "key": "title:身體活動與老化關於哥本哈根共識聲明copenhagenconsensusstatement的資訊圖表2019",
       "title": "身體活動與老化：關於哥本哈根共識聲明(Copenhagen Consensus statement)的資訊圖表(2019)",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:46.742Z"
+      "checkedAt": "2027-01-01T12:53:58.389Z"
     },
     {
       "key": "title:請使用這些ppt幻燈片總結2012年蘇黎世共識聲明zurichconsensusstatement關於腦震盪concussion的內容",
       "title": "請使用這些PPT幻燈片，總結2012年蘇黎世共識聲明（Zurich Consensus statement）關於腦震盪（Concussion）的內容。",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:51.160Z"
+      "checkedAt": "2027-01-01T12:53:59.361Z"
     },
     {
       "key": "title:澳洲足球聯盟考慮腦震盪共識聲明concussionconsensusstatement",
       "title": "澳洲足球聯盟考慮腦震盪共識聲明(Concussion Consensus Statement)",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:51.809Z"
+      "checkedAt": "2027-01-01T12:53:59.565Z"
     },
     {
       "key": "title:太極熱潮全球報導李明洙myeongsoolee和艾茲哈德恩斯特edzardernst的系統性回顧systematicreview",
       "title": "太極熱潮！全球報導李明洙(Myeong Soo Lee)和艾茲哈德·恩斯特(Edzard Ernst)的系統性回顧(Systematic Review)",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:52.457Z"
+      "checkedAt": "2027-01-01T12:54:00.773Z"
     },
     {
       "key": "title:effectivenessofphysicalactivitypromotioninterventionsinlowincomeandmiddleincomecountriesasystematicreviewandmetaanalysis",
@@ -38957,7 +40101,7 @@
       "key": "title:橄欖球聯盟rugbyunion與健康與福祉healthandwellbeing我們可以從範疇回顧scopingreview中得到什麼啟示",
       "title": "橄欖球聯盟(Rugby Union)與健康與福祉(Health and Wellbeing)。我們可以從範疇回顧(scoping review)中得到什麼啟示？",
       "reason": "no-exact-source-match",
-      "checkedAt": "2026-12-26T12:55:53.754Z"
+      "checkedAt": "2027-01-01T12:54:01.146Z"
     },
     {
       "key": "title:effectofexercisesnacksonfitnessandcardiometabolichealthinphysicallyinactiveindividualssystematicreviewandmetaanalysis",
