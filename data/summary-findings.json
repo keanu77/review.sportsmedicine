@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/rotator-cuff/rotator-cuff-2025/rotator-cuff-cpg.pdf",
+    "original": "肩關節韌帶傷害的臨床指南",
+    "category": "解剖名稱",
+    "reason": "rotator cuff 為旋轉肌袖，原句誤寫為肩關節韌帶。",
+    "suggestion": "美國骨科醫師學會的旋轉肌袖損傷臨床指引。"
+  },
+  {
+    "pmid": "40995827",
+    "doi": "10.1177/19417381251372977",
+    "original": "光生物調變療法對運動表現的影響仍具爭議。",
+    "category": "結果解讀",
+    "reason": "原文分別報告兩種運動員的結果：排球員重複次數增加，足球員肌酸激酶下降。重複次數合併估計的信賴區間為 -0.05 至 1.21，與 P = 0.04 並不一致。",
+    "suggestion": "光生物調變研究中，排球員動作重複次數增加，足球員肌酸激酶下降，最大自主收縮力量無顯著差異。重複次數的信賴區間跨越零，解讀宜保守。"
+  }
+]

@@ -1,4 +1,5 @@
 import { canonicalPaperId, compatibleIdentifiers, identifiersOf, paperAliases } from "./identity";
+import { reviewedLink, summaryEvidence } from "./catalogVerification";
 import type { BibliographyEntry, FullTextMetadata, Item, SourceAbstract } from "./types";
 
 export const LIBRARY_KEY = "review.library.v1";
@@ -91,9 +92,22 @@ export function snapshotItem(value: unknown): Item {
   if (typeof value.impactFactor === "number" && Number.isFinite(value.impactFactor) && value.impactFactor >= 0) item.impactFactor = value.impactFactor;
   if (value.fullText != null) item.fullText = snapshotFullText(value.fullText);
   if (value.abstract != null) item.abstract = snapshotAbstract(value.abstract);
+  if (value.summaryEvidence != null) {
+    const s = value.summaryEvidence;
+    if (!object(s) || typeof s.sourceVerifiedAt !== "string" || typeof s.sourceUrl !== "string" || typeof s.basis !== "string") {
+      throw new Error("備份的中文摘要來源格式不正確。");
+    }
+    item.summaryEvidence = summaryEvidence(item, s);
+    if (!item.summaryEvidence) throw new Error("備份的摘要來源與書目不符。");
+  }
   if (value.bibliography != null) {
     const b = value.bibliography;
-    if (!object(b) || !["Europe PMC", "Crossref"].includes(String(b.source)) || !["identifier", "exact-title-year"].includes(String(b.matchMethod))) throw new Error("備份的書目來源格式不正確。");
+    if (!object(b)) throw new Error("備份的書目來源格式不正確。");
+    const journal = ["Europe PMC", "Crossref"].includes(String(b.source)) && ["identifier", "exact-title-year"].includes(String(b.matchMethod));
+    const link = reviewedLink(item);
+    const publisher = b.matchMethod === "publisher-url" && b.sourceUrl === item.url && link?.source && link.source === b.source
+      && (link.publishedTitle ?? link.title) === b.title && !b.doi && !b.pmid && !b.pmcid && !b.abstract && !b.fullText;
+    if (!journal && !publisher) throw new Error("備份的書目來源格式不正確。");
     const sourceUrl = safeLibraryUrl(b.sourceUrl);
     const verifiedAt = text(b.verifiedAt, 100, true);
     if (!Number.isFinite(Date.parse(verifiedAt))) throw new Error("備份的書目查核日期不正確。");

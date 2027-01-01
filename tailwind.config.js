@@ -39,6 +39,15 @@ export default {
         linestrong: { DEFAULT: "#608798", dark: "#527889" },
         // 免費全文：與主站同一套 OKLCH 明度／彩度，只換色相到綠
         free: { DEFAULT: "#00704a", dark: "#73cd9f" },
+        // 出版狀態與摘要複核使用同一組 sRGB 色彩，另有文字說明。
+        caution: {
+          DEFAULT: "#713808", dark: "#ffe1a1", panel: "#fff8e8", paneldark: "#3b240e",
+          edge: "#99510a", edgedark: "#f7c568",
+        },
+        alert: {
+          DEFAULT: "#781f28", dark: "#ffdedc", panel: "#fff2f1", paneldark: "#411820",
+          edge: "#aa2734", edgedark: "#ffada8",
+        },
       },
       fontFamily: {
         sans: [

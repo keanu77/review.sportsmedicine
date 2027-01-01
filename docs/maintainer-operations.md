@@ -35,7 +35,9 @@ node --import tsx scripts/build-readiness.ts
 
 The bibliography builder queries Europe PMC, preserves matched source provenance, and records unresolved items. `--refresh` bypasses its response cache; `--reprocess` reapplies the current parser to cached responses. The source cache is outside the repository; `BIBLIOGRAPHY_CACHE_DIR` can select another external cache location. Do not commit raw source-response caches or locally retained full abstract text merely because it was accessible through an API.
 
-Chinese summary generation requires a running local Ollama-compatible service. Set `OLLAMA_HOST` if it is not at the script's default local address; select an installed model with `--model`:
+For verified publisher URLs and Crossref-only records, check the original page and [catalog links](../data/catalog-links.json) separately. The Europe PMC refresh deliberately skips these sources. If a DOI or title changes, compare the original source, DOI registration, and identifiers before updating a binding. Check that old paper routes still resolve after an identity change.
+
+Automated Chinese summary generation requires a running local Ollama-compatible service. Set `OLLAMA_HOST` if it is not at the script's default local address; select an installed model with `--model`:
 
 ```sh
 node --import tsx scripts/build-summaries.mjs --limit 25 --model <installed-model>
@@ -44,6 +46,28 @@ npm run feed
 ```
 
 The full-source cache from the bibliography step supports generation when the public overlay contains only an excerpt. The generator requires matched source material, records missing/failed attempts, and applies mechanical checks before saving. These checks do not constitute clinical review. `--all` rebuilds into a candidate and replaces the existing summary file only after the required run conditions pass; inspect the candidate and reported failures.
+
+Summaries and tags are bound to a DOI, PMID or PMCID. A shared title never carries a summary to another paper. Entries that cannot be bound stay under `unbound` for manual review.
+
+### Publication notices, monthly source report and summary findings
+
+```sh
+npm run data:notices
+npm run data:report
+```
+
+`data:notices` queries PubMed for corrections, expressions of concern and retractions, then refreshes [publication notices](../data/publication-notices.json). An incomplete response or an identity mismatch stops the update and keeps the previous snapshot. The monthly sync runs it before publishing. Correction details shown on the site come from `CORRECTION_SCOPES` in [publication-notices.mjs](../shared/publication-notices.mjs). Add an entry only after reading the notice itself.
+
+`data:report` writes the monthly Markdown report plus `<month>-summary-gaps.json` and `<month>-source-checks.json`. The gap file separates missing summaries, letters with a reading guide only, rejected sources and summaries flagged for review. The two JSON files are run artifacts and are not published.
+
+[Summary findings](../data/summary-findings.json) hold proposed wording for existing summaries. After the owner approves one:
+
+1. Compare the wording with the source again. Send changed wording back to the owner.
+2. Write the text to `public/data/summaries.json` under the paper's DOI, PMID or PMCID. Upstream summaries live in `reviews-index.json`, which the next sync may replace, so their replacements also belong in this overlay.
+3. Record the source in `provenance` with a `sourceEdit` date and reason, and drop `trace`. Use `pmc-text` only when the open full text was read.
+4. Move the note to [summary revisions](../data/summary-revisions.json) with the earlier sentence.
+
+`npm run summaries -- --all` keeps every entry that has a `sourceEdit`. To regenerate one, remove its marker first. A test fails if a rejected sentence returns.
 
 The separate new-items and tag workflows remain available:
 

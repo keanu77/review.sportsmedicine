@@ -10,14 +10,21 @@
 import { ALIASES, expandToken } from "./aliases";
 import type { Item } from "./types";
 import { doiOf, identifiersOf, uniquePapers } from "./identity";
+import { correspondenceGuide } from "./catalogVerification";
+import { publicationForm, publicationStatus } from "./publicationStatus";
+import { summaryFinding } from "./summaryFindings";
 
 /** 一篇文獻所有可搜尋的文字，小寫合併。 */
 export function haystackOf(item: Item): string {
   return [
     item.title,
+    publicationStatus(item)?.label,
+    publicationForm(item),
+    item.bibliography?.title,
+    correspondenceGuide(item)?.text,
     item.year == null ? null : String(item.year),
     item.disease,
-    item.tldr,
+    summaryFinding(item)?.suggestion || item.tldr,
     item.source,
     item.journal,
     item.pmid,

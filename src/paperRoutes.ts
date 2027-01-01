@@ -4,7 +4,9 @@ import type { Item } from "./types";
 export const SITE_URL = "https://review.sportsmedicine.tw";
 /** Stable deterministic URL; readable identifier prefix plus full-ID hash prevents slug collisions. */
 export function paperSlug(item: Item): string {
-  const id = canonicalPaperId(item);
+  return slugForId(canonicalPaperId(item));
+}
+export function slugForId(id: string): string {
   let hash = 2166136261;
   for (const char of id) hash = Math.imul(hash ^ char.codePointAt(0)!, 16777619) >>> 0;
   return `${id.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 90) || "paper"}-${hash.toString(16).padStart(8, "0")}`;

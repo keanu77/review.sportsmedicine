@@ -35594,7 +35594,7 @@
     },
     {
       "title": "Meniscal Allograft Transplantation in Athletes Offers Improved Function, Pain, and Satisfaction With High Levels of Return to Sport and Graft Survivorship Despite High Complication and Revision Rates: A Systematic Review.",
-      "year": 2026,
+      "year": 2027,
       "firstPublicationDate": "2026-09-25",
       "doi": "10.1002/arj.70592",
       "pmid": "42791500",
@@ -35610,24 +35610,24 @@
         "DeFroda SF"
       ],
       "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
-      "volume": null,
-      "issue": null,
-      "pages": null,
+      "volume": "43",
+      "issue": "1",
+      "pages": "546-565",
       "source": "Europe PMC",
       "sourceUrl": "https://europepmc.org/article/MED/42791500",
-      "verifiedAt": "2026-12-26T12:54:09.841Z",
+      "verifiedAt": "2026-12-31T15:26:47.797Z",
       "matchMethod": "identifier",
       "fullText": {
         "status": "unknown",
         "sourceUrl": "https://europepmc.org/article/MED/42791500",
-        "verifiedAt": "2026-12-26T12:54:09.841Z",
+        "verifiedAt": "2026-12-31T15:26:47.797Z",
         "reason": "no-source-listed-free-full-text"
       },
       "abstract": {
         "text": "Purpose To assess graft survivorship, patient-reported outcomes, return-to-sport rates, and complications after meniscal allograft transplantation in athletic populations. Methods A systematic review was performed in…",
         "source": "Europe PMC",
         "sourceUrl": "https://europepmc.org/article/MED/42791500",
-        "verifiedAt": "2026-12-26T12:54:09.841Z",
+        "verifiedAt": "2026-12-31T15:26:47.797Z",
         "excerptOnly": true
       }
     },
@@ -36952,7 +36952,7 @@
     },
     {
       "title": "Artificial Intelligence Models Based on Medical Imaging Achieve Accurate Detection of Rotator Cuff Tear and Initial Predictive Capability for Postoperative Outcomes: A Systematic Review.",
-      "year": 2026,
+      "year": 2027,
       "firstPublicationDate": "2026-10-09",
       "doi": "10.1002/arj.70584",
       "pmid": "42852970",
@@ -36968,24 +36968,24 @@
         "Zhang L"
       ],
       "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
-      "volume": null,
-      "issue": null,
-      "pages": null,
+      "volume": "43",
+      "issue": "1",
+      "pages": "425-442",
       "source": "Europe PMC",
       "sourceUrl": "https://europepmc.org/article/MED/42852970",
-      "verifiedAt": "2026-12-26T12:54:10.424Z",
+      "verifiedAt": "2026-12-31T15:26:47.797Z",
       "matchMethod": "identifier",
       "fullText": {
         "status": "unknown",
         "sourceUrl": "https://europepmc.org/article/MED/42852970",
-        "verifiedAt": "2026-12-26T12:54:10.424Z",
+        "verifiedAt": "2026-12-31T15:26:47.797Z",
         "reason": "no-source-listed-free-full-text"
       },
       "abstract": {
         "text": "Purpose To assess the performance of artificial intelligence (AI) compared with physicians in detecting rotator cuff tear (RCT) on medical imaging and evaluating the ability…",
         "source": "Europe PMC",
         "sourceUrl": "https://europepmc.org/article/MED/42852970",
-        "verifiedAt": "2026-12-26T12:54:10.424Z",
+        "verifiedAt": "2026-12-31T15:26:47.797Z",
         "excerptOnly": true
       }
     },
@@ -37208,7 +37208,7 @@
     },
     {
       "title": "Hip Arthroscopy in Patients Aged 60 Years or Older Is Associated With Short-Term Improvement but Variable Arthroplasty Conversion Rates: A Systematic Review.",
-      "year": 2026,
+      "year": 2027,
       "firstPublicationDate": "2026-10-08",
       "doi": "10.1002/arj.70615",
       "pmid": "42850952",
@@ -37225,24 +37225,24 @@
         "Chahla J"
       ],
       "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
-      "volume": null,
-      "issue": null,
-      "pages": null,
+      "volume": "43",
+      "issue": "1",
+      "pages": "465-476",
       "source": "Europe PMC",
       "sourceUrl": "https://europepmc.org/article/MED/42850952",
-      "verifiedAt": "2026-12-26T12:54:11.791Z",
+      "verifiedAt": "2026-12-31T15:26:47.797Z",
       "matchMethod": "identifier",
       "fullText": {
         "status": "unknown",
         "sourceUrl": "https://europepmc.org/article/MED/42850952",
-        "verifiedAt": "2026-12-26T12:54:11.791Z",
+        "verifiedAt": "2026-12-31T15:26:47.797Z",
         "reason": "no-source-listed-free-full-text"
       },
       "abstract": {
         "text": "Purpose To systematically evaluate patient-reported outcomes (PROs), revision rates, and conversion to total hip arthroplasty (THA) after hip arthroscopy in patients aged ≥60 years with…",
         "source": "Europe PMC",
         "sourceUrl": "https://europepmc.org/article/MED/42850952",
-        "verifiedAt": "2026-12-26T12:54:11.791Z",
+        "verifiedAt": "2026-12-31T15:26:47.797Z",
         "excerptOnly": true
       }
     },
@@ -38116,11 +38116,11 @@
     },
     {
       "title": "Defining the terminology of hip and groin pain in 2026: A scoping review of consensus statements.",
-      "year": 2026,
+      "year": 2027,
       "firstPublicationDate": "2026-11-13",
       "doi": "10.1002/ksa.70657",
       "pmid": "43024645",
-      "pmcid": null,
+      "pmcid": "PMC13917178",
       "authors": [
         "Becker N",
         "Papadopoulou T",
@@ -38134,19 +38134,21 @@
         "Khanduja V"
       ],
       "journal": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
-      "volume": null,
-      "issue": null,
-      "pages": null,
+      "volume": "35",
+      "issue": "1",
+      "pages": "342-352",
       "source": "Europe PMC",
       "sourceUrl": "https://europepmc.org/article/MED/43024645",
-      "verifiedAt": "2026-12-26T12:54:11.791Z",
+      "verifiedAt": "2026-12-31T15:26:47.797Z",
       "matchMethod": "identifier",
       "fullText": {
-        "status": "unknown",
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC13917178",
+        "pdfUrl": "https://europepmc.org/articles/PMC13917178?pdf=render",
         "sourceUrl": "https://europepmc.org/article/MED/43024645",
-        "verifiedAt": "2026-12-26T12:54:11.791Z",
+        "verifiedAt": "2026-12-31T15:26:47.797Z",
         "license": "cc by",
-        "reason": "no-source-listed-free-full-text"
+        "reason": "source-listed-free-full-text"
       },
       "abstract": {
         "text": "Purpose This scoping review summarizes the current consensus statements for classifying hip and groin pain in young and middle-aged active individuals and evaluates their citation impact. Secondarily, it asseses to what extent they have been adopted in clinical practice. Methods An electronic database search was performed in September 2026 using PubMed, EMBASE and Google Scholar to identify all consensus statements outlining terminology for young and middle-aged adults with hip or groin pain, and studies investigating the clinical adoption of proposed consensus terminology classifications. Citation counts were used to quantify citation impact, and survey data were used to evaluate clinical adoption. Results Nine consensus statements focusing on hip or groin pain in young and middle-aged adults were identified. Four papers, focused on groin pain (different entities); the terminology recommended across these statements varied considerably. All four consensus papers on the hip joint recommend the term femoroacetabular impingement syndrome and there was considerable overlap. One recent multidisciplinary consensus proposed a unified five-entity taxonomy spanning both hip joint and groin pain. The Warwick and Doha statements have been cited most frequently. The only study investigating clinical adoption found that clinicians and experts most commonly used the Doha agreement terminology in academic work and professional communication. Conclusion Consensus on the terminology and classification of hip and groin pain has evolved substantially over the past decade. Consensus statements for groin pain vary significantly in their focus (based on different entities), terminology and levels of detail for classifying patients. Greater agreement exists in the terminology and classification of hip joint-related pain. Resolving these discrepancies is essential for consistent multidisciplinary communication, reliable research synthesis and for establishing clear clinical decision-making guidelines for patients with hip and groin pain. Level of evidence Level V.",
@@ -38174,7 +38176,7 @@
         ],
         "source": "Europe PMC",
         "sourceUrl": "https://europepmc.org/article/MED/43024645",
-        "verifiedAt": "2026-12-26T12:54:11.791Z",
+        "verifiedAt": "2026-12-31T15:26:47.797Z",
         "excerptOnly": false,
         "license": "cc by"
       }
@@ -38690,6 +38692,1838 @@
         "source": "Europe PMC",
         "sourceUrl": "https://europepmc.org/article/MED/43037685",
         "verifiedAt": "2026-12-26T12:54:13.723Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Cam morphology and the risk of developing radiographic hip osteoarthritis within 8 years: an individual participant data meta-analysis of 23 886 hips from the world COACH consortium.",
+      "year": 2026,
+      "firstPublicationDate": "2026-01-15",
+      "doi": "10.1136/bjsports-2025-110144",
+      "pmid": "41314784",
+      "pmcid": "PMC7618585",
+      "authors": [
+        "Tang J",
+        "Boel F",
+        "van Buuren MM",
+        "Riedstra NS",
+        "van den Berg MA",
+        "Ahedi H",
+        "Arden NK",
+        "Bierma-Zeinstra SMA",
+        "Boer CG",
+        "Cicutini F",
+        "Cootes T",
+        "Crossley KM",
+        "Felson DT",
+        "Gielis WP",
+        "Heerey JJ",
+        "Jones G",
+        "Kluzek S",
+        "Lane NE",
+        "Lindner C",
+        "Lynch JA",
+        "van Meurs J",
+        "Mosler AB",
+        "Nelson AE",
+        "Nevitt M",
+        "Oei EHG",
+        "Runhaar J",
+        "Weinans H",
+        "Agricola R"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "1",
+      "pages": "28-35",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41314784",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC7618585",
+        "pdfUrl": "https://europepmc.org/articles/PMC7618585?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/41314784",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "license": "cc by-nc",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To assess the relationship between cam morphology and the development of radiographic hip osteoarthritis (RHOA), overall and in subgroups based on age, biological sex…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41314784",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Impaired neuromusculoskeletal response to training stimuli associated with low energy availability: a systematic review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-01-15",
+      "doi": "10.1136/bjsports-2025-110096",
+      "pmid": "41087038",
+      "pmcid": "PMC13100911",
+      "authors": [
+        "DeJong Lempke AF",
+        "Smulligan KL",
+        "Desai GA",
+        "Hagan KE",
+        "Oldham JR",
+        "Islam LZ",
+        "Whitney KE"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "1",
+      "pages": "55-66",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41087038",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC13100911",
+        "pdfUrl": "https://europepmc.org/articles/PMC13100911?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/41087038",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective Low energy availability (LEA) impairs musculoskeletal health, with emerging evidence of impaired neuromusculoskeletal adaptations to training. We aimed to synthesise the existing evidence examining…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41087038",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Prevalence, incidence and characteristics of musculoskeletal injuries in Athletics (track and field): a systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-17",
+      "doi": "10.1136/bjsports-2025-110541",
+      "pmid": "41644276",
+      "pmcid": null,
+      "authors": [
+        "Edouard P",
+        "Tsukahara Y",
+        "Mann RH",
+        "de Neve N",
+        "Timpka T",
+        "Iatropoulos S",
+        "Blanco D",
+        "Dandrieux PE",
+        "Jacobsson J",
+        "Mosser C",
+        "Thornton JS",
+        "Branco P",
+        "Hoenig T",
+        "Hollander K"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "6",
+      "pages": "450-464",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41644276",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41644276",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To quantify the extent of musculoskeletal injuries in Olympic Athletics (track and field) disciplines by synthesising the current evidence on the prevalence of injured…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41644276",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Qualitative and quantitative situational characteristics of muscle strains in sports: a systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-02-11",
+      "doi": "10.1136/bjsports-2025-110327",
+      "pmid": "41558842",
+      "pmcid": null,
+      "authors": [
+        "Finnern LS",
+        "Wilke J",
+        "Willwacher S",
+        "Pasanen K",
+        "Hollander K",
+        "Dalos D",
+        "Welsch GH",
+        "Krosshaug T",
+        "Edouard P",
+        "Gronwald T",
+        "Hoenig T"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "3",
+      "pages": "211-226",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41558842",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41558842",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives To explore the injury-inciting situational characteristics of indirect and non-contact muscle injuries in sports, commonly referred to as muscle strains; and to investigate differences…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41558842",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Surveillance of athlete mental health symptoms and disorders: ReFORM synthesis of the International Olympic Committee consensus statement.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-23",
+      "doi": "10.1136/bjsports-2025-110504",
+      "pmid": "41554578",
+      "pmcid": null,
+      "authors": [
+        "Seil-Moreels K",
+        "Tooth C",
+        "Ruffault A",
+        "Mountjoy M"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "7",
+      "pages": "491-492",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41554578",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41554578",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": null
+    },
+    {
+      "title": "Effect of exercise on depression and anxiety symptoms: systematic umbrella review with meta-meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-31",
+      "doi": "10.1136/bjsports-2025-110301",
+      "pmid": "41667154",
+      "pmcid": null,
+      "authors": [
+        "Munro NR",
+        "Teague S",
+        "Somoray K",
+        "Simpson A",
+        "Budden T",
+        "Jackson B",
+        "Rebar A",
+        "Dimmock J"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "8",
+      "pages": "590-599",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41667154",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41667154",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To synthesise meta-analytic outcomes from randomised controlled trials examining exercise effects on depression and anxiety across all population groups, including children and adults with…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41667154",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Incidence, prevalence, and risk factors for low back pain in adolescent athletes: a systematic review and meta-analysis.",
+      "year": 2022,
+      "firstPublicationDate": "2022-10-24",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "Wall J",
+        "Meehan WP III",
+        "Trompeter K",
+        "Gissane C",
+        "Mockler D",
+        "van Dyk N",
+        "Wilson F"
+      ],
+      "journal": "BJSM Blog",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "BJSM Blog",
+      "sourceUrl": "https://blogs.bmj.com/bjsm/2022/10/24/incidence-prevalence-and-risk-factors-for-low-back-pain-in-adolescent-athletes-a-systematic-review-and-meta-analysis/",
+      "verifiedAt": "2026-12-31T14:58:37.422Z",
+      "matchMethod": "publisher-url",
+      "abstract": null
+    },
+    {
+      "title": "Promotion of muscle-strengthening exercise for public health: a systematic review of real-life interventions in healthy adults.",
+      "year": 2026,
+      "firstPublicationDate": "2025-09-18",
+      "doi": "10.1016/j.jsams.2025.09.005",
+      "pmid": "41033882",
+      "pmcid": null,
+      "authors": [
+        "Van Roie E",
+        "van Uffelen J",
+        "Seghers J",
+        "Myers L",
+        "Vergeer I",
+        "Biddle SJH",
+        "De Cocker K"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "3",
+      "pages": "262-280",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41033882",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41033882",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives Few adults adhere to muscle-strengthening exercise guidelines (≥2 days/week), showing an urgent need to increase this physical activity mode in the general population. We…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41033882",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Epidemiology of head injuries among football and rugby players - A systematic review with meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-04-24",
+      "doi": "10.1016/j.jsams.2026.04.011",
+      "pmid": "42115127",
+      "pmcid": null,
+      "authors": [
+        "Gorgoni G",
+        "Balakrishna Y",
+        "Lozano R",
+        "Popperwell J",
+        "Kunorozva L",
+        "Beaudouin F",
+        "Brown J",
+        "Meyer T"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "6",
+      "pages": "622-628",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42115127",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/42115127",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "license": "cc by",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives This review primarily aimed to compare the incidence rate of head injuries, and of sport-related concussions only, between football and rugby players, according to sex, age, level of participation, and setting. A secondary aim was to examine within-sport differences in incidence rates, considering the same independent variables. Design Systematic review and meta-analysis. Methods Three electronic databases (EBSCOhost, Web of Science, PubMed) were searched for studies published between 2001 and August 2025. Studies reporting the incidence of head injuries and/or sport-related concussions per 1000 h in players aged 12 years and older, were included. Four authors independently evaluated the studies' eligibility and quality. Data on head injuries and sport-related concussions were pooled in two meta-analyses. Results The search yielded 6848 results, with 43 rugby and 26 football studies included. Overall, rugby players showed significantly higher incidence rates than football players for sport-related concussions (6.8 vs. 0.3; p < 0.001), a finding consistent across subgroups (sex, age, and level of participation). Only sport-related concussion training incidence rates were not significantly different between sports (0.2 vs. 0.1). The sole significant difference in incidence rate ratios of sport-related concussions, within sports, was the match/training ratio: rugby (47; 95% confidence interval: 18-123) and football (10; 95% confidence interval: 8-13). Conclusion A considerably higher rate of head injuries and sport-related concussions in rugby compared to football has been shown overall and for all investigated subgroups of the sports. This difference is most likely due to the different injury mechanisms and frequency of contact events between the two sports.",
+        "sections": [
+          {
+            "label": "Objectives",
+            "text": "This review primarily aimed to compare the incidence rate of head injuries, and of sport-related concussions only, between football and rugby players, according to sex, age, level of participation, and setting. A secondary aim was to examine within-sport differences in incidence rates, considering the same independent variables."
+          },
+          {
+            "label": "Design",
+            "text": "Systematic review and meta-analysis."
+          },
+          {
+            "label": "Methods",
+            "text": "Three electronic databases (EBSCOhost, Web of Science, PubMed) were searched for studies published between 2001 and August 2025. Studies reporting the incidence of head injuries and/or sport-related concussions per 1000 h in players aged 12 years and older, were included. Four authors independently evaluated the studies' eligibility and quality. Data on head injuries and sport-related concussions were pooled in two meta-analyses."
+          },
+          {
+            "label": "Results",
+            "text": "The search yielded 6848 results, with 43 rugby and 26 football studies included. Overall, rugby players showed significantly higher incidence rates than football players for sport-related concussions (6.8 vs. 0.3; p < 0.001), a finding consistent across subgroups (sex, age, and level of participation). Only sport-related concussion training incidence rates were not significantly different between sports (0.2 vs. 0.1). The sole significant difference in incidence rate ratios of sport-related concussions, within sports, was the match/training ratio: rugby (47; 95% confidence interval: 18-123) and football (10; 95% confidence interval: 8-13)."
+          },
+          {
+            "label": "Conclusion",
+            "text": "A considerably higher rate of head injuries and sport-related concussions in rugby compared to football has been shown overall and for all investigated subgroups of the sports. This difference is most likely due to the different injury mechanisms and frequency of contact events between the two sports."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42115127",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Pre-participation cardiovascular screening among NCAA athletes: a systematic review and meta-analysis of 27 891 athletes.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-12",
+      "doi": "10.1136/bjsports-2025-110791",
+      "pmid": "41775513",
+      "pmcid": null,
+      "authors": [
+        "Conway JJ",
+        "Bennett D",
+        "Asif IM",
+        "Teramoto M",
+        "Toresdahl BG"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "5",
+      "pages": "379-387",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41775513",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41775513",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To evaluate the outcomes of pre-participation cardiovascular screening among National Collegiate Athletic Association (NCAA) athletes and quantify the added value of history and physical…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41775513",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Exercise training for the management of dyslipidaemia. A position statement from Exercise and Sports Science Australia (ESSA).",
+      "year": 2026,
+      "firstPublicationDate": "2025-11-11",
+      "doi": "10.1016/j.jsams.2025.11.004",
+      "pmid": "41298153",
+      "pmcid": null,
+      "authors": [
+        "Smart NA",
+        "Wood GN",
+        "Pearson MJ",
+        "Dieberg G",
+        "van der Touw T",
+        "Kostner K"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "4",
+      "pages": "335-341",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41298153",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41298153",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "license": "cc by",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives This position stand will aim to summarise the effect of different lipid markers on cardiovascular disease (CVD) progression; determine the exercise prescription (ExRx) to optimise favourable lipid profile changes; ascertain if an optimal exercise prescription exists for different types of dyslipidaemias; and provide recommendations for ExRx for dyslipidaemia. Methods Synthesis of published literature on exercise training and lipid profiles. Results Total cholesterol (TC), high density lipoprotein (HDL-C), low density lipoprotein (LDL-C), triglycerides (TG) and very low density lipoprotein (VLDL-C) respond favourably to exercise training, but the effect sizes are moderate compared to lipid lowering medication (LLM). Apolipoproteins respond favourably to exercise training, but less evidence currently exists. A combination (CT) of aerobic (AT) and resistance (RT) training is optimal to improve lipid profile. For dyslipidaemia and hyperlipidaemia, one should consider greater emphasis on AT, whilst for hypoalphalipoproteinemia RT may be prioritised. Lipid changes observed with exercise are modest but offer a valuable complement to dietary therapy and may delay onset or reduce initial dose of dyslipidaemia medication in people treated for primary CVD prevention. Each extra week of exercise training appears to induce a -0.5 mg/dl reduction in TC. Session time, exercise intensity and frequency should be increased in this order for programme progression. Conclusions Lipids and apolipoproteins respond favourably to exercise training and the effect size is moderate. Both AT and CT improved all lipids, only HDL was improved with RT, so CT appears optimal. It appears that greater exercise programme volume, defined primarily by longer session (minutes) and programme (weeks) times, and hence cardiorespiratory fitness, seems to lead to further improvements in lipid profile.",
+        "sections": [
+          {
+            "label": "Objectives",
+            "text": "This position stand will aim to summarise the effect of different lipid markers on cardiovascular disease (CVD) progression; determine the exercise prescription (ExRx) to optimise favourable lipid profile changes; ascertain if an optimal exercise prescription exists for different types of dyslipidaemias; and provide recommendations for ExRx for dyslipidaemia."
+          },
+          {
+            "label": "Methods",
+            "text": "Synthesis of published literature on exercise training and lipid profiles."
+          },
+          {
+            "label": "Results",
+            "text": "Total cholesterol (TC), high density lipoprotein (HDL-C), low density lipoprotein (LDL-C), triglycerides (TG) and very low density lipoprotein (VLDL-C) respond favourably to exercise training, but the effect sizes are moderate compared to lipid lowering medication (LLM). Apolipoproteins respond favourably to exercise training, but less evidence currently exists. A combination (CT) of aerobic (AT) and resistance (RT) training is optimal to improve lipid profile. For dyslipidaemia and hyperlipidaemia, one should consider greater emphasis on AT, whilst for hypoalphalipoproteinemia RT may be prioritised. Lipid changes observed with exercise are modest but offer a valuable complement to dietary therapy and may delay onset or reduce initial dose of dyslipidaemia medication in people treated for primary CVD prevention. Each extra week of exercise training appears to induce a -0.5 mg/dl reduction in TC. Session time, exercise intensity and frequency should be increased in this order for programme progression."
+          },
+          {
+            "label": "Conclusions",
+            "text": "Lipids and apolipoproteins respond favourably to exercise training and the effect size is moderate. Both AT and CT improved all lipids, only HDL was improved with RT, so CT appears optimal. It appears that greater exercise programme volume, defined primarily by longer session (minutes) and programme (weeks) times, and hence cardiorespiratory fitness, seems to lead to further improvements in lipid profile."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41298153",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Role of exercise physiologists in mental health support and recovery: 2026 Exercise and Sports Science Australia (ESSA) Consensus Statement.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-31",
+      "doi": "10.1136/bjsports-2025-110879",
+      "pmid": "41850728",
+      "pmcid": null,
+      "authors": [
+        "Lederman O",
+        "Chapman J",
+        "Fibbins H",
+        "Haywood D",
+        "Hart NH",
+        "Furzer B",
+        "Wright K",
+        "McKeon G",
+        "Brinsley J",
+        "Mastrogiovanni C",
+        "Semaan A",
+        "Llana A",
+        "Stanton R",
+        "Rosenbaum S"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "8",
+      "pages": "568-582",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41850728",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41850728",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Exercise physiologists (EPs) are increasingly recognised for their role in supporting people with lived experience of mental health challenges through structured, evidence-based exercise interventions. Despite…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41850728",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Domain-specific physical activity and mental health: an updated systematic review and multilevel meta-analysis in a combined sample of 3.3 million people.",
+      "year": 2026,
+      "firstPublicationDate": "2026-02-12",
+      "doi": "10.1136/bjsports-2025-109806",
+      "pmid": "40903203",
+      "pmcid": "PMC12702480",
+      "authors": [
+        "Teychenne M",
+        "Sousa GM",
+        "Baker T",
+        "Liddelow C",
+        "Babic M",
+        "Chauntry AJ",
+        "France-Ratcliffe M",
+        "Guagliano J",
+        "Christie HE",
+        "Tremaine EM",
+        "Booker B",
+        "Gargioli D",
+        "Bannell DJ",
+        "Bao R",
+        "Brooks C",
+        "Lubans DR",
+        "Swann C",
+        "Vella SA",
+        "Lonsdale C",
+        "Bergamo Dos Santos A",
+        "White RL"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "4",
+      "pages": "267-285",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/40903203",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC12702480",
+        "pdfUrl": "https://europepmc.org/articles/PMC12702480?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/40903203",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To update, synthesise and provide meta-analytical evidence of the associations between domain-specific physical activity (PA) and mental health and mental ill-health outcomes. Design Systematic…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/40903203",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "The effects of high-intensity interval training on competitive swimmers: A systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-02-27",
+      "doi": "10.1016/j.jsams.2026.02.015",
+      "pmid": "41813532",
+      "pmcid": null,
+      "authors": [
+        "Jin R",
+        "Chen C",
+        "Finlay MJ",
+        "Cuenca-Fernández F",
+        "Zhong Y",
+        "Gao D",
+        "Wu Z"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "8",
+      "pages": "911-922",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41813532",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41813532",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives This systematic review and meta-analysis evaluated the effects of high-intensity interval training (HIIT) on physiological adaptations and performance in competitive swimmers. Methods Following PRISMA…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41813532",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Influences on the mental health and well-being of retired professional athletes from high contact team sports: a mixed methods systematic review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-01-15",
+      "doi": "10.1136/bjsports-2024-108953",
+      "pmid": "40930571",
+      "pmcid": null,
+      "authors": [
+        "Vella JD",
+        "Facer-Childs ER",
+        "Ogden J",
+        "Liddle S",
+        "Engelman A",
+        "Volchek I",
+        "King K"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "1",
+      "pages": "67-77",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/40930571",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/40930571",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To report the prevalence of mental health symptoms and influencing factors in retired professional high contact team sport (HCTS) athletes. Design Mixed-methods systematic review.…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/40930571",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Dose-response effects of aerobic exercise on reducing depression in patients with chronic illness and comorbid depression: a systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-02-12",
+      "doi": "10.1136/bjsports-2025-110371",
+      "pmid": "41161714",
+      "pmcid": "PMC13018739",
+      "authors": [
+        "Leung CK",
+        "Yu AP",
+        "Bernal JD",
+        "Recchia F",
+        "Fong DY",
+        "Wong SH",
+        "Chan DK",
+        "Capio CM",
+        "Yu CC",
+        "Wong SW",
+        "Sit CH",
+        "Cheng CP",
+        "Chen YJ",
+        "Thompson WR",
+        "Siu PM"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "4",
+      "pages": "258-266",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41161714",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC13018739",
+        "pdfUrl": "https://europepmc.org/articles/PMC13018739?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/41161714",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "license": "cc by-nc",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Importance Aerobic exercise is an evidence-based treatment for depression. However, current exercise recommendations do not account for the limited functional capacity of patients with chronic…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41161714",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "‘You can change your life through sports’ - physical activity interventions to improve the health and well-being of adults experiencing homelessness: a mixed-methods systematic review’",
+      "year": 2024,
+      "firstPublicationDate": "2024-06-10",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "Dawes J",
+        "Rogans-Watson R",
+        "Broderick J"
+      ],
+      "journal": "BJSM Blog",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "BJSM Blog",
+      "sourceUrl": "https://blogs.bmj.com/bjsm/2024/06/10/you-can-change-your-life-through-sports-physical-activity-interventions-to-improve-the-health-and-well-being-of-adults-experiencing-homelessness-a-mixed-methods-systematic-r/",
+      "verifiedAt": "2026-12-31T14:58:39.684Z",
+      "matchMethod": "publisher-url",
+      "abstract": null
+    },
+    {
+      "title": "Comparison of the Efficacy of Hyaluronic Acid Versus Corticosteroids, Platelet-Rich Plasma, and Physical Therapy in Chronic Shoulder Pain: A Systematic Review and a Frequentist Network Meta-Analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-04-30",
+      "doi": "10.1016/j.apmr.2026.04.026",
+      "pmid": "42069289",
+      "pmcid": null,
+      "authors": [
+        "Marra A",
+        "de Siena AU",
+        "Iacovazzo C",
+        "Bianco AR",
+        "Squillacioti F",
+        "Vargas M",
+        "Buonanno P"
+      ],
+      "journal": "Archives of physical medicine and rehabilitation",
+      "volume": "107",
+      "issue": "10",
+      "pages": "2991-3001",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42069289",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/42069289",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "license": "cc by-nc-nd",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To compare the effectiveness of injected low- and high-molecular-weight hyaluronic acid (HA-LMW, HA-HMW) versus corticosteroids (CCS), placebo-or physical therapy (PT), on pain at rest…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42069289",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Clinical importance of simple muscular fitness tests to predict long-term health conditions: a systematic review and meta-analysis of 94 cohort studies.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-17",
+      "doi": "10.1136/bjsports-2024-109173",
+      "pmid": "41667153",
+      "pmcid": "PMC13018823",
+      "authors": [
+        "Marín-Jiménez N",
+        "Bizzozero-Peroni B",
+        "Molina-Garcia P",
+        "Ortega FB",
+        "Chaput JP",
+        "Zhang K",
+        "Lang JJ",
+        "McGrath R",
+        "Tomkinson GR",
+        "Martínez-Vizcaíno V",
+        "Cuenca-García M",
+        "Castro-Piñero J"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "6",
+      "pages": "465-483",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41667153",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC13018823",
+        "pdfUrl": "https://europepmc.org/articles/PMC13018823?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/41667153",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "license": "cc by",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To examine the predictive validity of field-based muscular strength tests in relation to incident long-term health conditions among adults. Design Systematic review and meta-analysis. Data sources PubMed, Web of Science, SPORTDiscus, Scopus, CINAHL, Epistemonikos and Google Scholar. Eligibility criteria Cohort studies examining the predictive value of validated and/or reliable field-based muscular strength tests in relation to long-term health conditions in adults aged ≥18 years. Results A total of 155 studies were included with 94 included in the meta-analysis. Adults with the highest (vs lowest) handgrip strength levels had a lower risk of multiple long-term health conditions (all p<0.05), including cardiovascular diseases (OR=0.73; 95% CI 0.67 to 0.80), type 2 diabetes mellitus (OR=0.79; 95% CI 0.68 to 0.91), musculoskeletal impairment (OR=0.65; 95% CI 0.56 to 0.76), disability (OR=0.57; 95% CI 0.47 to 0.70), anxiety (OR=0.79; 95% CI 0.63 to 0.99), depression (OR=0.70; 95% CI 0.63 to 0.78), cognitive decline (OR=0.57; 95% CI 0.44 to 0.75), dementia (OR=0.62; 95% CI 0.53 to 0.73) and Parkinson's disease (OR=0.53; 95% CI 0.31 to 0.91). A 5 kg increase in handgrip strength was associated with a lower risk of developing most of these long-term health conditions. In turn, adults with the best (vs worst) performance on the 5-repetition chair-stand test had a lower risk of type 2 diabetes mellitus (OR=0.80; 95% CI 0.72 to 0.88), musculoskeletal impairment (OR=0.52; 95% CI 0.37 to 0.74), disability (OR=0.58; 95% CI 0.41 to 0.82), depression (OR=0.63; 95% CI 0.42 to 0.95), and dementia (OR=0.68; 95% CI 0.54 to 0.85). Every 1 s decrease was associated with 0.94 lower odds of musculoskeletal impairment. The overall quality of the evidence ranged from very low to moderate, indicating limited to moderate confidence in the results. Conclusions Our findings suggest increased handgrip strength and chair-stand test performance are associated with a lower risk of multiple long-term health conditions among adults. This research underscores the predictive value of simple field-based muscular strength tests which appear to be clinically useful for adults across different age groups and demographic profiles.",
+        "sections": [
+          {
+            "label": "Objective",
+            "text": "To examine the predictive validity of field-based muscular strength tests in relation to incident long-term health conditions among adults."
+          },
+          {
+            "label": "Design",
+            "text": "Systematic review and meta-analysis."
+          },
+          {
+            "label": "Data sources",
+            "text": "PubMed, Web of Science, SPORTDiscus, Scopus, CINAHL, Epistemonikos and Google Scholar."
+          },
+          {
+            "label": "Eligibility criteria",
+            "text": "Cohort studies examining the predictive value of validated and/or reliable field-based muscular strength tests in relation to long-term health conditions in adults aged ≥18 years."
+          },
+          {
+            "label": "Results",
+            "text": "A total of 155 studies were included with 94 included in the meta-analysis. Adults with the highest (vs lowest) handgrip strength levels had a lower risk of multiple long-term health conditions (all p<0.05), including cardiovascular diseases (OR=0.73; 95% CI 0.67 to 0.80), type 2 diabetes mellitus (OR=0.79; 95% CI 0.68 to 0.91), musculoskeletal impairment (OR=0.65; 95% CI 0.56 to 0.76), disability (OR=0.57; 95% CI 0.47 to 0.70), anxiety (OR=0.79; 95% CI 0.63 to 0.99), depression (OR=0.70; 95% CI 0.63 to 0.78), cognitive decline (OR=0.57; 95% CI 0.44 to 0.75), dementia (OR=0.62; 95% CI 0.53 to 0.73) and Parkinson's disease (OR=0.53; 95% CI 0.31 to 0.91). A 5 kg increase in handgrip strength was associated with a lower risk of developing most of these long-term health conditions. In turn, adults with the best (vs worst) performance on the 5-repetition chair-stand test had a lower risk of type 2 diabetes mellitus (OR=0.80; 95% CI 0.72 to 0.88), musculoskeletal impairment (OR=0.52; 95% CI 0.37 to 0.74), disability (OR=0.58; 95% CI 0.41 to 0.82), depression (OR=0.63; 95% CI 0.42 to 0.95), and dementia (OR=0.68; 95% CI 0.54 to 0.85). Every 1 s decrease was associated with 0.94 lower odds of musculoskeletal impairment. The overall quality of the evidence ranged from very low to moderate, indicating limited to moderate confidence in the results."
+          },
+          {
+            "label": "Conclusions",
+            "text": "Our findings suggest increased handgrip strength and chair-stand test performance are associated with a lower risk of multiple long-term health conditions among adults. This research underscores the predictive value of simple field-based muscular strength tests which appear to be clinically useful for adults across different age groups and demographic profiles."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41667153",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Epidemiology of hip and groin injuries in sport: a systematic review with meta-analysis and meta-regression of 5914 injuries from over 9 million exposure hours.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-23",
+      "doi": "10.1136/bjsports-2024-109441",
+      "pmid": "41565445",
+      "pmcid": null,
+      "authors": [
+        "Quintana-Cepedal M",
+        "Maniar N",
+        "Del Valle Soto M",
+        "Crespo I",
+        "Olmedillas H"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "7",
+      "pages": "543-551",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41565445",
+      "verifiedAt": "2026-12-31T15:03:09.786Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41565445",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To systematically review hip and groin injury (HGI) incidence, burden, prevalence and the proportion of HGI relative to all injuries in competitive sports. A…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41565445",
+        "verifiedAt": "2026-12-31T15:03:09.786Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Efficacy of Various Virtual Reality Exposure Therapies for Chronic Low Back Pain: Systematic Review and Network Meta-Analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-07-22",
+      "doi": "10.2196/90289",
+      "pmid": "42489003",
+      "pmcid": "PMC13392656",
+      "authors": [
+        "Wu L",
+        "Liu X",
+        "Yin Q",
+        "Yao T",
+        "Li Y"
+      ],
+      "journal": "Journal of medical Internet research",
+      "volume": "28",
+      "issue": null,
+      "pages": "e90289",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42489003",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC13392656",
+        "pdfUrl": "https://europepmc.org/articles/PMC13392656?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/42489003",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "license": "cc by",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Background Chronic low back pain (CLBP) is a major global health challenge. While nonpharmacological therapies are recommended, patient compliance is often hindered by kinesiophobia. Virtual reality (VR) offers an immersive, distraction-based approach, but the comparative effectiveness of different VR modalities remains unclear. Objective The aim of the study is to compare and rank the efficacy of different VR-based training modalities on pain intensity, disability, and kinesiophobia in patients with CLBP. Methods Systematic searches were conducted in PubMed, Web of Science, Scopus, Embase, CINAHL, and the Cochrane Library from inception until June 2025. Randomized controlled trials (RCTs) assessing the effects of VR-based training on individuals with CLBP were selected. Primary outcomes were pain intensity, disability (Oswestry Disability Index), and kinesiophobia (Tampa Scale of Kinesiophobia). The Cochrane Risk of Bias 2 tool was used for quality assessment. Confidence in Network Meta-Analysis (CINeMA) framework was used to evaluate the credibility of cumulative evidence. A Bayesian network meta-analysis with standardized mean difference (SMD) as effect size was performed to synthesize evidence and rank interventions using surface under the cumulative ranking curve values. The GRADE (Grading of Recommendations Assessment, Development and Evaluation) framework was adapted to evaluate the quality of evidence. Results In total, 25 RCTs with a total of 2610 participants were included in the analysis. For pain intensity, shooting games (SMD -4.40, 95% credible interval [CrI] -6.80 to -2.20) and VR-based equestrian training (SMD -2.00, 95% CrI -3.70 to -0.57) were significantly superior to all types of controls. Surface under the cumulative ranking curve indicated that shooting games had the highest probability (98%) of being the most effective intervention for pain relief. For disability, no intervention demonstrated statistically significant superiority. For kinesiophobia, shooting games (SMD -3.40, 95% CrI -5.60 to -1.10) significantly outperformed traditional exercise controls. The quality of evidence ranged from very low to moderate across outcomes. Conclusions This first network meta-analysis to compare and rank distinct VR modalities for CLBP offers several key innovations and contributions to the field. By moving beyond aggregate VR categorizations, we provide a granular, comparative ranking of specific, actionable VR interventions. Unlike previous reviews that treated VR as a homogeneous group or only compared it to sham, our network meta-analysis directly and indirectly compares 7 distinct VR modalities, revealing that not all VR is equally effective. Our findings suggest that shooting games have the potential to be the most effective VR therapy for relieving pain intensity and kinesiophobia, though evidence for disability remains limited. Unfortunately, due to heterogeneity and low-quality evidence, there is no evidence demonstrating significant improvement in specific outcomes for patients with CLBP. More RCTs are needed to provide robust clinical evidence.",
+        "sections": [
+          {
+            "label": "Background",
+            "text": "Chronic low back pain (CLBP) is a major global health challenge. While nonpharmacological therapies are recommended, patient compliance is often hindered by kinesiophobia. Virtual reality (VR) offers an immersive, distraction-based approach, but the comparative effectiveness of different VR modalities remains unclear."
+          },
+          {
+            "label": "Objective",
+            "text": "The aim of the study is to compare and rank the efficacy of different VR-based training modalities on pain intensity, disability, and kinesiophobia in patients with CLBP."
+          },
+          {
+            "label": "Methods",
+            "text": "Systematic searches were conducted in PubMed, Web of Science, Scopus, Embase, CINAHL, and the Cochrane Library from inception until June 2025. Randomized controlled trials (RCTs) assessing the effects of VR-based training on individuals with CLBP were selected. Primary outcomes were pain intensity, disability (Oswestry Disability Index), and kinesiophobia (Tampa Scale of Kinesiophobia). The Cochrane Risk of Bias 2 tool was used for quality assessment. Confidence in Network Meta-Analysis (CINeMA) framework was used to evaluate the credibility of cumulative evidence. A Bayesian network meta-analysis with standardized mean difference (SMD) as effect size was performed to synthesize evidence and rank interventions using surface under the cumulative ranking curve values. The GRADE (Grading of Recommendations Assessment, Development and Evaluation) framework was adapted to evaluate the quality of evidence."
+          },
+          {
+            "label": "Results",
+            "text": "In total, 25 RCTs with a total of 2610 participants were included in the analysis. For pain intensity, shooting games (SMD -4.40, 95% credible interval [CrI] -6.80 to -2.20) and VR-based equestrian training (SMD -2.00, 95% CrI -3.70 to -0.57) were significantly superior to all types of controls. Surface under the cumulative ranking curve indicated that shooting games had the highest probability (98%) of being the most effective intervention for pain relief. For disability, no intervention demonstrated statistically significant superiority. For kinesiophobia, shooting games (SMD -3.40, 95% CrI -5.60 to -1.10) significantly outperformed traditional exercise controls. The quality of evidence ranged from very low to moderate across outcomes."
+          },
+          {
+            "label": "Conclusions",
+            "text": "This first network meta-analysis to compare and rank distinct VR modalities for CLBP offers several key innovations and contributions to the field. By moving beyond aggregate VR categorizations, we provide a granular, comparative ranking of specific, actionable VR interventions. Unlike previous reviews that treated VR as a homogeneous group or only compared it to sham, our network meta-analysis directly and indirectly compares 7 distinct VR modalities, revealing that not all VR is equally effective. Our findings suggest that shooting games have the potential to be the most effective VR therapy for relieving pain intensity and kinesiophobia, though evidence for disability remains limited. Unfortunately, due to heterogeneity and low-quality evidence, there is no evidence demonstrating significant improvement in specific outcomes for patients with CLBP. More RCTs are needed to provide robust clinical evidence."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42489003",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Exercise & Sports Science Australia Position Statement on exercise training in patients with chronic heart failure: 2025 update.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-02",
+      "doi": "10.1016/j.jsams.2026.02.016",
+      "pmid": "41850937",
+      "pmcid": null,
+      "authors": [
+        "Levinger I",
+        "Giuliano C",
+        "Holland DJ",
+        "Taylor JL",
+        "Howden EJ",
+        "Naylor L",
+        "Pearson MJ",
+        "Williams AD",
+        "Green DJ",
+        "Smart NA",
+        "Hare DL",
+        "Selig S",
+        "Atherton JJ",
+        "Maiorana A"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "5",
+      "pages": "469-479",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41850937",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41850937",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "license": "cc by",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Chronic heart failure (CHF) is a complex syndrome characterised by cardiac dysfunction, impaired exercise tolerance and reduced quality of life. Regular exercise participation has been shown to be a safe and effective adjunct to medical management in the majority of patients with CHF. Accordingly, exercise training is now acknowledged as an important component of multidisciplinary management for patients with CHF. The volume and intensity of exercise for patients with CHF should be individualised, guided by factors including the severity of heart failure, current symptoms, clinical stability, medication regimen, co-morbidities, exercise environment and patient preferences. Historically, exercise prescription has focussed on low to moderate intensity aerobic (endurance) exercise. More recently, research supporting the safety and efficacy of resistance (strength) training has resulted in this mode of exercise becoming a standard component of exercise rehabilitation. The previously conservative approach to aerobic exercise has been challenged by studies reporting that high intensity interval training (HIIT) may improve aerobic capacity to a greater extent than moderate intensity continuous exercise, without compromising safety. Moreover, the characterisation of CHF has changed, now defined as heart failure with reduced ejection fraction (HFrEF), heart failure with mildly-reduced ejection fraction (HFmrEF), heart failure with preserved ejection fraction (HFpEF) and heart failure with improved ejection fraction (HFimpEF). This update to the 2010 exercise training in patients with CHF position statement provides evidence-based recommendations and practical strategies to guide exercise practitioners and health professionals in the safe and effective prescription and supervision of exercise across the contemporary classifications of CHF.",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41850937",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "It's never too late: The impact of resistance training on strength and body composition in females across the lifespan - A systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-18",
+      "doi": "10.1016/j.jsams.2026.03.002",
+      "pmid": "41963141",
+      "pmcid": null,
+      "authors": [
+        "Isenmann E",
+        "Geisler S",
+        "Havers T",
+        "Siegert F",
+        "Hemke F",
+        "Held S"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "10",
+      "pages": "1174-1185",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41963141",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41963141",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives Resistance training improves muscular strength and body composition, yet women are underrepresented in research, and guidelines are mainly based on men. No meta-analysis has…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41963141",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "The effect of adherence to functional stability training on lower-limb injury prevention: A meta-analysis based on intervention type and training dose.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-29",
+      "doi": "10.1016/j.jsams.2026.03.018",
+      "pmid": "41974598",
+      "pmcid": null,
+      "authors": [
+        "Gu J",
+        "Chen S",
+        "Hu Z",
+        "Zhang Y",
+        "Zhang R"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "9",
+      "pages": "998-1008",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41974598",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41974598",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives To quantify the effect of functional stability training on lower-limb injury risk in athletes and assess whether programme composition, programme type, weekly frequency, and…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41974598",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Management of Rotator Cuff Injuries Evidence-Based Clinical Practice Guideline",
+      "year": 2025,
+      "firstPublicationDate": "2025-08-18",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "American Academy of Orthopaedic Surgeons"
+      ],
+      "journal": null,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "AAOS",
+      "sourceUrl": "https://www.aaos.org/globalassets/quality-and-practice-resources/rotator-cuff/rotator-cuff-2025/rotator-cuff-cpg.pdf",
+      "verifiedAt": "2026-12-31T14:58:45.713Z",
+      "matchMethod": "publisher-url",
+      "abstract": null
+    },
+    {
+      "title": "The Measurement and Application of Critical Speed and D' in Running: A Scoping Review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-04-03",
+      "doi": "10.1007/s40279-026-02410-x",
+      "pmid": "41931241",
+      "pmcid": "PMC13388421",
+      "authors": [
+        "Anderson M",
+        "Sabapathy S",
+        "Arnold B",
+        "Bellenger C",
+        "Kolodziej F",
+        "Bellinger P"
+      ],
+      "journal": "Sports medicine (Auckland, N.Z.)",
+      "volume": "56",
+      "issue": "7",
+      "pages": "1637-1674",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41931241",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "verified",
+        "url": "https://europepmc.org/articles/PMC13388421",
+        "pdfUrl": "https://europepmc.org/articles/PMC13388421?pdf=render",
+        "sourceUrl": "https://europepmc.org/article/MED/41931241",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "license": "cc by",
+        "reason": "source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Critical speed (CS) represents the maximal metabolic steady state in running, and D' represents the finite distance capacity above CS. However, there is currently no consensus on the optimal measurement and modelling methods to obtain CS and D' estimates, how CS and D' influence running performance, or how CS and D' have been applied within a training environment. The aims of this scoping review were to determine the specific protocols and modelling methods that have been implemented to quantify CS and D' in running; the deterministic potential of CS and D' for running race performance; and the application of CS and D' in individualising running training prescription. The PRISMA guidelines for scoping reviews were followed. PubMed, Scopus, Embase and SPORTDiscus were systematically searched, and studies were screened for eligibility. A total of 124 studies were included in the review, of which 23 investigated CS as the maximal metabolic steady state, 68 investigated different measurement or modelling methods on CS and D', 16 examined different measurement methods on CS only, six investigated D' reconstitution, 26 studies explored the relationship between CS or D' and running performance, and 16 applied CS and D' modelling to individualise training prescription. CS has been validated as the boundary between the heavy- and severe-intensity domains while there is a far smaller body of research investigating D' reconstitution; however, variations in testing protocols may influence CS and D' estimation. Of importance to coaches and athletes is that CS and D' balance are particularly strong determinants of middle- and long-distance running performance (mile to marathon, and 5000 and 10,000 m, for CS and D' balance, respectively), and modelling of CS and D' provides an avenue to individualise training prescription.Open Science Framework (OSF) registration: https://osf.io/rq2h3 .",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41931241",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "How blood flow restriction resistance training has been studied on non-restricted muscles in healthy, injured and clinical populations: a scoping review and evidence gap map.",
+      "year": 2026,
+      "firstPublicationDate": "2026-01-19",
+      "doi": "10.1136/bjsports-2025-109704",
+      "pmid": "41083209",
+      "pmcid": null,
+      "authors": [
+        "Trybulski R",
+        "Michał W",
+        "Kuczmik W",
+        "Biolik G",
+        "Gałęziok K",
+        "Bichowska-Pawęska M",
+        "Clemente FM"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "2",
+      "pages": "142-154",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41083209",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41083209",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives Blood flow restriction (BFR) resistance training enhances muscle growth in restricted limbs, but its effects on non-restricted muscles remain unclear. This scoping review, accompanied…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41083209",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Prevalence of pelvic floor dysfunction in male athletes and its dose-dependency in high-intensity exercise: A scoping review.",
+      "year": 2026,
+      "firstPublicationDate": "2025-10-21",
+      "doi": "10.1016/j.jsams.2025.10.008",
+      "pmid": "41198451",
+      "pmcid": null,
+      "authors": [
+        "Myers C",
+        "Doma K",
+        "Cooke J",
+        "Nahon I"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "4",
+      "pages": "351-359",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41198451",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41198451",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Background This scoping review summarises literature on the prevalence and types of male pelvic floor dysfunction linked to increasing exercise intensity, with a secondary aim…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41198451",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Effects of percutaneous platelet-rich plasma injection on return-to-play after acute hamstring muscle injury: a systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-12",
+      "doi": "10.1136/bjsports-2025-110683",
+      "pmid": "41708276",
+      "pmcid": null,
+      "authors": [
+        "Nakagawa H",
+        "Krochmal P",
+        "Thomas I",
+        "Rabinowitz JB",
+        "Kruse RC",
+        "Bowers R",
+        "Sussman WI"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "5",
+      "pages": "370-378",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41708276",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41708276",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To evaluate the effectiveness and safety of platelet-rich plasma (PRP) for acute hamstring injuries, with attention to return-to-play (RTP) time, reinjury rates and adverse…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41708276",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Descriptors and definitions of heading technique and performance in football: A systematic review.",
+      "year": 2026,
+      "firstPublicationDate": "2026-02-23",
+      "doi": "10.1016/j.jsams.2026.02.010",
+      "pmid": "41813533",
+      "pmcid": null,
+      "authors": [
+        "Cairns RS",
+        "McKay MJ",
+        "Serner A",
+        "Peek K"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "6",
+      "pages": "598-613",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41813533",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41813533",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "license": "cc by",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives This systematic review explored descriptors (and their definition) used to assess heading technique and performance as well as how heading descriptors were reported. Design Systematic review. Methods Six electronic databases and manual reference searching identified 2661 potentially eligible studies, with 52 studies meeting inclusion criteria. A narrative synthesis is presented. Results A lack of consensus in terminology for descriptors of both heading technique and performance was identified. Thirty-nine studies reported 75 unique heading technique descriptors with categories including: head/neck related (head impact location, head and neck position, head-to-torso position, eyes on ball, mouth posture, pre-heading muscle activation); body positioning (body posture/stance, body weight distribution, torso/spinal posture, player movement, upper limb posture, lower limb posture); jumping (initiation, in air, landing) and contested header (heading duel elbow position, body contact). Only 48% of technique descriptors were defined. 20 studies identified 11 different heading performance descriptors, 10 (91%) with an accompanying definition. There was lack of standardisation and considerable variance in reporting methods for both heading technique and performance descriptors, with none of the studies including a validated heading performance assessment. Match-based assessment of heading performance was present in seven studies in total. Conclusions Multiple heading descriptors and definitions were identified but variability in descriptors, definitions and reporting methods limits the interpretation, comparability, and aggregation of data between studies as well as limiting the ability to replicate studies in different cohorts of players. This limits the capacity of research to inform coaching frameworks and head injury prevention programmes.",
+        "sections": [
+          {
+            "label": "Objectives",
+            "text": "This systematic review explored descriptors (and their definition) used to assess heading technique and performance as well as how heading descriptors were reported."
+          },
+          {
+            "label": "Design",
+            "text": "Systematic review."
+          },
+          {
+            "label": "Methods",
+            "text": "Six electronic databases and manual reference searching identified 2661 potentially eligible studies, with 52 studies meeting inclusion criteria. A narrative synthesis is presented."
+          },
+          {
+            "label": "Results",
+            "text": "A lack of consensus in terminology for descriptors of both heading technique and performance was identified. Thirty-nine studies reported 75 unique heading technique descriptors with categories including: head/neck related (head impact location, head and neck position, head-to-torso position, eyes on ball, mouth posture, pre-heading muscle activation); body positioning (body posture/stance, body weight distribution, torso/spinal posture, player movement, upper limb posture, lower limb posture); jumping (initiation, in air, landing) and contested header (heading duel elbow position, body contact). Only 48% of technique descriptors were defined. 20 studies identified 11 different heading performance descriptors, 10 (91%) with an accompanying definition. There was lack of standardisation and considerable variance in reporting methods for both heading technique and performance descriptors, with none of the studies including a validated heading performance assessment. Match-based assessment of heading performance was present in seven studies in total."
+          },
+          {
+            "label": "Conclusions",
+            "text": "Multiple heading descriptors and definitions were identified but variability in descriptors, definitions and reporting methods limits the interpretation, comparability, and aggregation of data between studies as well as limiting the ability to replicate studies in different cohorts of players. This limits the capacity of research to inform coaching frameworks and head injury prevention programmes."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41813533",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Physical activity and ageing: an infographic on the Copenhagen Consensus statement (2019)",
+      "year": 2020,
+      "firstPublicationDate": "2020-02-07",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "Virgile A"
+      ],
+      "journal": "BJSM Blog",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "BJSM Blog",
+      "sourceUrl": "https://blogs.bmj.com/bjsm/2020/02/07/physical-activity-and-ageing-an-infographic-on-the-copenhagen-consensus-statement-2019/",
+      "verifiedAt": "2026-12-31T14:58:47.903Z",
+      "matchMethod": "publisher-url",
+      "abstract": null
+    },
+    {
+      "title": "Screw characteristics and intramedullary fixation for Jones fractures and associated outcomes: A systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-04-22",
+      "doi": "10.1053/j.jfas.2026.04.014",
+      "pmid": "42031019",
+      "pmcid": null,
+      "authors": [
+        "Lowe D",
+        "Grambart S",
+        "Cheng CI",
+        "Adelman V",
+        "Adelman R"
+      ],
+      "journal": "The Journal of foot and ankle surgery : official publication of the American College of Foot and Ankle Surgeons",
+      "volume": "65",
+      "issue": "4",
+      "pages": "141.e1-141.e8",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/42031019",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/42031019",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "license": "cc by",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective A Jones fracture is a common injury in foot and ankle care. Open reduction internal fixation (ORIF) versus conservative treatment has a strong literature background supporting ORIF for the active patients. Standard treatment for fixation of the Jones fracture is intramedullary screw fixation. However, there is limited research on how screw characteristics influence outcomes. This systematic review aimed to compare the outcomes based on screw characteristics in the treatment of Jones fractures. Methods A search of the Cochrane, EBSCO, Scopus, and PubMed databases from 2000 to 2023 identified six retrospective studies, one prospective study, and one case series that evaluated outcomes of intramedullary screw fixation in Jones fractures. Results The analysis found no statistically significant difference in return-to-play (RTP) weeks or complication rates when comparing different screw diameters. Additionally, there was no significant difference in complication rates between cannulated and solid screw fixation. Conclusions In treating Jones fractures with intramedullary screw fixation, neither screw diameter nor screw type (cannulated or solid) appears to impact complication rates or RTP outcomes. Further studies, particularly randomized controlled trials with larger sample sizes, are needed to confirm these findings and achieve greater homogeneity.",
+        "sections": [
+          {
+            "label": "Objective",
+            "text": "A Jones fracture is a common injury in foot and ankle care. Open reduction internal fixation (ORIF) versus conservative treatment has a strong literature background supporting ORIF for the active patients. Standard treatment for fixation of the Jones fracture is intramedullary screw fixation. However, there is limited research on how screw characteristics influence outcomes. This systematic review aimed to compare the outcomes based on screw characteristics in the treatment of Jones fractures."
+          },
+          {
+            "label": "Methods",
+            "text": "A search of the Cochrane, EBSCO, Scopus, and PubMed databases from 2000 to 2023 identified six retrospective studies, one prospective study, and one case series that evaluated outcomes of intramedullary screw fixation in Jones fractures."
+          },
+          {
+            "label": "Results",
+            "text": "The analysis found no statistically significant difference in return-to-play (RTP) weeks or complication rates when comparing different screw diameters. Additionally, there was no significant difference in complication rates between cannulated and solid screw fixation."
+          },
+          {
+            "label": "Conclusions",
+            "text": "In treating Jones fractures with intramedullary screw fixation, neither screw diameter nor screw type (cannulated or solid) appears to impact complication rates or RTP outcomes. Further studies, particularly randomized controlled trials with larger sample sizes, are needed to confirm these findings and achieve greater homogeneity."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/42031019",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Please use these PPT slides that summarise the 2012 Zurich Consensus statement on Concussion",
+      "year": 2013,
+      "firstPublicationDate": "2013-05-06",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "Pluim B"
+      ],
+      "journal": "BJSM Blog",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "BJSM Blog",
+      "sourceUrl": "https://blogs.bmj.com/bjsm/2013/05/06/free-access-to-powerpoint-slides-2012-zurich-consensus-statement-on-concussion/",
+      "verifiedAt": "2026-12-31T14:58:53.132Z",
+      "matchMethod": "publisher-url",
+      "abstract": null
+    },
+    {
+      "title": "Australian Football League considers Concussion Consensus Statement",
+      "year": 2013,
+      "firstPublicationDate": "2013-03-12",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "BMJ"
+      ],
+      "journal": "BJSM Blog",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "BJSM Blog",
+      "sourceUrl": "https://blogs.bmj.com/bjsm/2013/03/12/australian-football-league-considers-concussion-consensus-statement/",
+      "verifiedAt": "2026-12-31T14:58:55.241Z",
+      "matchMethod": "publisher-url",
+      "abstract": null
+    },
+    {
+      "title": "T’ai Chi Gone Viral! The World Reports on Myeong Soo Lee and Edzard Ernst’s Systematic Review",
+      "year": 2011,
+      "firstPublicationDate": "2011-05-27",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "BMJ"
+      ],
+      "journal": "BJSM Blog",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "BJSM Blog",
+      "sourceUrl": "https://blogs.bmj.com/bjsm/2011/05/27/t%e2%80%99ai-chi-gone-viral-the-world-reports-on-myeong-soo-lee-and-edzard-ernst%e2%80%99s-systematic-review/",
+      "verifiedAt": "2026-12-31T14:58:59.962Z",
+      "matchMethod": "publisher-url",
+      "abstract": null
+    },
+    {
+      "title": "Effectiveness of physical activity promotion interventions in low-income and middle-income countries: a systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-02-12",
+      "doi": "10.1136/bjsports-2025-110035",
+      "pmid": "41475973",
+      "pmcid": null,
+      "authors": [
+        "Shrestha R",
+        "Paudel S",
+        "Adhikari TB",
+        "Khatri B",
+        "Adhikari S",
+        "Neupane D",
+        "Vaidya A",
+        "Kallestrup P",
+        "Rijal A"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "4",
+      "pages": "286-299",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41475973",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41475973",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To evaluate the effectiveness of interventions on physical activity promotion in low-income and middle-income countries (LMICs). Design Systematic review and meta-analysis. Data sources PubMed,…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41475973",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Relative energy deficiency in sport (REDs) in elite adult team ball sport athletes: a systematic review.",
+      "year": 2026,
+      "firstPublicationDate": "2025-10-22",
+      "doi": "10.1016/j.jsams.2025.10.011",
+      "pmid": "41177746",
+      "pmcid": null,
+      "authors": [
+        "Billingham T",
+        "Comyns TM",
+        "Norton C",
+        "Warrington G",
+        "Sweeney G",
+        "Purtill H",
+        "Kenny IC"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "4",
+      "pages": "342-350",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41177746",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41177746",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives To investigate the prevalence of Relative Energy Deficiency in Sport (REDs) in elite adult team ball sport athletes and critically evaluate the methods used…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41177746",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Athlete wellbeing in high performance settings: A scoping review",
+      "year": 2026,
+      "firstPublicationDate": null,
+      "doi": "10.1016/j.jsams.2025.10.001",
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "Scott M",
+        "Jaekel HR",
+        "Crozier AJ",
+        "Nelson MJ",
+        "Ridgers ND"
+      ],
+      "journal": "Journal of Science and Medicine in Sport",
+      "volume": "29",
+      "issue": "4",
+      "pages": "407-416",
+      "source": "Crossref",
+      "sourceUrl": "https://api.crossref.org/works/10.1016/j.jsams.2025.10.001",
+      "verifiedAt": "2026-12-31T15:10:12.085Z",
+      "matchMethod": "identifier",
+      "abstract": null
+    },
+    {
+      "title": "Aspiring athletes managing sport, education, social, and family life: A scoping review.",
+      "year": 2026,
+      "firstPublicationDate": "2025-10-04",
+      "doi": "10.1016/j.jsams.2025.09.015",
+      "pmid": "41109775",
+      "pmcid": null,
+      "authors": [
+        "Howard D",
+        "Jeftic I",
+        "Goods P",
+        "Jackson B",
+        "Fox-Harding C",
+        "Rosenberg M"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "3",
+      "pages": "316-326",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41109775",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41109775",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "license": "cc by",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives This scoping review considers the experiences of aspiring high school-aged athletes as they navigate the complexities of managing sport, education, social, and family life. The review synthesises existing literature on the decisions, barriers, facilitators, and support systems that influence aspiring athletes' pathways. Design Systematic scoping review. Methods Following the PRISMA-ScR framework, four databases were searched (SCOPUS, SPORTDiscus, PsycInfo, CINAHL), and studies involving aspiring high school aged athletes were uploaded to Covidence. Results Across the four databases 1781 studies were identified through abstract screening and 61 of these studies were used for the final review. Despite the significant commitment that many young athletes devote to their sporting endeavours, the transition from aspiring to elite athlete remains challenging, with only a small percentage achieving elite status. Key findings indicate that aspiring athletes often prioritise their athletic identity over academic and social pursuits, leading to potential risks in personal development. The reviewed literature also highlights the importance of personal skills, the role of key influencers such as parents and coaches, and systemic support from educational and sport organisations. Conclusions In this review we highlight the need for a clearer definition of an aspiring athlete to enhance the comparability and synthesis of future research, and to facilitate a more systematic understanding of this population. Addressing these gaps will support the development of targeted support systems and interventions, whereas direct improvements in athlete wellbeing will require comprehensive approaches that address developmental pathways, systemic support, and individual needs.",
+        "sections": [
+          {
+            "label": "Objectives",
+            "text": "This scoping review considers the experiences of aspiring high school-aged athletes as they navigate the complexities of managing sport, education, social, and family life. The review synthesises existing literature on the decisions, barriers, facilitators, and support systems that influence aspiring athletes' pathways."
+          },
+          {
+            "label": "Design",
+            "text": "Systematic scoping review."
+          },
+          {
+            "label": "Methods",
+            "text": "Following the PRISMA-ScR framework, four databases were searched (SCOPUS, SPORTDiscus, PsycInfo, CINAHL), and studies involving aspiring high school aged athletes were uploaded to Covidence."
+          },
+          {
+            "label": "Results",
+            "text": "Across the four databases 1781 studies were identified through abstract screening and 61 of these studies were used for the final review. Despite the significant commitment that many young athletes devote to their sporting endeavours, the transition from aspiring to elite athlete remains challenging, with only a small percentage achieving elite status. Key findings indicate that aspiring athletes often prioritise their athletic identity over academic and social pursuits, leading to potential risks in personal development. The reviewed literature also highlights the importance of personal skills, the role of key influencers such as parents and coaches, and systemic support from educational and sport organisations."
+          },
+          {
+            "label": "Conclusions",
+            "text": "In this review we highlight the need for a clearer definition of an aspiring athlete to enhance the comparability and synthesis of future research, and to facilitate a more systematic understanding of this population. Addressing these gaps will support the development of targeted support systems and interventions, whereas direct improvements in athlete wellbeing will require comprehensive approaches that address developmental pathways, systemic support, and individual needs."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41109775",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Body composition and physical fitness in transgender versus cisgender individuals: a systematic review with meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-02-11",
+      "doi": "10.1136/bjsports-2025-110239",
+      "pmid": "41633803",
+      "pmcid": null,
+      "authors": [
+        "Mendes Sieczkowska S",
+        "Caruso Mazzolani B",
+        "Reis Coimbra D",
+        "Longobardi I",
+        "Rossilho Casale A",
+        "da Hora JDFVMP",
+        "Roschel H",
+        "Gualano B"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "3",
+      "pages": "198-210",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41633803",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41633803",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To compare body composition and physical fitness between transgender and cisgender individuals. Design Systematic review with meta-analysis. Data sources PubMed, Web of Science, Embase…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41633803",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "The reporting of injury epidemiology and risk factors in women's rugby: a scoping review.",
+      "year": 2026,
+      "firstPublicationDate": "2025-09-25",
+      "doi": "10.1016/j.jsams.2025.09.009",
+      "pmid": "41073217",
+      "pmcid": null,
+      "authors": [
+        "Bellingan L",
+        "Sewry N",
+        "MacMillan C",
+        "Viljoen C"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "3",
+      "pages": "249-258",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41073217",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41073217",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "license": "cc by",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives To map the methodology in currently available scientific literature on injury epidemiology and injury risk factors in women's rugby union. Design A scoping review was conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews guidelines. Methods Studies reporting injury epidemiology or injury risk factors in women's rugby union were included through a search across nine databases. Studies were screened based on the eligibility criteria, and data were extracted and analysed from the studies that were included. Results Out of 3259 records produced, 55 studies met the inclusion criteria. There was an increase in publications over the last decade, but a lack of studies across Africa and South America. Most studies (n = 17; 31 %) used unique injury definitions, and collected injury data using clinical assessment (n = 26; 47 %). Twenty-five different injury incidence measures were reported, and 33 (60 %) studies reported injury prevalence. Thirty-one (56%) studies investigated risk factors associated with injury in women's rugby. Sixteen (52 %) studies pooled the data for males and females or rugby fifteens, sevens, and tens. Conclusions Current research on women's rugby injuries highlights several gaps, including limited research across certain countries, pooled data reporting, and univariate risk factor analysis without injured-uninjured player comparisons. Despite existing consensus statements for injury in female sports, studies used varied reporting of injury incidence and prevalence, with most studies using their own study definitions and reporting methods. Future research should follow published guidelines and focus specifically on women's rugby.",
+        "sections": [
+          {
+            "label": "Objectives",
+            "text": "To map the methodology in currently available scientific literature on injury epidemiology and injury risk factors in women's rugby union."
+          },
+          {
+            "label": "Design",
+            "text": "A scoping review was conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews guidelines."
+          },
+          {
+            "label": "Methods",
+            "text": "Studies reporting injury epidemiology or injury risk factors in women's rugby union were included through a search across nine databases. Studies were screened based on the eligibility criteria, and data were extracted and analysed from the studies that were included."
+          },
+          {
+            "label": "Results",
+            "text": "Out of 3259 records produced, 55 studies met the inclusion criteria. There was an increase in publications over the last decade, but a lack of studies across Africa and South America. Most studies (n = 17; 31 %) used unique injury definitions, and collected injury data using clinical assessment (n = 26; 47 %). Twenty-five different injury incidence measures were reported, and 33 (60 %) studies reported injury prevalence. Thirty-one (56%) studies investigated risk factors associated with injury in women's rugby. Sixteen (52 %) studies pooled the data for males and females or rugby fifteens, sevens, and tens."
+          },
+          {
+            "label": "Conclusions",
+            "text": "Current research on women's rugby injuries highlights several gaps, including limited research across certain countries, pooled data reporting, and univariate risk factor analysis without injured-uninjured player comparisons. Despite existing consensus statements for injury in female sports, studies used varied reporting of injury incidence and prevalence, with most studies using their own study definitions and reporting methods. Future research should follow published guidelines and focus specifically on women's rugby."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41073217",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "The missing pieces: A systematic review of the reporting of resistance training variables in studies of pregnant women.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-03",
+      "doi": "10.1016/j.jsams.2026.02.017",
+      "pmid": "41963142",
+      "pmcid": null,
+      "authors": [
+        "Geard A",
+        "Doering TM",
+        "Carron MA",
+        "Hayman M"
+      ],
+      "journal": "Journal of science and medicine in sport",
+      "volume": "29",
+      "issue": "9",
+      "pages": "1058-1072",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41963142",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41963142",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "license": "cc by",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives To examine the comprehensiveness in reporting resistance training variables among studies of pregnant women. Design Systematic review. Methods PubMed, EMBASE, CINAHL, Web of Science, and Cochrane Library were searched. All quantitative study designs were eligible if they contained any resistance training exposure during pregnancy. Studies which contained only pelvic floor muscle training, or only occupational exposure to lifting were excluded. Results 117 studies from 29 countries were included (n = 66, 133 participants). Studies were assessed on the reporting of 16 resistance training variables including frequency, intensity, duration, type (exercise selection, equipment), volume (sets, repetitions, external load), pattern (rest, tempo), progressive overload, experience level, intensity measurement, pregnancy modifications, supervision, and adverse events. Supervision and frequency were well reported (87% and 79% of studies, respectively). Critical dose-related variables including sets, repetitions, intensity, and external load were poorly reported (67%, 62%, 61%, and 38% of studies, respectively). Pregnancy modifications to resistance training were reported in 65% of studies. Conclusions Key resistance training variables, including sets, repetitions, and intensity of training are not consistently reported in studies of pregnant women, precluding a strong understanding of work-rates and total training loads. To advance the field, a consensus on minimum reporting standards must be established and consistently adopted to strengthen the evidence base and enable more specific recommendations for resistance training during pregnancy. Without a comprehensive evidence-base to underpin detailed guidelines, resistance training prescription will remain conservative in research and clinical practice, limiting the potential benefits to pregnant women and their offspring.",
+        "sections": [
+          {
+            "label": "Objectives",
+            "text": "To examine the comprehensiveness in reporting resistance training variables among studies of pregnant women."
+          },
+          {
+            "label": "Design",
+            "text": "Systematic review."
+          },
+          {
+            "label": "Methods",
+            "text": "PubMed, EMBASE, CINAHL, Web of Science, and Cochrane Library were searched. All quantitative study designs were eligible if they contained any resistance training exposure during pregnancy. Studies which contained only pelvic floor muscle training, or only occupational exposure to lifting were excluded."
+          },
+          {
+            "label": "Results",
+            "text": "117 studies from 29 countries were included (n = 66, 133 participants). Studies were assessed on the reporting of 16 resistance training variables including frequency, intensity, duration, type (exercise selection, equipment), volume (sets, repetitions, external load), pattern (rest, tempo), progressive overload, experience level, intensity measurement, pregnancy modifications, supervision, and adverse events. Supervision and frequency were well reported (87% and 79% of studies, respectively). Critical dose-related variables including sets, repetitions, intensity, and external load were poorly reported (67%, 62%, 61%, and 38% of studies, respectively). Pregnancy modifications to resistance training were reported in 65% of studies."
+          },
+          {
+            "label": "Conclusions",
+            "text": "Key resistance training variables, including sets, repetitions, and intensity of training are not consistently reported in studies of pregnant women, precluding a strong understanding of work-rates and total training loads. To advance the field, a consensus on minimum reporting standards must be established and consistently adopted to strengthen the evidence base and enable more specific recommendations for resistance training during pregnancy. Without a comprehensive evidence-base to underpin detailed guidelines, resistance training prescription will remain conservative in research and clinical practice, limiting the potential benefits to pregnant women and their offspring."
+          }
+        ],
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41963142",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": false,
+        "license": "cc by"
+      }
+    },
+    {
+      "title": "Rugby Union, and Health and Wellbeing. What can we take away from the scoping review?",
+      "year": 2020,
+      "firstPublicationDate": "2020-10-31",
+      "doi": null,
+      "pmid": null,
+      "pmcid": null,
+      "authors": [
+        "Griffin SA"
+      ],
+      "journal": "BJSM Blog",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "source": "BJSM Blog",
+      "sourceUrl": "https://blogs.bmj.com/bjsm/2020/10/31/rugby-union-and-health-and-wellbeing-what-can-we-take-away-from-the-scoping-review/",
+      "verifiedAt": "2026-12-31T14:59:03.802Z",
+      "matchMethod": "publisher-url",
+      "abstract": null
+    },
+    {
+      "title": "Effect of exercise snacks on fitness and cardiometabolic health in physically inactive individuals: systematic review and meta-analysis.",
+      "year": 2026,
+      "firstPublicationDate": "2026-01-19",
+      "doi": "10.1136/bjsports-2025-110027",
+      "pmid": "41057224",
+      "pmcid": null,
+      "authors": [
+        "Rodríguez MÁ",
+        "Quintana-Cepedal M",
+        "Cheval B",
+        "Thøgersen-Ntoumani C",
+        "Crespo I",
+        "Olmedillas H"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "2",
+      "pages": "133-141",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41057224",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41057224",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objectives To evaluate the effects of brief bouts of exercise spread throughout the day, termed 'exercise snacks', on cardiorespiratory and muscular fitness, and cardiometabolic health…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41057224",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "excerptOnly": true
+      }
+    },
+    {
+      "title": "Effectiveness of cryotherapy on pain intensity, range of motion, swelling and function in the postoperative care of musculoskeletal disorders: a systematic review and meta-analysis of randomised controlled trials.",
+      "year": 2026,
+      "firstPublicationDate": "2026-03-17",
+      "doi": "10.1136/bjsports-2024-109497",
+      "pmid": "41047148",
+      "pmcid": null,
+      "authors": [
+        "Miranda JP",
+        "Figueiredo RCC",
+        "Saragiotto B",
+        "Oliveira VC"
+      ],
+      "journal": "British journal of sports medicine",
+      "volume": "60",
+      "issue": "6",
+      "pages": "440-449",
+      "source": "Europe PMC",
+      "sourceUrl": "https://europepmc.org/article/MED/41047148",
+      "verifiedAt": "2026-12-31T15:03:23.952Z",
+      "matchMethod": "identifier",
+      "fullText": {
+        "status": "unknown",
+        "sourceUrl": "https://europepmc.org/article/MED/41047148",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
+        "reason": "no-source-listed-free-full-text"
+      },
+      "abstract": {
+        "text": "Objective To investigate the effectiveness of cryotherapy on pain intensity, range of motion (ROM), swelling and function in the postoperative care of musculoskeletal disorders. Design…",
+        "source": "Europe PMC",
+        "sourceUrl": "https://europepmc.org/article/MED/41047148",
+        "verifiedAt": "2026-12-31T15:03:23.952Z",
         "excerptOnly": true
       }
     },
@@ -39838,282 +41672,5 @@
       }
     }
   ],
-  "unresolved": [
-    {
-      "key": "doi:10.1016/j.apmr.2026.04.026",
-      "title": "Comparison of the efficacy of hyaluronic acid vs corticosteroids, platelet-rich plasma, and physical therapy in chronic shoulder pain:: a systematic review and a frequentist network metanalysis.",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:54:05.317Z"
-    },
-    {
-      "key": "doi:10.2196/90289",
-      "title": "Efficacy of Various Virtual Reality Exposure Therapies for Chronic Low Back Pain: A Systematic Review and Network Meta-Analysis.",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:54:05.532Z"
-    },
-    {
-      "key": "doi:10.1136/bjsports-2025-110683",
-      "title": "Effects of percutaneous platelet-rich plasma injection on return-to-play after acute hamstring muscle injury: systematic review and meta-analysis.",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:54:06.237Z"
-    },
-    {
-      "key": "doi:10.1053/j.jfas.2026.04.014",
-      "title": "Screw Characteristics and Intramedullary Fixation for the Jones Fractures and associated Outcomes: A Systematic Review and Meta-Analysis.",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:54:09.422Z"
-    },
-    {
-      "key": "title:cammorphologyandtheriskofdevelopingradiographichiposteoarthritiswithin8yearsanindividualparticipantdatametaanalysisof23886hipsfromtheworldcoachconsortium",
-      "title": "Cam morphology and the risk of developing radiographic hip osteoarthritis within 8 years: an individual participant data meta-analysis of 23 886 hips from the world COACH consortium",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:38.740Z"
-    },
-    {
-      "key": "title:impairedneuromusculoskeletalresponsetotrainingstimuliassociatedwithlowenergyavailabilityasystematicreview",
-      "title": "Impaired neuromusculoskeletal response to training stimuli associated with low energy availability: a systematic review",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:38.740Z"
-    },
-    {
-      "key": "title:prevalenceincidenceandcharacteristicsofmusculoskeletalinjuriesinathleticstrackandfieldasystematicreviewandmetaanalysis",
-      "title": "Prevalence, incidence and characteristics of musculoskeletal injuries in Athletics (track and field): a systematic review and meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:38.740Z"
-    },
-    {
-      "key": "title:qualitativeandquantitativesituationalcharacteristicsofmusclestrainsinsportsasystematicreviewandmetaanalysis",
-      "title": "Qualitative and quantitative situational characteristics of muscle strains in sports: a systematic review and meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:38.740Z"
-    },
-    {
-      "key": "title:surveillanceofathletementalhealthsymptomsanddisordersreformsynthesisoftheinternationalolympiccommitteeconsensusstatement",
-      "title": "Surveillance of athlete mental health symptoms and disorders: ReFORM synthesis of the International Olympic Committee consensus statement",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.196Z"
-    },
-    {
-      "key": "title:effectofexerciseondepressionandanxietysymptomssystematicumbrellareviewwithmetametaanalysis",
-      "title": "Effect of exercise on depression and anxiety symptoms: systematic umbrella review with meta-meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.196Z"
-    },
-    {
-      "key": "title:青少年運動員低背痛的發生率incidence流行率prevalence及風險因素riskfactors系統性回顧與統合分析metaanalysis",
-      "title": "青少年運動員低背痛的發生率(incidence)、流行率(prevalence)及風險因素(risk factors)：系統性回顧與統合分析(meta-analysis)。",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:53:56.311Z"
-    },
-    {
-      "key": "title:promotionofmusclestrengtheningexerciseforpublichealthasystematicreviewofreallifeinterventionsinhealthyadults",
-      "title": "Promotion of muscle-strengthening exercise for public health: a systematic review of real-life interventions in healthy adults",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:epidemiologyofheadinjuriesamongfootballandrugbyplayersasystematicreviewwithmetaanalysis",
-      "title": "Epidemiology Of Head Injuries Among Football and Rugby Players - A Systematic Review with Meta-Analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:preparticipationcardiovascularscreeningamongncaaathletesasystematicreviewandmetaanalysisof27891athletes",
-      "title": "Pre-participation cardiovascular screening among NCAA athletes: a systematic review and meta-analysis of 27 891 athletes",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:exercisetrainingforthemanagementofdyslipidaemiaapositionstatementfromexerciseandsportsscienceaustraliaessa",
-      "title": "Exercise training for the management of dyslipidaemia. A position statement from Exercise and Sports Science Australia (ESSA)",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:roleofexercisephysiologistsinmentalhealthsupportandrecovery2026exerciseandsportsscienceaustraliaessaconsensusstatement",
-      "title": "Role of exercise physiologists in mental health support and recovery: 2026 Exercise and Sports Science Australia (ESSA) Consensus Statement",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:domainspecificphysicalactivityandmentalhealthanupdatedsystematicreviewandmultilevelmetaanalysisinacombinedsampleof33millionpeople",
-      "title": "Domain-specific physical activity and mental health: an updated systematic review and multilevel meta-analysis in a combined sample of 3.3 million people",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:theeffectsofhighintensityintervaltrainingoncompetitiveswimmersasystematicreviewandmetaanalysis",
-      "title": "The effects of high-intensity interval training on competitive swimmers: A systematic review and meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:influencesonthementalhealthandwellbeingofretiredprofessionalathletesfromhighcontactteamsportsamixedmethodssystematicreview",
-      "title": "Influences on the mental health and well-being of retired professional athletes from high contact team sports: a mixed methods systematic review",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:doseresponseeffectsofaerobicexerciseonreducingdepressioninpatientswithchronicillnessandcomorbiddepressionasystematicreviewandmetaanalysis",
-      "title": "Dose-response effects of aerobic exercise on reducing depression in patients with chronic illness and comorbid depression: a systematic review and meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:透過運動改變你的生活針對無家可歸成人的健康與福祉改善的身體活動介入一項混合方法系統性回顧mixedmethodssystematicreview",
-      "title": "「透過運動改變你的生活」－ 針對無家可歸成人的健康與福祉改善的身體活動介入：一項混合方法系統性回顧 (mixed-methods systematic review)",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:53:57.135Z"
-    },
-    {
-      "key": "title:clinicalimportanceofsimplemuscularfitnessteststopredictlongtermhealthconditionsasystematicreviewandmetaanalysisof94cohortstudies",
-      "title": "Clinical importance of simple muscular fitness tests to predict long-term health conditions: a systematic review and meta-analysis of 94 cohort studies",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:epidemiologyofhipandgroininjuriesinsportasystematicreviewwithmetaanalysisandmetaregressionof5914injuriesfromover9millionexposurehours",
-      "title": "Epidemiology of hip and groin injuries in sport: a systematic review with meta-analysis and meta-regression of 5914 injuries from over 9 million exposure hours",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:exercisesportsscienceaustraliapositionstatementonexercisetraininginpatientswithchronicheartfailure2025update",
-      "title": "Exercise & Sports Science Australia Position Statement on exercise training in patients with chronic heart failure: 2025 update",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:itsnevertoolatetheimpactofresistancetrainingonstrengthandbodycompositioninfemalesacrossthelifespanasystematicreviewandmetaanalysis",
-      "title": "It's Never Too Late: The Impact of Resistance Training on Strength and Body Composition in Females Across the Lifespan – A Systematic Review and Meta-Analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:effectofadherencetofunctionalstabilitytrainingonlowerlimbinjurypreventionametaanalysisbasedoninterventiontypeandtrainingdose",
-      "title": "Effect of adherence to functional stability training on lower-limb injury prevention: A meta-analysis based on intervention type and training dose",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:managementofrotatorcuffinjuriesevidencebasedclinicalpracticeguideline",
-      "title": "Management of Rotator Cuff Injuries: Evidence-Based Clinical Practice Guideline",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.197Z"
-    },
-    {
-      "key": "title:themeasurementandapplicationofcriticalspeedandinrunningascopingreview",
-      "title": "The Measurement and Application of Critical Speed and ′ in Running: A Scoping Review",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:53:57.635Z"
-    },
-    {
-      "key": "title:howbloodflowrestrictionresistancetraininghasbeenstudiedonnonrestrictedmusclesinhealthyinjuredandclinicalpopulationsascopingreviewandevidencegapmap",
-      "title": "How blood flow restriction resistance training has been studied on non-restricted muscles in healthy, injured and clinical populations: a scoping review and evidence gap map",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.201Z"
-    },
-    {
-      "key": "title:prevalenceofpelvicfloordysfunctioninmaleathletesanditsdosedependencyinhighintensityexerciseascopingreview",
-      "title": "Prevalence of pelvic floor dysfunction in male athletes and its dose-dependency in high-intensity exercise: A scoping review",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.201Z"
-    },
-    {
-      "key": "title:effectsofpercutaneousplateletrichplasmainjectiononreturntoplayafteracutehamstringmuscleinjuryasystematicreviewandmetaanalysis",
-      "title": "Effects of percutaneous platelet-rich plasma injection on return-to-play after acute hamstring muscle injury: a systematic review and meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.201Z"
-    },
-    {
-      "key": "title:descriptorsanddefinitionsofheadingtechniqueandperformanceinfootballasystematicreview",
-      "title": "Descriptors and definitions of heading technique and performance in football: A systematic review",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.201Z"
-    },
-    {
-      "key": "title:身體活動與老化關於哥本哈根共識聲明copenhagenconsensusstatement的資訊圖表2019",
-      "title": "身體活動與老化：關於哥本哈根共識聲明(Copenhagen Consensus statement)的資訊圖表(2019)",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:53:58.389Z"
-    },
-    {
-      "key": "title:請使用這些ppt幻燈片總結2012年蘇黎世共識聲明zurichconsensusstatement關於腦震盪concussion的內容",
-      "title": "請使用這些PPT幻燈片，總結2012年蘇黎世共識聲明（Zurich Consensus statement）關於腦震盪（Concussion）的內容。",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:53:59.361Z"
-    },
-    {
-      "key": "title:澳洲足球聯盟考慮腦震盪共識聲明concussionconsensusstatement",
-      "title": "澳洲足球聯盟考慮腦震盪共識聲明(Concussion Consensus Statement)",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:53:59.565Z"
-    },
-    {
-      "key": "title:太極熱潮全球報導李明洙myeongsoolee和艾茲哈德恩斯特edzardernst的系統性回顧systematicreview",
-      "title": "太極熱潮！全球報導李明洙(Myeong Soo Lee)和艾茲哈德·恩斯特(Edzard Ernst)的系統性回顧(Systematic Review)",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:54:00.773Z"
-    },
-    {
-      "key": "title:effectivenessofphysicalactivitypromotioninterventionsinlowincomeandmiddleincomecountriesasystematicreviewandmetaanalysis",
-      "title": "Effectiveness of physical activity promotion interventions in low-income and middle-income countries: a systematic review and meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    },
-    {
-      "key": "title:relativeenergydeficiencyinsportredsineliteadultteamballsportathletesasystematicreview",
-      "title": "Relative energy deficiency in sport (REDs) in elite adult team ball sport athletes: a systematic review",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    },
-    {
-      "key": "title:athletewellbeinginhighperformancesettingsascopingreview",
-      "title": "Athlete wellbeing in high performance settings: A scoping review",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    },
-    {
-      "key": "title:aspiringathletesmanagingsporteducationsocialandfamilylifeascopingreview",
-      "title": "Aspiring athletes managing sport, education, social, and family life: A scoping review",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    },
-    {
-      "key": "title:bodycompositionandphysicalfitnessintransgenderversuscisgenderindividualsasystematicreviewwithmetaanalysis",
-      "title": "Body composition and physical fitness in transgender versus cisgender individuals: a systematic review with meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    },
-    {
-      "key": "title:thereportingofinjuryepidemiologyandriskfactorsinwomensrugbyascopingreview",
-      "title": "The reporting of injury epidemiology and risk factors in women's rugby: a scoping review",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    },
-    {
-      "key": "title:themissingpiecesasystematicreviewofthereportingofresistancetrainingvariablesinstudiesofpregnantwomen",
-      "title": "The missing pieces: A systematic review of the reporting of resistance training variables in studies of pregnant women",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    },
-    {
-      "key": "title:橄欖球聯盟rugbyunion與健康與福祉healthandwellbeing我們可以從範疇回顧scopingreview中得到什麼啟示",
-      "title": "橄欖球聯盟(Rugby Union)與健康與福祉(Health and Wellbeing)。我們可以從範疇回顧(scoping review)中得到什麼啟示？",
-      "reason": "no-exact-source-match",
-      "checkedAt": "2027-01-01T12:54:01.146Z"
-    },
-    {
-      "key": "title:effectofexercisesnacksonfitnessandcardiometabolichealthinphysicallyinactiveindividualssystematicreviewandmetaanalysis",
-      "title": "Effect of exercise snacks on fitness and cardiometabolic health in physically inactive individuals: systematic review and meta-analysis",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    },
-    {
-      "key": "title:effectivenessofcryotherapyonpainintensityrangeofmotionswellingandfunctioninthepostoperativecareofmusculoskeletaldisordersasystematicreviewandmetaanalysisofrandomisedcontrolledtrials",
-      "title": "Effectiveness of cryotherapy on pain intensity, range of motion, swelling and function in the postoperative care of musculoskeletal disorders: a systematic review and meta-analysis of randomised controlled trials",
-      "reason": "title-match-requires-year",
-      "checkedAt": "2026-09-21T12:46:40.202Z"
-    }
-  ]
+  "unresolved": []
 }

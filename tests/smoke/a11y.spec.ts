@@ -82,6 +82,20 @@ test("搜尋結果所有文字達 WCAG AA 對比", async ({ page }) => {
   expect(await contrastFailures(page)).toEqual([]);
 });
 
+test("出版提醒在淺色與深色版均有可讀的文字對比", async ({ page }) => {
+  const items = ["Corrigendum to", "RETRACTION:", "Expression of concern:"].map((prefix, i) => ({
+    title: prefix + " Full study " + i, url: "https://doi.org/10.1000/note" + i, source: "Journal", year: 2026,
+    region: "膝", disease: "ACL", tldr: null, free: false, themes: [], populations: [],
+  }));
+  await page.route("**/data/reviews-index.json", route => route.fulfill({ json: {
+    meta: { updated: "2026-10-01", total: 3, freeCount: 0 }, axes: { region: [{ key: "膝", count: 3 }], population: [], theme: [] }, items,
+  } }));
+  await page.goto("/?q=Full");
+  const notes = page.getByRole("region", { name: "搜尋結果" }).getByLabel("出版提醒");
+  await expect(notes).toHaveCount(3);
+  expect(await contrastFailures(page)).toEqual([]);
+});
+
 test("語意結構與 landmark 完整", async ({ page }) => {
   await page.goto("/");
   await waitForContent(page);

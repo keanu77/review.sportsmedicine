@@ -1,6 +1,6 @@
 import { useEffect, useId, useMemo, useState } from "react";
 import ReviewRow from "./ReviewRow";
-import type { Item, NewItemsData, TagsData } from "./types";
+import type { Item, NewItemsData, SummariesData, TagsData } from "./types";
 import { enrichItems, type BibliographyLookup } from "./enrich";
 import { canonicalPaperId } from "./identity";
 
@@ -19,7 +19,7 @@ function monthLabel(batch: string | null): string {
 
 export default function NewThisMonth({ catalog, jcrYear, summaries, tags, bibliography, starSet, onToggleStar, onOpen }: {
   catalog: readonly Item[];
-  jcrYear: string; summaries: Record<string, string>; tags: TagsData["tags"]; starSet: Set<string>;
+  jcrYear: string; summaries: Pick<SummariesData, "summaries" | "provenance">; tags: TagsData["tags"]; starSet: Set<string>;
   bibliography: BibliographyLookup;
   onToggleStar: (key: string) => void; onOpen: (key: string) => void;
 }) {
@@ -43,7 +43,7 @@ export default function NewThisMonth({ catalog, jcrYear, summaries, tags, biblio
     };
   }, []);
 
-  const items = useMemo(() => data ? enrichItems(data.items, summaries, tags, bibliography, catalog) : [], [data, summaries, tags, bibliography, catalog]);
+  const items = useMemo(() => data ? enrichItems(data.items, summaries.summaries, tags, bibliography, catalog, summaries.provenance) : [], [data, summaries, tags, bibliography, catalog]);
   if (!data) return null;
 
   return (

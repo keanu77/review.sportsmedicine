@@ -7,8 +7,10 @@ import { isDeepStrictEqual } from 'node:util';
 import { validateIndex } from './validate-index.mjs';
 import { validateBibliography, validateNewItems, validateReviews } from './validate-public-data.mjs';
 import { buildFeed } from './build-feed.mjs';
+import { validateNotices } from '../shared/publication-notices.mjs';
+import currentNotices from '../data/publication-notices.json' with { type: 'json' };
 
-const dataFiles = ['public/data/reviews-index.json', 'public/data/new-items.json', 'public/data/bibliography.json', 'public/feed.xml'];
+const dataFiles = ['public/data/reviews-index.json', 'public/data/new-items.json', 'public/data/bibliography.json', 'public/feed.xml', 'data/publication-notices.json'];
 // Monthly sync and day-2 maintenance each own a report file, so neither overwrites the other.
 const reportPaths = { sync: /^docs\/maintenance\/\d{4}-(?:0[1-9]|1[0-2])\.md$/, maintenance: /^docs\/maintenance\/\d{4}-(?:0[1-9]|1[0-2])-maintenance\.md$/ };
 export const reportFile = (mode, month) => `docs/maintenance/${month}${mode === 'maintenance' ? '-maintenance' : ''}.md`;
@@ -142,6 +144,17 @@ function validateLock(lock, pkg) {
     }
   }
   for (const [location, { bundled }] of parsed) if (bundled && !bundlerOf.has(location)) fail();
+  // A lockfile-only maintenance release must continue to honor the exact miniflare override.
+  const fixedWs = pkg.overrides?.miniflare?.ws;
+  if (fixedWs) {
+    for (const [name, dependency] of Object.entries(lock.packages)) {
+      if (!name.endsWith('/miniflare') || !dependency.dependencies?.ws) continue;
+      const path = name.split('/node_modules/');
+      const resolved = [...path.map((_, n) => path.slice(0, n + 1).join('/node_modules/') + '/node_modules/ws').reverse(), 'node_modules/ws']
+        .map(key => lock.packages[key]).find(Boolean);
+      if (resolved?.version !== fixedWs) fail();
+    }
+  }
   for (const group of ['dependencies', 'devDependencies', 'optionalDependencies']) {
     if (!pkg[group]) continue;
     dependencyMap(pkg[group]);
@@ -156,7 +169,7 @@ export function validateBundle(bundle, { base, mode, pkg, newItems }) {
     || !object(bundle.files)) fail();
   const entries = Object.entries(bundle.files);
   if (entries.length > 6) fail();
-  let proposedItems, proposedFeed;
+  let proposedItems, proposedFeed, proposedNotices;
   const reportPath = reportPaths[mode];
   for (const [name, content] of entries) {
     if (typeof content !== 'string' || content.includes('\0') || content.length > (reportPath.test(name) ? 100000 : 10000000)) fail();
@@ -170,11 +183,21 @@ export function validateBundle(bundle, { base, mode, pkg, newItems }) {
       if (name === dataFiles[1]) proposedItems = validateNewItems(JSON.parse(content));
       if (name === dataFiles[2]) validateBibliography(JSON.parse(content));
       if (name === dataFiles[3]) proposedFeed = content;
+      if (name === dataFiles[4]) {
+        proposedNotices = validateNotices(JSON.parse(content));
+        if (!proposedNotices.checkedPmids.length || proposedNotices.checkedAt < currentNotices.checkedAt) fail();
+        const ids = new Set(proposedNotices.checkedPmids);
+        const pairKey = pair => [pair.kind, pair.article.pmid, pair.notice.pmid].join('/');
+        const retained = new Set(proposedNotices.relations.map(pairKey));
+        // A missing reciprocal link on a retained article requires manual verification.
+        for (const pair of currentNotices.relations)
+          if ((ids.has(pair.article.pmid) || ids.has(pair.notice.pmid)) && !retained.has(pairKey(pair))) fail();
+      }
     }
   }
-  if (proposedItems || proposedFeed !== undefined) {
+  if (proposedItems || proposedFeed !== undefined || proposedNotices) {
     // Existing newItems must come from the publisher's trusted base checkout.
-    const generated = buildFeed(proposedItems ?? newItems);
+    const generated = buildFeed(proposedItems ?? newItems, proposedNotices);
     if (proposedFeed !== undefined && proposedFeed !== generated) fail();
     if (proposedFeed === undefined) entries.push([dataFiles[3], generated]);
   }

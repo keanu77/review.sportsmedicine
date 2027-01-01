@@ -86,3 +86,42 @@ test("public pages never link to the private workbench, which stays reachable by
   await expect(page.getByRole("navigation", { name: "主要導覽" }).getByRole("link", { name: "私人工作台" })).toHaveAttribute("aria-current", "page");
   await expect(page.getByRole("navigation", { name: "主要導覽" }).getByRole("link", { name: "公開文獻索引" })).toBeVisible();
 });
+
+test('publication notices remain separate from the quoted study design on small screens', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 820 });
+  const item = { title: 'ACL systematic review and meta-analysis', url: 'https://doi.org/10.1000/primary', year: 2026,
+    source: 'Test Journal', free: false, tldr: '原文結果', region: '膝', disease: '膝痛', themes: [], populations: [] };
+  const items = [item, { ...item, title: 'RETRACTION: ' + item.title, url: 'https://doi.org/10.1000/notice' },
+    { ...item, title: 'Corrigendum to ' + item.title, url: 'https://doi.org/10.1000/erratum' }];
+  await page.route('**/data/reviews-index.json', route => route.fulfill({ json: { meta: { updated: '2026-12-01', total: items.length, freeCount: 0 },
+    axes: { region: [{ key: '膝', count: items.length }], theme: [], population: [] }, items } }));
+  const area = page.getByRole('region', { name: '搜尋結果' });
+  await page.goto('/?type=統合分析');
+  await expect(area.getByRole('listitem')).toHaveCount(1);
+  await expect(area).toContainText('原文結果');
+  await page.goto('/?type=更正通知');
+  await expect(area.getByRole('listitem')).toHaveCount(1);
+  await expect(area.getByLabel('出版提醒')).toContainText('待確認');
+  await expect(area).not.toContainText('原文結果');
+  await page.goto('/?q=撤稿');
+  await expect(area.getByLabel('出版提醒')).toContainText('撤稿通知');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('an identifier-bound overlay stays with one of two identical titles across search and bookmarks', async ({ page }) => {
+  const paper = { title: 'Two distinct reviews of knee injuries', year: 2026, source: 'Journal', free: false, tldr: null, region: '膝', disease:'膝痛', themes: [], populations: [] };
+  const items = ['900101','900102'].map(pmid=>({ ...paper, pmid, doi:'10.1000/'+pmid, url:'https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/' }));
+  const a = 'doi:10.1000/900101', b = 'pmid:900102';
+  const provenance = Object.fromEntries(items.map(({pmid,doi,url},i)=>[i ? b : a, {pmid,doi,basis:'pubmed-abstract',sourceUrl:url,sourceVerifiedAt:'2026-12-01T00:00:00.000Z'}]));
+  await page.route('**/data/reviews-index.json', route=>route.fulfill({json:{meta:{updated:'2026-12-01',total:2,freeCount:0},axes:{region:[{key:'膝',count:2}],theme:[],population:[]},items}}));
+  await page.route('**/data/summaries.json',route=>route.fulfill({json:{summaries:{[a]:'第一篇的摘要',[b]:'第二篇的摘要'},provenance}}));
+  await page.goto('/?q=900101');
+  const area = page.getByRole('region', { name: '搜尋結果' });
+  await expect(area).toContainText('第一篇的摘要');
+  await expect(area).not.toContainText('第二篇的摘要');
+  await area.getByRole('button',{name:'收藏',exact:true}).click();
+  await page.getByRole('searchbox').first().fill('900102');
+  await expect(area).toContainText('第二篇的摘要');
+  await expect(area).not.toContainText('第一篇的摘要');
+  await expect(area.getByRole('button',{name:'收藏',exact:true})).toBeVisible();
+});

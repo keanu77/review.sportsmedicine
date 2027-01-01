@@ -1,4 +1,10 @@
 import { useId, useMemo, useState } from "react";
+import { hideStudySummary } from "../shared/publication-notices.mjs";
+import { publicationStatus } from "./publicationStatus";
+import PublicationNotice from "./PublicationNotice";
+import SummaryReview from "./SummaryReview";
+import { summaryFinding } from "./summaryFindings";
+import { articleUrl, correspondenceGuide, displayTitle, evidenceLabels, isAiSummary } from "./catalogVerification";
 import { toBibTeXBatch, toRISBatch, toVancouver } from "./citation";
 import { LIBRARY_MAX_BYTES } from "./libraryStorage";
 import type { ReadStatus } from "./libraryStorage";
@@ -80,28 +86,30 @@ export default function LibraryPanel({ library, onOpen }: LibraryPanelProps) {
     {library.storageStatus === "loading" ? <p role="status">正在讀取本機文獻庫…</p> : visible.length === 0 ? <p className="py-3 text-sm">{saved.length ? "這個閱讀狀態目前沒有文獻。" : "在文獻旁按下收藏，即可保存書目與摘要，並安排待讀或已讀狀態。"}</p> : <ul className="divide-y divide-line dark:divide-line-dark">
       {visible.map(entry => <li key={entry.id} className="space-y-3 py-4">
         <div className="flex items-start gap-3">
-          <label className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center print:hidden"><input type="checkbox" className="h-5 w-5 accent-brand" checked={selected.has(entry.id)} aria-label={`勾選文獻：${entry.snapshot?.title ?? entry.id}`} onChange={event => setSelected(previous => { const next = new Set(previous); if (event.target.checked) next.add(entry.id); else next.delete(entry.id); return next; })} /></label>
+          <label className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center print:hidden"><input type="checkbox" className="h-5 w-5 accent-brand" checked={selected.has(entry.id)} aria-label={`勾選文獻：${entry.snapshot ? displayTitle(entry.snapshot) : entry.id}`} onChange={event => setSelected(previous => { const next = new Set(previous); if (event.target.checked) next.add(entry.id); else next.delete(entry.id); return next; })} /></label>
           <div className="min-w-0 flex-1">
-            <h3 className="break-words font-semibold text-ink dark:text-ink-dark" lang={entry.snapshot ? "en" : undefined}>{entry.snapshot?.title ?? `舊收藏：${entry.id}`}</h3>
+            <h3 className="break-words font-semibold text-ink dark:text-ink-dark" lang={entry.snapshot?.bibliography?.source === "BJSM Blog" ? "zh-Hant" : entry.snapshot ? "en" : undefined}>{entry.snapshot ? displayTitle(entry.snapshot) : `舊收藏：${entry.id}`}</h3>
             {entry.snapshot ? <p className="mt-1 text-sm text-muted dark:text-muted-dark">{entry.snapshot.journal || entry.snapshot.source} · {entry.snapshot.year ?? "年份未提供"}</p> : <p className="mt-1 text-sm">這篇舊收藏尚無書目快照，可能已離開目前索引。識別碼仍保留在 JSON 備份中。</p>}
           </div>
         </div>
+        {entry.snapshot && <PublicationNotice item={entry.snapshot} detail />}
         <div className="flex flex-wrap items-center gap-2 print:hidden">
           <label className="flex min-h-11 items-center gap-2 text-sm">閱讀狀態
-            <select aria-label={`閱讀狀態：${entry.snapshot?.title ?? entry.id}`} className="min-h-11 rounded-lg border border-linestrong bg-surface px-2 dark:border-linestrong-dark dark:bg-surface-dark" value={entry.readStatus} onChange={event => library.setReadStatus(entry.id, event.target.value as ReadStatus, entry.snapshot ?? undefined)}><option value="pending">待讀</option><option value="read">已讀</option></select>
+            <select aria-label={`閱讀狀態：${entry.snapshot ? displayTitle(entry.snapshot) : entry.id}`} className="min-h-11 rounded-lg border border-linestrong bg-surface px-2 dark:border-linestrong-dark dark:bg-surface-dark" value={entry.readStatus} onChange={event => library.setReadStatus(entry.id, event.target.value as ReadStatus, entry.snapshot ?? undefined)}><option value="pending">待讀</option><option value="read">已讀</option></select>
           </label>
-          <button type="button" className={button} aria-label={`取消收藏：${entry.snapshot?.title ?? entry.id}`} onClick={() => library.toggleStar(entry.id, entry.aliases, entry.snapshot ?? undefined)}>取消收藏</button>
+          <button type="button" className={button} aria-label={`取消收藏：${entry.snapshot ? displayTitle(entry.snapshot) : entry.id}`} onClick={() => library.toggleStar(entry.id, entry.aliases, entry.snapshot ?? undefined)}>取消收藏</button>
           {entry.snapshot && onOpen && <button type="button" className={button} onClick={() => onOpen(entry.snapshot!)}>開啟文獻詳情</button>}
         </div>
         {entry.snapshot && <details className="rounded-lg bg-surface-alt p-3 text-sm dark:bg-surface-altdark">
           <summary className="cursor-pointer py-1 font-medium">查閱保存的摘要與書目</summary>
           <div className="mt-3 space-y-3 break-words">
-            <p>{entry.snapshot.tldr || entry.snapshot.abstract?.text || "未保存摘要。"}</p>
+            {!hideStudySummary(publicationStatus(entry.snapshot)) && (summaryFinding(entry.snapshot) ? <SummaryReview item={entry.snapshot} detail /> : <p>{entry.snapshot.tldr || entry.snapshot.abstract?.text || (correspondenceGuide(entry.snapshot) ? `書信導讀（僅依書目與引文整理）　${correspondenceGuide(entry.snapshot)?.text}` : "未保存摘要。")}</p>)}
             {!entry.snapshot.tldr && entry.snapshot.abstract && <p className="text-xs text-muted dark:text-muted-dark">{entry.snapshot.abstract.excerptOnly ? "原文摘要節錄（非完整摘要），來源：" : "原文摘要來源："}<a className="underline" href={entry.snapshot.abstract.sourceUrl} target="_blank" rel="noopener noreferrer">{entry.snapshot.abstract.source}</a> · {entry.snapshot.abstract.verifiedAt.slice(0, 10)}</p>}
-            {entry.snapshot.tldrSource === "local-llm" && <p className="text-xs text-muted dark:text-muted-dark">AI 摘要，未經人工核對。</p>}
+            {isAiSummary(entry.snapshot) && <p className="text-xs text-muted dark:text-muted-dark">AI 摘要，未經人工核對。</p>}
+            {entry.snapshot.summaryEvidence && <p className="text-xs">{entry.snapshot.summaryEvidence.trace === "retrospective" && "回溯核對 · "}<a className="underline" href={entry.snapshot.summaryEvidence.sourceUrl} target="_blank" rel="noopener noreferrer">{evidenceLabels[entry.snapshot.summaryEvidence.basis]}</a> · {entry.snapshot.summaryEvidence.sourceVerifiedAt.slice(0,10)}</p>}
             <p>{toVancouver(entry.snapshot)}</p>
             <p className="text-xs text-muted dark:text-muted-dark">書目欄位缺漏時不會自動補造；引用前請回溯原文確認。</p>
-            <a href={entry.snapshot.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-brand underline dark:text-brand-dark" onClick={() => library.markRead(entry.id, entry.snapshot!)}>原始文獻 ↗</a>
+            <a href={articleUrl(entry.snapshot)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-brand underline dark:text-brand-dark" onClick={() => library.markRead(entry.id, entry.snapshot!)}>原始文獻 ↗</a>
           </div>
         </details>}
       </li>)}

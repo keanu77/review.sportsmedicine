@@ -1,0 +1,20 @@
+export type NoticeKind = "retraction" | "correction" | "concern";
+export type PaperRef = { pmid: string; doi?: string | null };
+export type Relation = { kind: NoticeKind; article: PaperRef; notice: PaperRef };
+export type PublicationForm = NoticeKind | "retracted" | "letter" | "editorial";
+export type NoticeSnapshot = { version: 1; checkedAt: string; checkedPmids: string[]; relations: Relation[];
+  forms?: (PaperRef & { type: PublicationForm })[] };
+export type PublicationStatus = {
+  kind: NoticeKind; role: "notice" | "article"; label: string; verifiedAt?: string;
+  pairs: { kind: NoticeKind; role: "notice" | "article"; target: PaperRef; here: PaperRef; local: boolean }[];
+};
+export const noticeNames: { readonly retraction: "撤稿通知"; readonly concern: "關切聲明"; readonly correction: "更正通知" };
+export function publicationMessage(status: PublicationStatus | null): string;
+export function hideStudySummary(status: PublicationStatus | null): boolean;
+export function correctionDetail(pair: PublicationStatus["pairs"][number]): { text: string; url: string } | undefined;
+export function publicationReference(status: PublicationStatus | null): string;
+export const articleNames: Record<NoticeKind,string>;
+export function noticeFromTitle(title: string): NoticeKind | null;
+export function indexedForm(data: NoticeSnapshot): (item: {pmid?: string | null; doi?: string | null}) => PublicationForm | undefined;
+export function publicationIndex(data: NoticeSnapshot): (item: { pmid?: string | null; doi?: string | null; title: string; url?: string }) => PublicationStatus | null;
+export function validateNotices(value: unknown): NoticeSnapshot;
