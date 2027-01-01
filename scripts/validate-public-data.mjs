@@ -1,5 +1,6 @@
 // Trusted publisher validation; no npm dependencies.
 import { validateIndex } from './validate-index.mjs';
+import reviewedLinks from '../data/catalog-links.json' with { type: 'json' };
 const fail = () => { throw new Error('Monthly artifact rejected: invalid public data'); };
 function shape(v, keys) {
   if (!v || typeof v !== 'object' || Array.isArray(v) || Object.keys(v).some(k => !keys.includes(k))) fail();
@@ -84,8 +85,16 @@ const citationStrings = ['doi', 'pmid', 'pmcid', 'journal', 'volume', 'issue', '
 const bibliographyKeys = ['title', 'year', 'firstPublicationDate', ...citationStrings, 'authors', 'source', 'sourceUrl', 'verifiedAt', 'matchMethod', 'fullText', 'abstract'];
 function bibliographyRecord(v) {
   shape(v, bibliographyKeys); string(v.title, false); year(v.year); strings(v.authors);
-  if (v.title.length > 3000 || !['Europe PMC', 'Crossref'].includes(v.source) || !['identifier', 'exact-title-year'].includes(v.matchMethod)) fail();
+  if (v.title.length > 3000) fail();
   url(v.sourceUrl); timestamp(v.verifiedAt);
+  if (v.matchMethod === 'publisher-url') {
+    const link = new URL(v.sourceUrl);
+    publicHttps(v.sourceUrl);
+    const blog = v.source === 'BJSM Blog' && link.hostname === 'blogs.bmj.com' && /^\/bjsm\/\d{4}\/\d{2}\/\d{2}\/[^/]+\/$/.test(link.pathname);
+    const guideline = v.source === 'AAOS' && link.hostname === 'www.aaos.org' && /^\/globalassets\/quality-and-practice-resources\/.+\.pdf$/.test(link.pathname);
+    const reviewed = reviewedLinks.some(r => r.source === v.source && r.url === v.sourceUrl && (r.publishedTitle || r.title) === v.title);
+    if (!reviewed || (!blog && !guideline) || link.search || link.hash || v.doi || v.pmid || v.pmcid || v.abstract || v.fullText) fail();
+  } else if (!['Europe PMC', 'Crossref'].includes(v.source) || !['identifier', 'exact-title-year'].includes(v.matchMethod)) fail();
   for (const key of citationStrings) optional(v, key, string);
   optional(v, 'firstPublicationDate', date);
   optional(v, 'fullText', value => fullText(value, v), false);

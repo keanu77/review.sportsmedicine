@@ -4,18 +4,23 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { validateNewItems } from './validate-public-data.mjs';
+import notices from '../data/publication-notices.json' with { type: 'json' };
+import { publicationIndex, publicationReference, publicationMessage, validateNotices } from '../shared/publication-notices.mjs';
 
 const SITE = 'https://review.sportsmedicine.tw';
 const esc = text => String(text ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-export function buildFeed(data) {
+export function buildFeed(data, noticeData = notices) {
   validateNewItems(data);
+  const lookup = publicationIndex(validateNotices(noticeData));
   const updated = `${data.batch ?? data.syncedAt}T00:00:00Z`;
   const entries = data.items.map(item => {
     const taxonomy = [item.region, ...(item.diseases ?? [item.disease])].filter(Boolean).join(' · ');
-    const summary = item.tldr ? `${item.tldr}\n\n${taxonomy}` : taxonomy;
+    const status = lookup(item);
+    const reading = status ? publicationReference(status) + '。' + publicationMessage(status) : item.tldr;
+    const summary = reading ? `${reading}\n\n${taxonomy}` : taxonomy;
     return `  <entry>
-    <title>${esc(item.title)}</title>
+    <title>${esc(status ? '【' + status.label + '】' + item.title : item.title)}</title>
     <link href="${esc(item.freeUrl || item.url)}"/>
     <id>${esc(item.pmid ? `${SITE}/#pmid-${item.pmid}` : item.url)}</id>
     <updated>${updated}</updated>

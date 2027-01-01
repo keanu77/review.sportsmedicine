@@ -60,6 +60,15 @@ export function canonicalPaperId(item: Item): string {
   return source?.startsWith("10.") ? `doi:${source}` : source?.toLowerCase() || `title:${paperKey(item)}`;
 }
 
+/** Never use saved aliases or a normalized title to bind new annotations. */
+export function overlayIds(item: Item): string[] {
+  const { doi, pmid, pmcid } = identifiersOf(item);
+  const ids = [doi && "doi:" + doi, pmid && "pmid:" + pmid, pmcid?.toLowerCase()].filter(Boolean) as string[];
+  if (!ids.length && item.bibliography?.matchMethod === "publisher-url" && item.bibliography.sourceUrl === item.url)
+    ids.push("url:" + item.url);
+  return ids;
+}
+
 export function paperAliases(item: Item): string[] {
   const ids = identifiersOf(item);
   return [...new Set([canonicalPaperId(item), paperKey(item), `title:${paperKey(item)}`, ...(item.identityAliases ?? []),
@@ -113,7 +122,8 @@ export function uniquePapers(items: Item[]): Item[] {
         issue: existing.issue ?? incoming.issue, pages: existing.pages ?? incoming.pages,
         bibliography: existing.bibliography ?? incoming.bibliography,
         free: existing.free || incoming.free, freeUrl: existing.freeUrl ?? incoming.freeUrl,
-        tldr: existing.tldr ?? incoming.tldr, impactFactor: existing.impactFactor ?? incoming.impactFactor,
+        ...(existing.tldr == null && incoming.tldr ? { tldr: incoming.tldr, tldrSource: incoming.tldrSource, summaryEvidence: incoming.summaryEvidence } : {}),
+        impactFactor: existing.impactFactor ?? incoming.impactFactor,
       };
     }
     for (const alias of aliases) group.aliases.add(alias);

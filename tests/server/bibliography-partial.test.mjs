@@ -9,7 +9,9 @@ const repo = new URL('../../', import.meta.url).pathname;
 
 test('a Europe PMC outage publishes the verified bibliography instead of blocking the month', () => {
   const root = mkdtempSync(join(tmpdir(), 'bibliography-'));
-  for (const name of ['scripts', 'src', 'package.json']) cpSync(join(repo, name), join(root, name), { recursive: true });
+  for (const name of ['scripts', 'src', 'shared', 'package.json', 'data/catalog-links.json', 'data/citation-checks.json', 'data/correspondence.json', 'data/publication-notices.json']) {
+    cpSync(join(repo, name), join(root, name), { recursive: true });
+  }
   symlinkSync(join(repo, 'node_modules'), join(root, 'node_modules'));
   mkdirSync(join(root, 'public/data'), { recursive: true });
   const kept = { title: 'Kept record', sourceUrl: 'https://europepmc.org/article/MED/1', pmid: '1', doi: '10.1000/kept', firstPublicationDate: null };

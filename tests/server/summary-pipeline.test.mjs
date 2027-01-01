@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { unsupportedNumbers } from '../../scripts/lib/summary-checks.mjs';
 import { identifiersConflict } from '../../scripts/lib/literature-keys.mjs';
-import { commitSummaries, resolvePmid } from '../../scripts/build-summaries.mjs';
+import { commitSummaries, rebuildBase, resolvePmid } from '../../scripts/build-summaries.mjs';
 import { auditExitCode, classifyAudit } from '../../scripts/audit-summaries.mjs';
 import { buildNewItems } from '../../scripts/build-new-items.mjs';
 
@@ -66,6 +66,23 @@ test('--all rebuild only replaces the published summaries after a clean run', ()
   const incremental = commitSummaries(outPath, { summaries: { fresh: '新摘要', more: '再一篇' } }, { redoAll: false, externalErrors: 5 });
   assert.equal(incremental.replaced, true, 'incremental runs only add, so partial progress is still published');
   assert.equal(JSON.parse(readFileSync(outPath, 'utf8')).count, 2);
+});
+
+test('--all keeps wording that was corrected against the source', () => {
+  const saved = { version: 2, generatedAt: '2026-12-31', model: 'old', unbound: { summaries: { x: '舊' } },
+    summaries: { 'pmid:1': '已修訂', 'pmid:2': '模型摘要', 'pmid:3': '' },
+    provenance: { 'pmid:1': { basis: 'pubmed-abstract', sourceEdit: { editedAt: '2027-01-01T00:00:00.000Z', reason: 'r' } },
+      'pmid:2': { basis: 'pubmed-abstract' }, 'pmid:3': { sourceEdit: { editedAt: '2027-01-01T00:00:00.000Z', reason: 'r' } } },
+    attempts: { 'pmid:1': { status: 'generated' }, 'pmid:2': { status: 'generated' } } };
+  const before = JSON.stringify(saved);
+  const base = rebuildBase(saved, 'new');
+  assert.deepEqual(base.summaries, { 'pmid:1': '已修訂' });
+  assert.deepEqual(Object.keys(base.provenance), ['pmid:1']);
+  assert.deepEqual(Object.keys(base.attempts), ['pmid:1']);
+  assert.equal(base.model, 'new');
+  assert.deepEqual(base.unbound, saved.unbound);
+  assert.equal(JSON.stringify(saved), before, 'the published file is not mutated');
+  assert.deepEqual(rebuildBase({ summaries: { a: 'x' } }, 'new').summaries, {}, 'files without provenance still rebuild');
 });
 
 test('summary audit separates passed, mismatched and unverified records', () => {

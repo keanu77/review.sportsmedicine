@@ -1,7 +1,13 @@
 import { useState } from "react";
 import { copyText, toBibTeX, toVancouver } from "./citation";
 import { studyTypeLabel } from "./studyType";
+import { hideStudySummary } from "../shared/publication-notices.mjs";
+import { publicationForm, publicationStatus } from "./publicationStatus";
+import PublicationNotice from "./PublicationNotice";
+import SummaryReview from "./SummaryReview";
+import { summaryFinding } from "./summaryFindings";
 import { paperLink } from "./paperRoutes";
+import { articleUrl, correspondenceGuide, displayTitle, isAiSummary } from "./catalogVerification";
 import type { Item } from "./types";
 
 // 單篇文獻列。主索引的疾病展開清單、搜尋結果與「本月新增」共用。
@@ -81,7 +87,9 @@ export default function ReviewRow({
   const diseases = (item.diseases?.length ? item.diseases : [item.disease]).filter(
     Boolean,
   );
-  const evidence = studyTypeLabel(item.title);
+  const status = publicationStatus(item);
+  const evidence = publicationForm(item) ?? studyTypeLabel(displayTitle(item), item.bibliography?.source, status);
+  const guide = correspondenceGuide(item);
   const pubmedUrl = item.pmid
     ? `https://pubmed.ncbi.nlm.nih.gov/${item.pmid}/`
     : null;
@@ -96,23 +104,27 @@ export default function ReviewRow({
         )}
         <div className="min-w-0 flex-1">
           <a
-            href={item.url}
+            href={articleUrl(item)}
             target="_blank"
             rel="noopener noreferrer"
             onClick={onOpen}
             className="inline-block py-1 text-base font-semibold leading-snug text-ink underline-offset-2 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand dark:text-ink-dark dark:focus-visible:ring-brand-dark"
           >
-            <span lang="en">{item.title}</span>
+            <span lang={item.bibliography?.source === "BJSM Blog" ? "zh-Hant" : "en"}>{displayTitle(item)}</span>
             <span className="sr-only">（另開新分頁）</span>
           </a>
 
-          {item.tldr && (
+          <PublicationNotice item={item} />
+          {guide && <p className="mt-1 text-sm leading-relaxed text-body dark:text-body-dark">
+            <strong>書信導讀</strong>　{guide.text} <span className="text-xs">僅依書目與引文整理，未核對全文。</span>
+          </p>}
+          {!hideStudySummary(status) && item.tldr && (summaryFinding(item) ? <SummaryReview item={item} /> :
             <p className="mt-1 text-sm leading-relaxed text-body dark:text-body-dark">
               {item.tldr}
-              {item.tldrSource === "local-llm" && (
+              {isAiSummary(item) && (
                 <span
                   className="ml-1.5 whitespace-nowrap rounded border border-line px-1 py-px align-middle text-[10px] font-medium text-muted dark:border-line-dark dark:text-muted-dark"
-                  title="本句由本機語言模型自 PubMed 摘要生成，未經人工核對"
+                  title={item.summaryEvidence?.trace === "retrospective" ? "歷史 AI 摘要，已回溯核對書目，解讀待確認" : "AI 依來源摘要或期刊文章整理，尚未完成臨床評讀"}
                 >
                   AI 摘要
                 </span>
@@ -128,8 +140,8 @@ export default function ReviewRow({
               </span>
             )}
             <span lang="en">{item.source}</span>
-            {item.firstPublicationDate && <time dateTime={item.firstPublicationDate} title="Europe PMC 首次發表日期，部分日期可能由來源推定">首次發表 {item.firstPublicationDate}</time>}
-            {evidence && <span title="依標題推測文體，不代表本篇證據品質">{evidence}</span>}
+            {item.firstPublicationDate && <time dateTime={item.firstPublicationDate} title="日期來源見文獻詳情，部分日期可能由來源推定">首次發表 {item.firstPublicationDate}</time>}
+            {evidence && status?.role !== "notice" && <span title={publicationForm(item) || item.bibliography?.matchMethod === "publisher-url" ? "依出版來源標示" : "依標題推測文體，不代表本篇證據品質"}>{evidence}</span>}
             {typeof item.impactFactor === "number" && (
               <span className="tabular-nums text-muted dark:text-muted-dark">
                 <span aria-hidden="true">IF {item.impactFactor}</span>

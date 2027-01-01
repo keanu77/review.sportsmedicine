@@ -31,3 +31,17 @@ test('trusted validator rejects unsafe URLs, mismatched provenance and unlicense
     { abstract: { ...record.abstract, fabricatedClinicalReview: true } },
   ]) assert.throws(() => validateBibliography(bundle({ ...record, ...change })));
 });
+
+test('a checked publisher page never inherits the identifiers, abstract or access rights of a paper it discusses', () => {
+  const { records } = JSON.parse(readFileSync(new URL('../../public/data/bibliography.json', import.meta.url), 'utf8'));
+  for (const source of ['BJSM Blog', 'AAOS']) {
+    const page = records.find(r => r.source === source);
+    assert.ok(page);
+    assert.doesNotThrow(() => validateBibliography(bundle(page)));
+    for (const changes of [{ doi: '10.1234/related' }, { pmid: '123' }, { pmcid: 'PMC123' },
+      { abstract: record.abstract }, { fullText: record.fullText }, { title: 'Another publication' }, { sourceUrl: page.sourceUrl + '?tracking=1' },
+      { sourceUrl: 'https://blogs.bmj.com/bjsm/2022/10/24/unreviewed/' }]) {
+      assert.throws(() => validateBibliography(bundle({ ...page, ...changes })));
+    }
+  }
+});

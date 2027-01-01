@@ -2,7 +2,7 @@
 // 為全站文獻建立中文摘要疊加層 public/data/summaries.json。
 //
 // 為什麼要獨立成一個檔：reviews-index.json 每月會被上游**整檔覆蓋**，
-// 摘要寫回去下次同步就消失。疊加層以正規化標題為鍵，前端載入時合併，
+// 摘要寫回去下次同步就消失。疊加層以 DOI、PMID 或 PMCID 為鍵，前端載入時合併，
 // 因此同步只會帶來「還沒有摘要的新文獻」，既有成果不受影響。
 //
 // 為什麼不直接從標題生成：只讀標題產出的等於改寫標題，不會增加資訊量。
@@ -12,7 +12,7 @@
 //
 // 用法：
 //   node --import tsx scripts/build-summaries.mjs                 # 只補還沒有摘要的
-//   node --import tsx scripts/build-summaries.mjs --all           # 全部重做：先寫候選檔，整輪無外部錯誤才原子替換正式檔
+//   node --import tsx scripts/build-summaries.mjs --all           # 全部重做（保留已對照來源修正的文字）：先寫候選檔，整輪無外部錯誤才原子替換正式檔
 //   node --import tsx scripts/build-summaries.mjs --limit 50      # 先試跑 N 篇
 //   node --import tsx scripts/build-summaries.mjs --missing-only  # 只補前台完全缺摘要的文獻
 //   node --import tsx scripts/build-summaries.mjs --model <name>
@@ -21,8 +21,10 @@ import { existsSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { doiOf } from "./lib/literature-keys.mjs";
 import { unsupportedNumbers } from "./lib/summary-checks.mjs";
-import { createBibliographyIndex, overlayConflicts, selectBibliography } from "../src/enrich.ts";
-import { paperKey, uniquePapers } from "../src/identity.ts";
+import { createBibliographyIndex, enrichItems, overlayConflicts, resolveSummary, selectBibliography } from "../src/enrich.ts";
+import { canonicalPaperId, identifiersOf, overlayIds, paperKey, uniquePapers } from "../src/identity.ts";
+import { summaryEvidence } from "../src/catalogVerification.ts";
+import { publicationStatus } from "../src/publicationStatus.ts";
 import { verifiedAbstract } from "../src/sourceMetadata.ts";
 import { fullSourceCachePath } from "./source-cache.ts";
 
@@ -76,6 +78,18 @@ export function commitSummaries(outPath, out, { redoAll, externalErrors, final =
   if (!final || externalErrors > 0) return { replaced: false, path: candidate };
   renameSync(candidate, outPath);
   return { replaced: true, path: outPath };
+}
+
+/**
+ * `--all` 的起點。帶 `sourceEdit` 的文字是對照來源修正過的，
+ * 交回模型重寫會讓已更正的錯誤再次出現，所以原樣保留，其餘從空白重建。
+ */
+export function rebuildBase(saved, model) {
+  const edited = new Set(Object.entries(saved.provenance ?? {})
+    .filter(([key, source]) => source.sourceEdit && saved.summaries[key]?.trim()).map(([key]) => key));
+  const keep = (part) => Object.fromEntries(Object.entries(saved[part] ?? {}).filter(([key]) => edited.has(key)));
+  return { version: 2, generatedAt: null, model, summaries: keep("summaries"), provenance: keep("provenance"),
+    attempts: keep("attempts"), unbound: saved.unbound };
 }
 
 // ---------------------------------------------------------------- PMID 解析
@@ -163,13 +177,24 @@ function validate(text, abstract, title) {
 }
 
 /** Unresolved identities, excerpt-only inputs and conflicted overlays never reach the model. */
-export function sourceForSummary(item, bibliography, conflicts = new Map()) {
-  if (conflicts.has(paperKey(item))) return { reason: "conflicting-identifiers-for-title-overlay" };
+export function sourceForSummary(item, bibliography, conflicts = new Map(), destination) {
+  if (conflicts.has(paperKey(item)) && (!destination || !overlayIds(item).includes(destination)))
+    return { reason: "conflicting-identifiers-for-title-overlay" };
   const source = selectBibliography(item, bibliography);
   if (!source) return { reason: "source-bibliography-unresolved" };
+  const status = publicationStatus(item);
+  if (status?.role === "notice" || status?.kind === "retraction" || status?.kind === "concern")
+    return { reason: "publication-status-needs-review" };
   const abstract = verifiedAbstract(source.abstract, source.sourceUrl);
   if (abstract?.excerptOnly) return { reason: "full-source-abstract-not-cached" };
-  return abstract ? { abstract } : { reason: "abstract-not-supplied-by-source" };
+  if (!abstract) return { reason: "abstract-not-supplied-by-source" };
+  const { pmid, pmcid, doi } = identifiersOf({ ...source, url: "" });
+  const evidence = summaryEvidence(item, {
+    ...(pmid && {pmid}), ...(pmcid && {pmcid}), ...(doi && {doi}),
+    basis: abstract.source === "PubMed" ? "pubmed-abstract" : "europepmc-abstract",
+    sourceUrl: abstract.sourceUrl, sourceVerifiedAt: abstract.verifiedAt,
+  });
+  return evidence ? { abstract, evidence } : { reason: "source-identity-mismatch" };
 }
 
 // ---------------------------------------------------------------- 主流程
@@ -186,15 +211,16 @@ async function main() {
     return cached?.verifiedAt === record.verifiedAt ? cached : record;
   }));
   const conflicts = overlayConflicts(index.items, lookup);
-  const papers = uniquePapers(index.items).map(item => ({ key: paperKey(item), item }));
-  const out = REDO_ALL
-    ? { generatedAt: null, model: MODEL, summaries: {}, provenance: {}, attempts: {} }
-    : readJson(OUT_PATH, { generatedAt: null, model: MODEL, summaries: {} });
+  const papers = uniquePapers(enrichItems(index.items, {}, {}, lookup))
+    .map(item => ({ key: overlayIds(item)[0] || canonicalPaperId(item), item }));
+  const saved = readJson(OUT_PATH, { generatedAt: null, model: MODEL, summaries: {} });
+  const out = REDO_ALL ? rebuildBase(saved, MODEL) : saved;
   out.provenance ??= {};
   out.attempts ??= {};
   // Fill genuinely absent reading summaries first; an upstream tldr can remain while the durable overlay catches up.
-  const todo = papers.filter(({ key }) => !out.summaries[key])
-    .filter(({ item }) => !flag("--missing-only") || !item.tldr)
+  const blocked = new Set(conflicts.keys());
+  const todo = papers.filter(({ item }) => !resolveSummary(item, out.summaries, out.provenance, blocked))
+    .filter(({ item }) => REDO_ALL || !flag("--missing-only") || !item.tldr)
     .sort((a, b) => Number(Boolean(a.item.tldr)) - Number(Boolean(b.item.tldr))).slice(0, LIMIT);
   console.log(`唯一文獻 ${papers.length} 篇｜待處理 ${todo.length} 篇｜模型 ${MODEL}｜僅使用書目層已核對摘要`);
   let externalErrors = 0, ok = 0, skipped = 0, done = 0;
@@ -205,7 +231,9 @@ async function main() {
   };
   for (const p of todo) {
     done++;
-    const { abstract, reason } = sourceForSummary(p.item, lookup, conflicts);
+    // An obsolete identifier or source entry must be examined, never overwritten automatically.
+    const { abstract, evidence, reason } = overlayIds(p.item).some(key => out.summaries[key])
+      ? { reason: "source-identity-mismatch" } : sourceForSummary(p.item, lookup, conflicts, p.key);
     const checkedAt = new Date().toISOString();
     if (reason) {
       out.attempts[p.key] = { status: "blocked", reason, checkedAt };
@@ -219,22 +247,22 @@ async function main() {
           skipped++;
         } else {
           out.summaries[p.key] = summary;
-          out.provenance[p.key] = { sourceUrl: abstract.sourceUrl, sourceVerifiedAt: abstract.verifiedAt, generatedAt: checkedAt, model: MODEL };
+          out.provenance[p.key] = { ...evidence, generatedAt: checkedAt, model: MODEL };
           out.attempts[p.key] = { status: "generated", checkedAt };
           ok++;
         }
       } catch (error) {
         externalErrors++; skipped++;
-        out.attempts[p.key] = { status: "failed", reason: `local-model-unavailable: ${String(error).slice(0, 100)}`, checkedAt };
+        out.attempts[p.key] = { status: "failed", reason: "local-model-unavailable", checkedAt };
       }
     }
     // Persist each result so interruption or source gaps do not erase the incremental backlog.
-    stamp();
+    if (ok) stamp();
     commitSummaries(OUT_PATH, out, { redoAll: REDO_ALL, externalErrors, final: false });
     console.log(JSON.stringify({ done, total: todo.length, generated: ok, skipped, key: p.key, status: out.attempts[p.key].status }));
   }
 
-  stamp();
+  if (ok) stamp();
   const result = commitSummaries(OUT_PATH, out, { redoAll: REDO_ALL, externalErrors: externalErrors + (REDO_ALL ? skipped : 0) });
   const total = Object.keys(out.summaries).length;
   console.log(`\r本輪新增 ${ok} 篇、略過 ${skipped} 篇；疊加層共 ${total} 篇 → ${result.path}      `);

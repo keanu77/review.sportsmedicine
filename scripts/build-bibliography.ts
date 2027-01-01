@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 import { join } from "node:path";
 import { identifiersOf, paperAliases, canonicalPaperId, uniquePapers, normalizedTitle } from "../src/identity.ts";
 import { createBibliographyIndex, selectBibliography } from "../src/enrich.ts";
+import { reviewedLink } from "../src/catalogVerification.ts";
 import { publicBibliographyRecord, resolveCandidates, type EuropePmcResult } from "./bibliography-source.ts";
 import { bibliographyCacheDir, fullSourceCachePath } from "./source-cache.ts";
 import type { BibliographyData, BibliographyEntry, Item, ReviewsData } from "../src/types.ts";
@@ -38,6 +39,9 @@ const allItems = uniquePapers(input.items);
 const initialIndex = createBibliographyIndex(records);
 const pending = allItems.filter(item => {
   const existing = selectBibliography(item, initialIndex);
+  // Europe PMC cannot refresh publisher pages or Crossref-only entries.
+  // Recheck them separately against their original publishing source.
+  if (existing && existing.source !== "Europe PMC" && reviewedLink(item)) return false;
   // Backfill older overlays once; explicit null means the source did not provide a date.
   return refresh || reprocess || !existing || !Object.hasOwn(existing, "firstPublicationDate") || !Object.hasOwn(existing, "abstract") || !existing.fullText
     || !Number.isFinite(Date.parse(existing.verifiedAt)) || Date.now() - Date.parse(existing.verifiedAt) >= cacheTtl;
@@ -109,6 +113,8 @@ async function save() {
 }
 const quote = (value: string) => `"${value.replace(/["\\]/g, " ")}"`;
 const identifierQuery = (item: Item) => {
+  const link = reviewedLink(item);
+  if (link?.doi) return `DOI:${quote(link.doi)}`;
   const ids = identifiersOf(item);
   if (ids.doi) return `DOI:${quote(ids.doi)}`;
   if (ids.pmid) return `(EXT_ID:${ids.pmid} AND SRC:MED)`;

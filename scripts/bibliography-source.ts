@@ -1,5 +1,6 @@
 import { compatibleIdentifiers, identifiersOf, normalizedTitle } from "../src/identity.ts";
 import { selectBibliography } from "../src/enrich.ts";
+import { reviewedLink } from "../src/catalogVerification.ts";
 import { publicationDate } from "../src/publicationDate.ts";
 import { publicHttpsUrl } from "../src/sourceMetadata.ts";
 import type { BibliographyEntry, FullTextMetadata, Item, SourceAbstract } from "../src/types.ts";
@@ -65,7 +66,7 @@ export function sourceFullText(raw: EuropePmcResult, sourceUrl: string, verified
 export function europePmcRecord(raw: EuropePmcResult, verifiedAt: string): BibliographyEntry {
   const sourceUrl = `https://europepmc.org/article/${encodeURIComponent(raw.source)}/${encodeURIComponent(raw.id)}`;
   return {
-    title: raw.title || "", year: /^\d{4}$/.test(raw.pubYear || "") ? Number(raw.pubYear) : null,
+    title: plainText(raw.title || ""), year: /^\d{4}$/.test(raw.pubYear || "") ? Number(raw.pubYear) : null,
     firstPublicationDate: publicationDate(raw.firstPublicationDate),
     ...identifiersOf({ ...raw, url: "" }),
     authors: (raw.authorList?.author ?? []).map(author => author.fullName || author.collectiveName || "").filter(Boolean),
@@ -110,5 +111,5 @@ export function resolveCandidates(item: Item, raw: EuropePmcResult[], verifiedAt
   if (!selected) return { reason: raw.length ? "identity-or-title-conflict" : "no-exact-source-match" };
   const ids = identifiersOf(item), found = identifiersOf({ ...selected, url: "" });
   const exact = (["doi", "pmid", "pmcid"] as const).some(key => ids[key] && ids[key] === found[key]);
-  return { record: { ...selected, matchMethod: exact ? "identifier" : "exact-title-year" } };
+  return { record: { ...selected, matchMethod: exact || reviewedLink(item)?.doi ? "identifier" : "exact-title-year" } };
 }

@@ -8,7 +8,9 @@ import Topics, { TOPICS, TopicLinks } from "./Topics";
 import DataHealth from "./DataHealth";
 import { EMPTY_FACETS, FACETS, FACET_LABELS, matchesFacets } from "./facets";
 import { paperLink, paperSlug, paperSlugFromPath, safeIndexReturn } from "./paperRoutes";
+import { displayTitle } from "./catalogVerification";
 import { studyTypeOf } from "./studyType";
+import { publicationForm, publicationStatus } from "./publicationStatus";
 import NewThisMonth from "./NewThisMonth";
 import ReviewRow from "./ReviewRow";
 import { toneByIndex, toneOf, toneVars } from "./regionGroups";
@@ -94,7 +96,7 @@ export default function ReviewsIndex() {
     try { return JSON.parse(document.getElementById("paper-data")?.textContent || "null") || undefined; } catch { return undefined; }
   });
   const [data, setData] = useState<ReviewsData | null>(initialPaper ? { meta: { updated: "", total: 1, freeCount: initialPaper.free ? 1 : 0 }, axes: { region: [], theme: [], population: [] }, items: [initialPaper] } : null);
-  const [summaries, setSummaries] = useState<Record<string, string>>({});
+  const [summaries, setSummaries] = useState<Pick<SummariesData, "summaries" | "provenance">>({ summaries: {} });
   const [tags, setTags] = useState<TagsData["tags"]>({});
   const [bibliography, setBibliography] = useState<BibliographyEntry[]>(initialPaper?.bibliography ? [initialPaper.bibliography] : []);
   const bibliographyIndex = useMemo(() => createBibliographyIndex(bibliography), [bibliography]);
@@ -149,7 +151,7 @@ export default function ReviewsIndex() {
     fetch(`${import.meta.env.BASE_URL}data/summaries.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d: SummariesData | null) => {
-        if (d && d.summaries) setSummaries(d.summaries);
+        if (d && d.summaries) setSummaries(d);
       })
       .catch(() => {
         /* 摘要是加值資訊，載入失敗就沿用資料本身的 tldr */
@@ -193,7 +195,7 @@ export default function ReviewsIndex() {
   // 不用分類器結果取代上游——對檢索工具而言漏掉一篇相關文獻，比多收一篇無關的嚴重。
   const merged: Item[] = useMemo(() => {
     if (!data) return [];
-    return enrichItems(data.items, summaries, tags, bibliographyIndex);
+    return enrichItems(data.items, summaries.summaries, tags, bibliographyIndex, data.items, summaries.provenance);
   }, [data, summaries, tags, bibliographyIndex]);
 
   const library = useLibrary(merged);
@@ -232,7 +234,7 @@ export default function ReviewsIndex() {
       merged.filter((it) => {
         if (!matchesPublicationWindow(it.firstPublicationDate, dateFrom && dateTo ? { from: dateFrom, to: dateTo } : null)) return false;
         if (view.year && String(it.year) !== view.year) return false;
-        if (view.type && studyTypeOf(it.title) !== view.type) return false;
+        if (view.type && (publicationForm(it) ?? studyTypeOf(displayTitle(it), it.bibliography?.source, publicationStatus(it))) !== view.type) return false;
         if (freeOnly && !it.free) return false;
         if (showStarred && !starSet.has(canonicalPaperId(it))) return false;
         return matchesQuery(it, tokens);
@@ -445,9 +447,9 @@ export default function ReviewsIndex() {
             </select>
           </label>
           <label className="flex min-w-0 flex-col items-stretch gap-1 text-xs sm:flex-row sm:items-center sm:gap-2">文體
-            <select aria-label="文體（由標題推測）" value={view.type} onChange={e => setView({ type: e.target.value })} className="min-h-11 min-w-0 flex-1 rounded border border-linestrong bg-surface px-2 text-sm dark:bg-surface-altdark dark:border-linestrong-dark">
+            <select aria-label="文體（依來源或標題判定）" value={view.type} onChange={e => setView({ type: e.target.value })} className="min-h-11 min-w-0 flex-1 rounded border border-linestrong bg-surface px-2 text-sm dark:bg-surface-altdark dark:border-linestrong-dark">
               <option value="">所有文體</option>
-              {["系統性回顧", "統合分析", "傘狀回顧", "範疇回顧", "敘述性回顧", "指引", "共識"].map(type => <option key={type}>{type}</option>)}
+              {["系統性回顧", "統合分析", "傘狀回顧", "範疇回顧", "敘述性回顧", "指引", "共識", "指引評析", "讀者來函", "作者回覆", "期刊部落格", "社論", "撤稿通知", "更正通知", "關切聲明"].map(type => <option key={type}>{type}</option>)}
             </select>
           </label>
           {(view.period || view.year || view.type) && <button type="button" className="min-h-11 rounded px-2 text-sm text-brand dark:text-brand-dark" onClick={() => setView({ period: "", year: "", type: "" })}>清除時間、年份與文體</button>}
@@ -456,7 +458,7 @@ export default function ReviewsIndex() {
         {FACETS.some(key => view[key]) && <div className="flex flex-wrap gap-2" aria-label="已選篩選條件">{FACETS.filter(key => view[key]).map(key => <button key={`${key}:${view[key]}`} type="button" onClick={() => setView({ [key]: "" })} className="motion-feedback min-h-9 rounded-full border border-line bg-surface-alt px-3 text-xs text-brand dark:border-line-dark dark:bg-surface-altdark dark:text-brand-dark" aria-label={`移除${FACET_LABELS[key]}篩選：${view[key]}`}>{view[key]} ×</button>)}</div>}
         {(FACETS.some(key => view[key]) || freeOnly || view.year || view.period || view.type || showStarred) && <button type="button" className="min-h-9 text-xs text-brand underline dark:text-brand-dark" onClick={() => { setView({ ...EMPTY_FACETS, free: false, year: "", type: "", period: "" }); setShowStarred(false); }}>清除所有篩選</button>}
         {dateWindow && <p className="text-xs text-muted dark:text-muted-dark" role="status">
-          {PUBLICATION_PERIODS.find(period => period.value === view.period)?.label}：{dateWindow.from} 至 {dateWindow.to}（含當日）。依 Europe PMC 首次發表日期篩選，部分日期由來源推定；未提供日期的文獻不納入。
+          {PUBLICATION_PERIODS.find(period => period.value === view.period)?.label}：{dateWindow.from} 至 {dateWindow.to}（含當日）。依首次發表日期篩選，部分日期由來源推定。未提供完整日期的文獻不納入。
         </p>}
         {showStarred && stars.length === 0 && <p role="status" className="text-sm">收藏清單已清空。取消「只看收藏」即可繼續瀏覽。</p>}
 
@@ -829,9 +831,8 @@ function Footer({ jcrYear }: { jcrYear: string }) {
         本索引僅供教育與研究參考，不構成診療建議。AI 摘要與分類可能有誤，引用前請回溯原始文獻與 DOI。
       </p>
       <p>
-        文體由標題自動推導（系統性回顧／統合分析／指引／共識…），未經人工核對；
-        文體不等同證據品質；少數文獻無法判定則不標示。標示「AI 摘要」者，該句由本機語言模型自 PubMed
-        摘要原文濃縮而成，同樣未經人工核對，臨床判讀請以原始文獻為準。
+        文體依出版來源或標題判定，未經人工逐篇核對。
+        文體不代表證據品質。AI 摘要依原始摘要或期刊文章整理，未經逐篇臨床評讀。書信導讀只列議題與引文，不能據此推論作者立場。
       </p>
       <p>
         免費全文區分來源已列出的開放連結與上游推測；來源查核日期見文獻詳情。可免費閱讀不代表可重製，授權以原始來源為準。

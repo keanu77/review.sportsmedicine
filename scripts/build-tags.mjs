@@ -10,12 +10,15 @@
 // 所以流程是：寬鬆關鍵字前篩 → 取 PubMed 摘要原文 → 本機 LLM 依明確準則判定。
 //
 // 用法：
-//   node scripts/build-tags.mjs                    # 只補還沒判定的
-//   node scripts/build-tags.mjs --tag pediatric    # 只跑單一標籤
-//   node scripts/build-tags.mjs --all              # 全部重判
-//   node scripts/build-tags.mjs --model <name>
+//   node --import tsx scripts/build-tags.mjs                    # 只補還沒判定的
+//   node --import tsx scripts/build-tags.mjs --tag pediatric    # 只跑單一標籤
+//   node --import tsx scripts/build-tags.mjs --all              # 全部重判
+//   node --import tsx scripts/build-tags.mjs --model <name>
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { createBibliographyIndex, enrichItems } from "../src/enrich.ts";
+import { normalizedTitle, overlayIds, uniquePapers } from "../src/identity.ts";
+import { publicationStatus } from "../src/publicationStatus.ts";
 
 const ARGS = process.argv.slice(2);
 const flag = (n) => ARGS.includes(n);
@@ -24,7 +27,6 @@ const value = (n, d) => (ARGS.indexOf(n) > -1 ? ARGS[ARGS.indexOf(n) + 1] : d);
 const INDEX_PATH = "public/data/reviews-index.json";
 const SUMMARY_PATH = "public/data/summaries.json";
 const OUT_PATH = "public/data/tags.json";
-const PMID_CACHE = "public/data/.pmid-cache.json";
 const MODEL = value("--model", "qwen3.8:27b-mlx");
 const ONLY = value("--tag", null);
 const REDO = flag("--all");
@@ -32,7 +34,6 @@ const OLLAMA = process.env.OLLAMA_HOST ?? "http://localhost:11434";
 const NCBI_GAP = 380;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const titleKey = (t) => String(t ?? "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
 const readJson = (p, f) => (existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : f);
 
 // ---------------------------------------------------------------- 標籤定義
@@ -95,21 +96,15 @@ if (!index) {
   console.error(`找不到 ${INDEX_PATH}`);
   process.exit(1);
 }
-const summaries = readJson(SUMMARY_PATH, { summaries: {} }).summaries;
-const pmidCache = readJson(PMID_CACHE, {});
-
-const unique = new Map();
-for (const item of index.items) {
-  const key = titleKey(item.title) || item.url;
-  const existing = unique.get(key);
-  if (!existing) unique.set(key, item);
-  else if (!existing.pmid && item.pmid) unique.set(key, item);
-}
-const papers = [...unique.entries()].map(([key, item]) => ({
-  key,
+const summaries = readJson(SUMMARY_PATH, { summaries: {} });
+const lookup = createBibliographyIndex(readJson("public/data/bibliography.json", { records: [] }).records);
+const papers = uniquePapers(enrichItems(index.items, summaries.summaries, {}, lookup, index.items, summaries.provenance))
+  .filter(item => overlayIds(item).length && publicationStatus(item)?.role !== "notice")
+  .map(item => ({
+  key: overlayIds(item)[0],
   item,
   // 前篩看得到的文字：標題、病名、中文摘要、既有標籤
-  text: [item.title, item.disease, summaries[key] ?? item.tldr, ...(item.themes ?? []), ...(item.populations ?? [])]
+  text: [item.title, item.disease, item.tldr, ...(item.themes ?? []), ...(item.populations ?? [])]
     .filter(Boolean)
     .join(" "),
 }));
@@ -200,15 +195,14 @@ for (const [name, spec] of Object.entries(selected)) {
 
   const candidates = papers.filter(
     (p) =>
-      !done.has(p.key) &&
-      !skipped.has(p.key) &&
+      !overlayIds(p.item).some(id => done.has(id) || skipped.has(id)) &&
       (spec.prefilter.test(p.text) ||
         spec.absorbs.some((t) => (p.item.populations ?? []).includes(t) || (p.item.themes ?? []).includes(t))),
   );
   console.log(`\n[${name}] ${spec.label}｜前篩候選 ${candidates.length} 篇`);
   if (!candidates.length) continue;
 
-  const needPmid = candidates.map((p) => p.item.pmid ?? pmidCache[p.key]).filter(Boolean);
+  const needPmid = candidates.map((p) => p.item.pmid).filter(Boolean);
   const { byPmid: abstracts, titles } = await fetchAbstracts(needPmid);
   console.log(`  取得摘要 ${abstracts.size} 篇`);
 
@@ -217,17 +211,10 @@ for (const [name, spec] of Object.entries(selected)) {
   let unknown = 0;
   const rejected = new Set(bucket.rejected ?? []);
   for (const [i, p] of candidates.entries()) {
-    const pmid = p.item.pmid ?? pmidCache[p.key];
-    // 沒有摘要時退回中文摘要；兩者皆無就跳過，不靠標題硬猜
-    // PMID 不是資料自帶的就要確認抓回來的是同一篇——反查有可能配到別的文獻，
-    // 拿錯摘要會直接導致分類錯誤。對不上就退回中文摘要，不用那份摘要原文。
-    let abstract = pmid ? abstracts.get(pmid) : undefined;
-    if (abstract && !p.item.pmid) {
-      const a = titleKey(titles.get(pmid) ?? "");
-      const b = titleKey(p.item.title);
-      if (!a.startsWith(b.slice(0, 40)) && !b.startsWith(a.slice(0, 40))) abstract = undefined;
-    }
-    const evidence = abstract || summaries[p.key] || p.item.tldr;
+    const pmid = p.item.pmid;
+    const abstract = pmid && normalizedTitle(titles.get(pmid) ?? "") === normalizedTitle(p.item.bibliography?.title || p.item.title)
+      ? abstracts.get(pmid) : undefined;
+    const evidence = abstract || p.item.tldr;
     if (!evidence) {
       unknown++;
       continue;

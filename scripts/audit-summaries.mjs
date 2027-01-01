@@ -1,23 +1,13 @@
 #!/usr/bin/env node
-// 稽核摘要是否張冠李戴。
-//
-// 853 篇裡有 651 篇的 PMID 不是資料自帶、而是靠 DOI 或標題反查補上的。反查有可能
-// 配到完全不同的文獻——實測曾出現「游泳者肩痛系統性回顧」配到「上海生態系統服務模擬」。
-// 產生腳本現在會驗證標題，這支是獨立的事後稽核，防止驗證邏輯再次失效而無人察覺。
-//
-// 「沒查到 PubMed 標題」不等於吻合：PubMed 暫時失敗或 PMID 已失效時要報成未完成，
-// 不能讓稽核在什麼都沒驗的情況下宣稱全部吻合。
-//
-// 用法：node scripts/audit-summaries.mjs
-// exit code：0 全部吻合｜1 有標題不吻合｜2 稽核未完成（無快取或有篇數查不到）
-
+// npm run audit:summaries
+// Compare each active overlay with the source record again. Do not infer a PMID
+// from an old title cache. Exit 1 on an identity conflict and 2 on missing data.
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
-import { titleKey } from "./lib/literature-keys.mjs";
-
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-const titlesMatch = (a, b) => a.startsWith(b.slice(0, 40)) || b.startsWith(a.slice(0, 40));
+import { XMLParser } from "fast-xml-parser";
+import { normalizedTitle } from "../src/identity.ts";
+import { buildReadiness } from "./build-readiness.ts";
+import { downloadPubmed, pubmedLinks } from "./build-publication-notices.ts";
 
 /** 依 PubMed 取回的標題把每篇分成吻合／不吻合／未查到。 */
 export function classifyAudit(risky, titles) {
@@ -25,9 +15,9 @@ export function classifyAudit(risky, titles) {
   const mismatched = [];
   const unresolved = [];
   for (const record of risky) {
-    const fetched = titleKey(titles.get(record.pmid) ?? "");
+    const fetched = normalizedTitle(titles.get(record.pmid) ?? "");
     if (!fetched) unresolved.push(record);
-    else if (titlesMatch(fetched, titleKey(record.item.title))) passed.push(record);
+    else if (fetched === normalizedTitle(record.item.title)) passed.push(record);
     else mismatched.push(record);
   }
   return { passed, mismatched, unresolved };
@@ -39,79 +29,68 @@ export function auditExitCode({ mismatched, unresolved }) {
   return 0;
 }
 
-async function fetchTitles(pmids) {
-  const url =
-    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi" +
-    `?db=pubmed&retmode=xml&rettype=abstract&id=${pmids.join(",")}`;
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`efetch HTTP ${res.status}`);
-  const xml = await res.text();
-  const titles = new Map();
-  for (const article of xml.split("<PubmedArticle>").slice(1)) {
-    const pmid = article.match(/<PMID[^>]*>(\d+)<\/PMID>/)?.[1];
-    const title = (article.match(/<ArticleTitle[^>]*>([\s\S]*?)<\/ArticleTitle>/)?.[1] ?? "")
-      .replace(/<[^>]+>/g, "")
-      .replace(/\s+/g, " ")
-      .trim();
-    if (pmid && title) titles.set(pmid, title);
+const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: "@", parseTagValue: false,
+  processEntities: false, stopNodes: ["*.article-title"] });
+
+export function pmcSource(xml, id) {
+  const meta = parser.parse(xml).article?.front?.["article-meta"];
+  const ids = [meta?.["article-id"]].flat().filter(Boolean);
+  const value = type => ids.find(x => x["@pub-id-type"] === type)?.["#text"];
+  const pmc = String(value("pmcid") || value("pmc") || "").replace(/^PMC/i, "");
+  if ("PMC" + pmc !== id || !meta?.abstract) return;
+  return { pmcid: id, title: meta["title-group"]?.["article-title"], doi: value("doi")?.toLowerCase() };
+}
+async function readPmc(id) {
+  if (!/^PMC\d+$/.test(id)) return;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt) await new Promise(resolve => setTimeout(resolve, 2000 * attempt));
+    try {
+      const response = await fetch("https://www.ebi.ac.uk/europepmc/webservices/rest/" + id + "/fullTextXML", {
+        signal: AbortSignal.timeout(25000)
+      });
+      if (response.ok) return pmcSource(await response.text(), id);
+      if (response.status < 500 && response.status !== 429) return;
+    } catch { /* Timeouts remain unresolved after the last retry. */ }
   }
-  return titles;
+}
+
+export async function auditEvidence(papers, lookup = downloadPubmed, pmc = readPmc) {
+  const records = new Map();
+  const active = papers.filter(p => p.summaryOverlay === "available" || p.reasons.includes("source-identity-mismatch"));
+  const ids = [...new Set(active.map(p => p.identifiers.pmid).filter(Boolean))];
+  for (let i = 0; i < ids.length; i += 85) {
+    const batch = ids.slice(i, i + 85);
+    try {
+      const rows = pubmedLinks(await lookup(batch));
+      if (rows.length !== batch.length || new Set(rows.map(r => r.pmid)).size !== batch.length ||
+          rows.some(x => !batch.includes(x.pmid))) continue;
+      for (const row of rows) records.set(row.pmid, row);
+    } catch { /* A failed batch is unresolved, never a pass. */ }
+  }
+  const result = { passed: [], mismatched: [], unresolved: [] };
+  for (const paper of active) {
+    const { pmid, pmcid, doi } = paper.identifiers;
+    if (paper.reasons.includes("source-identity-mismatch")) { result.mismatched.push(paper.key); continue; }
+    let source = records.get(pmid);
+    if (!pmid && pmcid) {
+      try { source = await pmc(pmcid); } catch { /* Keep unresolved below. */ }
+    }
+    if (!paper.summaryEvidence || !source?.title || (doi && !source.doi)) result.unresolved.push(paper.key);
+    else if ((doi && doi !== source.doi) || (pmid ? pmid !== source.pmid : pmcid !== source.pmcid)
+        || normalizedTitle(paper.title) !== normalizedTitle(source.title)) result.mismatched.push(paper.key);
+    else result.passed.push(paper.key);
+  }
+  return result;
 }
 
 async function main() {
-  const index = JSON.parse(readFileSync("public/data/reviews-index.json", "utf8"));
-  const summaries = JSON.parse(readFileSync("public/data/summaries.json", "utf8")).summaries;
-  let cache;
-  try {
-    cache = JSON.parse(readFileSync("public/data/.pmid-cache.json", "utf8"));
-  } catch {
-    console.error("⚠️ 找不到 PMID 快取，無法稽核反查結果（本機跑過 npm run summaries 才會有）——稽核未完成");
-    process.exit(2);
-  }
-
-  const unique = new Map();
-  for (const item of index.items) {
-    const key = titleKey(item.title) || item.url;
-    if (!unique.has(key)) unique.set(key, item);
-    else if (!unique.get(key).pmid && item.pmid) unique.set(key, item);
-  }
-
-  // 只查「PMID 非資料自帶」的——自帶的不可能配錯
-  const risky = [...unique.entries()]
-    .filter(([key, item]) => !item.pmid && cache[key] && summaries[key])
-    .map(([key, item]) => ({ key, item, pmid: cache[key] }));
-
-  console.log(`稽核 ${risky.length} 篇反查取得 PMID 的摘要…`);
-
-  const titles = new Map();
-  for (let i = 0; i < risky.length; i += 150) {
-    const batch = risky.slice(i, i + 150);
-    try {
-      for (const [pmid, title] of await fetchTitles(batch.map((x) => x.pmid))) titles.set(pmid, title);
-    } catch (e) {
-      console.log(`  ⚠️ efetch 批次失敗（${e.message}），此批列為未完成`);
-    }
-    await sleep(400);
-  }
-
-  const result = classifyAudit(risky, titles);
-  if (result.mismatched.length) {
-    console.log(`❌ ${result.mismatched.length} 篇標題不吻合：`);
-    for (const { item, pmid } of result.mismatched) {
-      console.log(`  · 資料  ：${item.title.slice(0, 70)}`);
-      console.log(`    PubMed：${titles.get(pmid).slice(0, 70)}`);
-    }
-    console.log("\n修法：刪掉這些 key 的摘要與 .pmid-cache.json 條目，再跑 npm run summaries");
-  }
-  if (result.unresolved.length) {
-    console.log(`⚠️ ${result.unresolved.length} 篇查不到 PubMed 標題，未完成稽核（PMID：${result.unresolved.slice(0, 10).map((r) => r.pmid).join(", ")}${result.unresolved.length > 10 ? "…" : ""}）`);
-  }
-  if (!result.mismatched.length && !result.unresolved.length) {
-    console.log(`✅ ${result.passed.length} 篇全部吻合，沒有張冠李戴的摘要`);
-  }
-  process.exit(auditExitCode(result));
+  const read = name => JSON.parse(readFileSync("public/data/" + name + ".json", "utf8"));
+  const data = buildReadiness(read("reviews-index"), read("bibliography"), read("summaries"));
+  const result = await auditEvidence(data.papers);
+  console.log("逐篇核對摘要來源識別與篇名。吻合", result.passed.length, "不符", result.mismatched.length, "無法完成", result.unresolved.length);
+  for (const group of ["mismatched", "unresolved"]) if (result[group].length) console.log(group, result[group].slice(0, 20));
+  if (!result.passed.length && !result.mismatched.length) process.exitCode = 2;
+  else process.exitCode = auditExitCode(result);
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  await main();
-}
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

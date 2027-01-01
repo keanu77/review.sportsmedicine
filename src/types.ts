@@ -38,8 +38,9 @@ export interface Item {
   populations: string[];
   /** 僅新增清單有：去重時合併的多個疾病標籤 */
   diseases?: string[];
-  /** 摘要來源。"local-llm" 代表由本機模型自 PubMed 摘要生成，UI 會標示 */
+  /** Historical model flag. Per-record source details come from the summary overlay. */
   tldrSource?: "local-llm" | string;
+  summaryEvidence?: SummaryEvidence;
 }
 
 export interface FullTextMetadata {
@@ -80,10 +81,10 @@ export interface BibliographyEntry {
   volume?: string | null;
   issue?: string | null;
   pages?: string | null;
-  source: "Europe PMC" | "Crossref";
+  source: "Europe PMC" | "Crossref" | "BJSM Blog" | "AAOS";
   sourceUrl: string;
   verifiedAt: string;
-  matchMethod: "identifier" | "exact-title-year";
+  matchMethod: "identifier" | "exact-title-year" | "publisher-url";
   fullText?: FullTextMetadata;
   abstract?: SourceAbstract | null;
 }
@@ -115,14 +116,25 @@ export interface ReviewsData {
 /**
  * 中文摘要疊加層 public/data/summaries.json。
  * 獨立成一個檔是因為 reviews-index.json 每月會被上游整檔覆蓋，
- * 摘要寫回去下次同步就消失。鍵為正規化標題。
+ * 摘要寫回去下次同步就消失。新資料依 DOI、PMID 或 PMCID 比對。
  */
+export interface SummaryEvidence {
+  basis: "pubmed-abstract" | "pubmed-record" | "pmc-abstract" | "pmc-text" | "europepmc-abstract" | "publisher-abstract" | "publisher-text";
+  pmid?: string;
+  pmcid?: string;
+  doi?: string;
+  /** A later bibliographic match cannot establish what the original generator saw. */
+  trace?: "retrospective";
+  sourceUrl: string;
+  sourceVerifiedAt: string;
+}
+
 export interface SummariesData {
   generatedAt: string | null;
   model: string;
   count: number;
   summaries: Record<string, string>;
-  provenance?: Record<string, { sourceUrl: string; sourceVerifiedAt: string; generatedAt: string; model: string;
+  provenance?: Record<string, Partial<SummaryEvidence> & { sourceUrl: string; sourceVerifiedAt: string; generatedAt?: string; model?: string;
     sourceEdit?: { editedAt: string; reason: string } }>;
   attempts?: Record<string, { status: "generated" | "blocked" | "failed"; reason?: string; checkedAt: string }>;
 }
@@ -138,6 +150,15 @@ export interface ReadinessRecord {
   missing: string[];
   reasons: string[];
   sourceUrl?: string;
+  identifiers: { doi: string | null; pmid: string | null; pmcid: string | null };
+  sourceVerifiedAt?: string;
+  abstractExtent: "full" | "excerpt" | "record-only" | "missing";
+  summaryOrigin: "documented" | "retrospective" | "record-only" | "legacy" | "upstream" | "missing";
+  summaryEvidence?: SummaryEvidence;
+  summaryReview?: { category: string; reason: string; checkNumbers: boolean };
+  sameTitle?: "resolved" | "pending";
+  publication?: { label: string; role: "notice" | "article"; verifiedAt?: string; related: string[] };
+  publicationChecked: boolean;
 }
 
 export interface ReadinessData {
@@ -149,11 +170,15 @@ export interface ReadinessData {
   counts: {
     total: number; bibliographyVerified: number; bibliographyUnresolved: number;
     abstractVerified: number; abstractMissing: number; abstractFull: number; abstractExcerpt: number;
-    summariesAvailable: number; summaryBacklog: number; summaryReady: number; summaryBlocked: number;
+    summariesAvailable: number; summaryBacklog: number; summaryReady: number; summaryBlocked: number; correspondenceGuides: number;
     overlaySummariesAvailable: number; overlaySummaryBacklog: number;
     missingAuthors: number; missingIdentifiers: number; missingDate: number;
     fullTextVerified: number; fullTextInferred: number; fullTextUnknown: number;
     conflictedTitleKeys: number;
+    resolvedSameTitle: number; pendingSameTitle: number; rejectedSummarySources: number;
+    summarySources: number; retrospectiveSources: number; upstreamSummaries: number; reviewFindings: number;
+    checkedPublications: number; publicationNotices: number; affectedPapers: number;
+    readingSummaries: number; recordOnly: number;
   };
   papers: ReadinessRecord[];
 }

@@ -5,6 +5,9 @@
 
 import type { Item } from "./types";
 import { doiOf } from "./identity";
+import { articleUrl, displayTitle } from "./catalogVerification";
+import { publicationStatus } from "./publicationStatus";
+import { publicationReference } from "../shared/publication-notices.mjs";
 export { doiOf } from "./identity";
 
 // source 有時是來源網域（jsams.org、journals.sagepub.com）而非期刊名。
@@ -20,6 +23,10 @@ function journalOf(item: Item): string {
   return source && !looksLikeDomain(source) ? source : "";
 }
 
+function publicationTitle(item: Item) {
+  return item.bibliography?.matchMethod === "publisher-url" ? item.bibliography.title : displayTitle(item);
+}
+
 // BibTeX 走 LaTeX，這些字元不跳脫會讓使用者的文件編譯失敗。
 function escapeBibTeX(text: string): string {
   return text.replace(/([&%$#_{}])/g, "\\$1").replace(/~/g, "\\textasciitilde{}");
@@ -27,36 +34,45 @@ function escapeBibTeX(text: string): string {
 
 /** Vancouver 風格的一行引用（無作者欄位時省略作者段）。 */
 export function toVancouver(item: Item): string {
-  const title = item.title.trim().replace(/\.$/, "");
+  const title = publicationTitle(item).trim().replace(/\.$/, "");
   const journal = journalOf(item);
   const doi = doiOf(item);
   const authors = (item.authors ?? []).filter(Boolean);
   const parts = [...(authors.length ? [`${authors.join(", ")}.`] : []), `${title}.`];
   if (journal) parts.push(`${journal}.`);
-  const publication = [item.year || "", item.volume ? `;${item.volume}` : "", item.issue ? `(${item.issue})` : "", item.pages ? `:${item.pages}` : ""].join("");
+  const online = item.bibliography?.matchMethod === "publisher-url";
+  const publication = [online ? item.firstPublicationDate || item.year : item.year || "", item.volume ? `;${item.volume}` : "", item.issue ? `(${item.issue})` : "", item.pages ? `:${item.pages}` : ""].join("");
   if (publication) parts.push(`${publication}.`);
   if (item.pmid) parts.push(`PMID: ${item.pmid}.`);
   if (item.pmcid) parts.push(`PMCID: ${item.pmcid}.`);
   if (doi) parts.push(`doi:${doi}`);
+  if (online) parts.push(item.url);
+  const note = publicationReference(publicationStatus(item));
+  if (note) parts.push(`[${note}]`);
   return parts.join(" ");
 }
 
 /** BibTeX 條目。key 用 PMID，沒有 PMID 才退回標題衍生的 slug。 */
 export function toBibTeX(item: Item): string {
+  const format = item.bibliography?.source === "BJSM Blog" ? "misc" : item.bibliography?.source === "AAOS" ? "techreport" : "article";
   const key =
     item.pmid ??
-    item.title
+    publicationTitle(item)
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "")
       .slice(0, 24) ??
     "review";
   const doi = doiOf(item);
   const fields: [string, string | number][] = [
-    ["title", `{${escapeBibTeX(item.title.trim())}}`],
+    ["title", `{${escapeBibTeX(publicationTitle(item).trim())}}`],
   ];
   const journal = journalOf(item);
-  if (item.authors?.length) fields.push(["author", `{${item.authors.map(escapeBibTeX).join(" and ")}}`]);
-  if (journal) fields.push(["journal", `{${escapeBibTeX(journal)}}`]);
+  if (item.authors?.length) {
+    const names = item.authors.map(escapeBibTeX).join(" and ");
+    fields.push(["author", format === "techreport" ? `{{${names}}}` : `{${names}}`]);
+  }
+  if (format === "techreport") fields.push(["institution", "{American Academy of Orthopaedic Surgeons}"]);
+  else if (journal) fields.push([format === "misc" ? "howpublished" : "journal", `{${escapeBibTeX(journal)}}`]);
   if (item.year) fields.push(["year", item.year]);
   if (item.volume) fields.push(["volume", `{${escapeBibTeX(item.volume)}}`]);
   if (item.issue) fields.push(["number", `{${escapeBibTeX(item.issue)}}`]);
@@ -64,9 +80,11 @@ export function toBibTeX(item: Item): string {
   if (doi) fields.push(["doi", `{${escapeBibTeX(doi)}}`]);
   if (item.pmid) fields.push(["pmid", `{${item.pmid}}`]);
   if (item.pmcid) fields.push(["pmcid", `{${item.pmcid}}`]);
-  fields.push(["url", `{${escapeBibTeX(item.freeUrl || item.url)}}`]);
+  fields.push(["url", `{${escapeBibTeX(item.freeUrl || articleUrl(item))}}`]);
+  const note = publicationReference(publicationStatus(item));
+  if (note) fields.push(["note", `{${escapeBibTeX(note)}}`]);
   const body = fields.map(([k, v]) => `  ${k} = ${v},`).join("\n");
-  return `@article{pmid${key},\n${body}\n}`;
+  return `@${format}{${item.pmid ? "pmid" : "review"}${key},\n${body}\n}`;
 }
 
 /**
@@ -101,10 +119,11 @@ export async function copyText(text: string): Promise<boolean> {
 /** RIS records use one physical line per field; imported text cannot inject extra tags. */
 export function toRIS(item: Item): string {
   const line = (value: string | number) => String(value).replace(/[\r\n\u0000-\u001f\u007f]+/g, " ").trim();
-  const fields: [string, string | number][] = [["TY", "JOUR"], ["TI", item.title]];
+  const type = item.bibliography?.source === "BJSM Blog" ? "ELEC" : item.bibliography?.source === "AAOS" ? "RPRT" : "JOUR";
+  const fields: [string, string | number][] = [["TY", type], ["TI", publicationTitle(item)]];
   for (const author of item.authors ?? []) if (author.trim()) fields.push(["AU", author]);
   const journal = journalOf(item);
-  if (journal) fields.push(["JO", journal]);
+  if (journal) fields.push([type === "JOUR" ? "JO" : "T2", journal]);
   if (item.year) fields.push(["PY", item.year]);
   if (item.volume) fields.push(["VL", item.volume]);
   if (item.issue) fields.push(["IS", item.issue]);
@@ -117,7 +136,9 @@ export function toRIS(item: Item): string {
   if (doi) fields.push(["DO", doi]);
   if (item.pmid) fields.push(["AN", `PMID:${item.pmid}`]);
   if (item.pmcid) fields.push(["AN", item.pmcid]);
-  fields.push(["UR", item.freeUrl || item.url]);
+  fields.push(["UR", item.freeUrl || articleUrl(item)]);
+  const note = publicationReference(publicationStatus(item));
+  if (note) fields.push(["N1", note]);
   return [...fields.map(([key, value]) => `${key}  - ${line(value)}`), "ER  -"].join("\r\n");
 }
 
@@ -130,11 +151,11 @@ export function toBibTeXBatch(items: Item[]): string {
   const keys = new Set<string>();
   return items.map((item, index) => {
     const original = toBibTeX(item);
-    const base = original.match(/^@article\{([^,]*),/)?.[1]?.replace(/[^a-zA-Z0-9:_-]/g, "") || `review${index + 1}`;
+    const base = original.match(/^@\w+\{([^,]*),/)?.[1]?.replace(/[^a-zA-Z0-9:_-]/g, "") || `review${index + 1}`;
     let key = base;
     let suffix = 2;
     while (keys.has(key)) key = `${base}_${suffix++}`;
     keys.add(key);
-    return original.replace(/^@article\{[^,]*,/, `@article{${key},`);
+    return original.replace(/^(@\w+\{)[^,]*,/, (_, prefix) => `${prefix}${key},`);
   }).join("\n\n");
 }

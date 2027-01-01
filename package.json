@@ -13,8 +13,10 @@
     "summaries": "node --import tsx scripts/build-summaries.mjs",
     "feed": "node scripts/build-feed.mjs",
     "test:smoke": "playwright test",
-    "tags": "node scripts/build-tags.mjs",
-    "audit:summaries": "node scripts/audit-summaries.mjs",
+    "tags": "node --import tsx scripts/build-tags.mjs",
+    "audit:summaries": "node --import tsx scripts/audit-summaries.mjs",
+    "data:notices": "node --import tsx scripts/build-publication-notices.ts",
+    "data:report": "node --import tsx scripts/monthly-report.ts",
     "worker": "node worker/cli.mjs",
     "test:server": "node --import tsx --test tests/server/*.test.mjs",
     "test:worker": "REVIEW_VOICE_FILE=/nonexistent/wu-voice.md node --test tests/worker/*.test.mjs",
@@ -55,5 +57,10 @@
   },
   "engines": {
     "node": ">=24"
+  },
+  "overrides": {
+    "miniflare": {
+      "ws": "8.23.4"
+    }
   }
 }
