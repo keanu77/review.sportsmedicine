@@ -5,287 +5,239 @@
   <link href="https://review.sportsmedicine.tw/feed.xml" rel="self"/>
   <link href="https://review.sportsmedicine.tw/"/>
   <id>https://review.sportsmedicine.tw/</id>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>運動醫學科 吳易澄醫師</name><uri>https://sportsmedicine.tw/</uri></author>
   <rights>書目 metadata 著作權屬各原始出版者；本 feed 僅供教育與研究參考，不構成診療建議。</rights>
   <entry>
-    <title>Diabetic foot disease</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43058134/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43058134</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>糖尿病足潰瘍患者約半數合併周邊動脈疾病，缺血會妨礙傷口癒合，潰瘍癒合後一年內復發率可達 40%。
-
-踝與足 · 糖尿病足</summary>
+    <title>The Use of Unloader Bracing in the Management of Knee Osteoarthritis: A Modified Delphi Consensus Study</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/42809374/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-42809374</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 膝骨關節炎</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Arthroscopic Assistance in the Surgical Management of Distal Radius Fractures Does Not Result in Superior Radiological and Functional Outcomes: A Systematic Review and Meta-analysis of Randomized Controlled Trials</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43127134/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43127134</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>腕與手 · 遠端橈骨骨折</summary>
+    <category term="腕與手"/>
+  </entry>
+  <entry>
+    <title>Diagnosis, outcome measures and study reporting in patellar tendinopathy: a systematic review for clinical translation</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43085803/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43085803</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 膝關節疼痛</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Appraisal of Clinical Practice Guideline: clinical practice guideline for physical therapist management of total knee arthroplasty: revision 2026</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43193262/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43193262</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 全膝關節置換術</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Comment on: &quot;A Systematic Review with Meta-analysis of the Association Between Changes in Muscle Strength and Clinical Outcome Changes in Patellofemoral Pain&quot;: Trial-Arm Associations Are Not Participant-Level Associations</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43164955/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43164955</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 髕股疼痛症候群</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Response to: Comment on &quot;A Systematic Review with Meta-analysis of the Association Between Changes in Muscle Strength and Clinical Outcome Changes in Patellofemoral Pain&quot;</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43164954/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43164954</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 髕股疼痛症候群</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Female-Specific Clinical Risk Factors Associated With Hip Osteoarthritis: A Systematic Review</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43114955/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43114955</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>髖與鼠蹊 · 髖關節骨關節炎</summary>
+    <category term="髖與鼠蹊"/>
+  </entry>
+  <entry>
+    <title>Assessing Comparator Interventions in Trials in People With Plantar Heel Pain: A Scoping Review of Usual Care and Guideline Concordance</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43114958/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43114958</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>踝與足 · 足底筋膜炎</summary>
     <category term="踝與足"/>
   </entry>
   <entry>
-    <title>Force and Power Testing in Anterior Cruciate Ligament Reconstruction Literature: A Scoping Review</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43066901/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43066901</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>前十字韌帶重建後的肌力與功率測試以等速肌力儀最常見，但各研究使用的測試流程和評估指標差異大。
-
-膝 · 前十字韌帶損傷</summary>
+    <title>Peptide Supplements and Their Therapeutic Applications in Sports Medicine</title>
+    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13812417/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-42578445</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 膝關節疼痛</summary>
     <category term="膝"/>
   </entry>
   <entry>
-    <title>Curcuma longa (turmeric) or its active ingredients for osteoarthritis</title>
-    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13781522/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43051256</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>低確定性證據顯示，膝骨關節炎患者口服薑黃製劑三個月內，疼痛、功能與生活品質可能與安慰劑組相近，安全性仍不確定。
-
-膝 · 膝骨關節炎 · 髖關節骨關節炎</summary>
+    <title>Ramp Lesions Increase Anterior Tibial Translation and Internal Rotation in Anterior Cruciate Ligament-Deficient Knees: A Systematic Review and Meta-analysis of Biomechanical Studies</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43242243/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43242243</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 前十字韌帶損傷</summary>
     <category term="膝"/>
   </entry>
   <entry>
-    <title>Effects of Exercise Type and Duration on Pain, Function, and Quality of Life in Patients With Knee Osteoarthritis: A Systematic Review With Bayesian Network Meta-Analysis</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42966901/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42966901</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>膝骨關節炎的網路統合分析顯示，療程在 12 週內的有氧合併阻力訓練，止痛效果估計值最大，但證據確定性低。
-
-膝 · 膝骨關節炎</summary>
-    <category term="膝"/>
+    <title>Rotator Cuff Tears Part II: Subscapularis Repair, Augmentation, and Tendon Transfer-An International Expert Consensus Statement</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/42770381/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-42770381</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>肩 · 反式全肩關節置換術</summary>
+    <category term="肩"/>
   </entry>
   <entry>
-    <title>Can Clinicians Predict Which Patients Respond Best to a Specific Treatment? A Systematic Review of Low Back Pain Moderators in Primary Care</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42966898/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42966898</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>基層醫療中，尚無可靠證據能根據非特異性下背痛患者的個人特徵，預測哪種治療對其效果較好。
-
-腰椎 · 下背痛</summary>
-    <category term="腰椎"/>
+    <title>Rotator Cuff Tears Part I: Diagnosis, Nonoperative Management, and Repair of Posterosuperior Tears-An International Expert Consensus Statement</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/42770373/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-42770373</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>肩 · 反式全肩關節置換術</summary>
+    <category term="肩"/>
   </entry>
   <entry>
-    <title>A comparison of the efficacy and safety of direct oral anticoagulants with low molecular weight heparin for venous thromboembolism prophylaxis after total hip arthroplasty : a systematic review and meta-analysis</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42966367/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42966367</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>擇期全髖關節置換術後，與低分子量肝素相比，直接口服抗凝血劑組靜脈血栓栓塞較少、整體出血較多，但限用英國核准藥物與劑量時出血差異不顯著。
-
-髖與鼠蹊 · 全髖關節置換術</summary>
+    <title>Rotator Cuff Consensus Part III: Reverse Total Shoulder Arthroplasty, Revisions, Rehabilitation, and Follow-Up-An International Consensus Expert Statement</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/42742935/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-42742935</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>肩 · 反式全肩關節置換術</summary>
+    <category term="肩"/>
+  </entry>
+  <entry>
+    <title>High Return to Sport in High-Level and Elite Athletes After Hip Arthroscopy: A Systematic Review</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43183157/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43183157</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>髖與鼠蹊 · 股骨髖臼夾擠症候群 · 髖關節鏡手術 · 全髖關節置換術</summary>
     <category term="髖與鼠蹊"/>
   </entry>
   <entry>
-    <title>Radiation in Spine Care: A Comprehensive Review of Radiation Sources, Emerging Technology, Cancer Risk, and Radiation Stewardship</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43020286/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43020286</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>脊椎照護回顧指出，相同輻射劑量下的致癌風險因年齡與性別而異，作者提出合計術前、術中與術後輻射劑量的做法。
-
-胸椎 · 青少年特發性脊柱側彎</summary>
-    <category term="胸椎"/>
-  </entry>
-  <entry>
-    <title>The Molecular Basis of Intervertebral Disc Degeneration: An Updated Narrative Literature Review</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43020285/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43020285</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>敘事回顧指出，細胞外基質代謝失衡、發炎及細胞老化都與椎間盤退化有關，椎間盤的生化環境仍限制生物療法的應用。
-
-腰椎 · 椎間盤退化</summary>
-    <category term="腰椎"/>
-  </entry>
-  <entry>
-    <title>Capsular Repair During Hip Arthroscopy for Femoroacetabular Impingement Syndrome Improves Revision Rates and Hip Outcome Score Result but Not Overall Patient-Reported Outcomes: A Systematic Review and Meta-analysis of Randomized Clinical Trials</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42995411/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42995411</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>股骨髖臼夾擠症候群患者接受髖關節鏡手術時，縫合關節囊者再次手術較少，但多數患者自評量表得分與未縫合者無顯著差異。
-
-髖與鼠蹊 · 股骨髖臼夾擠症候群 · 髖關節鏡手術 · 全髖關節置換術</summary>
+    <title>Capsular Repair Improves 2-Year Activities of Daily Living After Hip Arthroscopy With Interportal Capsulotomy for Femoroacetabular Impingement: A Systematic Review and Meta-analysis of Randomized Controlled Trials</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43165512/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43165512</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>髖與鼠蹊 · 股骨髖臼夾擠症候群 · 髖關節鏡手術</summary>
     <category term="髖與鼠蹊"/>
   </entry>
   <entry>
-    <title>The Current Landscape of Fragility Fracture Care in the People's Republic of China</title>
-    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13750814/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42789679</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>中國脆弱性骨折照護回顧指出，患者常合併肌少症，骨科與老年醫學團隊共同照護是髖部脆弱性骨折處置的重要環節。
-
-髖與鼠蹊 · 全髖關節置換術</summary>
+    <title>Improved Outcomes and High Return-to-Play Rates After Combined Hip Arthroscopy and Athletic Pubalgia Surgery in Athletes: A Systematic Review</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43257050/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43257050</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>髖與鼠蹊 · 髖關節鏡手術</summary>
     <category term="髖與鼠蹊"/>
   </entry>
   <entry>
-    <title>Growth disturbance following anterior cruciate ligament reconstruction with or without lateral extra-articular procedures in skeletally immature patients: A systematic review and meta-analysis</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43076101/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43076101</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>骨骼尚未成熟者接受前十字韌帶重建時，加做外側關節外手術與否，膝外翻風險無顯著差異，但僅兩項研究可合併分析。
-
-膝 · 前十字韌帶損傷</summary>
-    <category term="膝"/>
-  </entry>
-  <entry>
-    <title>A narrative review on the translational and clinical application of platelet-rich plasma, bone marrow concentrate and microfragmented adipose tissue for meniscal tears</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43007302/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43007302</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>半月板撕裂的敘事回顧顯示，目前缺乏一致證據證明高濃度血小板血漿、骨髓抽吸濃縮液或微碎脂肪組織優於標準治療。
-
-膝 · 半月板撕裂</summary>
-    <category term="膝"/>
-  </entry>
-  <entry>
-    <title>The 2026 ESSKA-ESA formal consensus on partial-thickness posterosuperior rotator cuff tears (Part 2): Treatment strategies, rehabilitation, return to sport and complications</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42766425/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42766425</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>歐洲共識指出，後上方旋轉肌袖關節面側部分撕裂若採經腱修補，比先轉為全層撕裂再修補更容易出現術後僵硬。
-
-肩 · 旋轉肌袖撕裂</summary>
-    <category term="肩"/>
-  </entry>
-  <entry>
-    <title>Defining the terminology of hip and groin pain in 2026: A scoping review of consensus statements</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43024645/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43024645</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>九份共識文件對活躍青壯年髖關節相關疼痛的命名與分類較一致，對鼠蹊部疼痛的用語及分類則分歧較大。
-
-髖與鼠蹊 · 股骨髖臼夾擠症候群</summary>
+    <title>Obese Patients Achieve Inferior Outcomes Compared With Nonobese Patients After Hip Arthroscopy: A Systematic Review</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43123670/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43123670</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>髖與鼠蹊 · 髖關節鏡手術 · 全髖關節置換術</summary>
     <category term="髖與鼠蹊"/>
   </entry>
   <entry>
-    <title>Prevalence, progression and factors associated with contralateral rotator cuff tears in patients treated for unilateral symptomatic non-traumatic rotator cuff tears: A scoping review</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43064012/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43064012</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>單側有症狀的非外傷性旋轉肌袖撕裂患者中，對側撕裂盛行率為 8.7% 至 67.3%，撕裂擴大不一定伴隨疼痛。
-
-肩 · 旋轉肌袖撕裂 · 肩痛</summary>
+    <title>Letter to the editor in response to ''Letter to the Editor: Comparison of the efficacy of hyaluronic acid vs corticosteroids, platelet-rich plasma, and physical therapy in chronic shoulder pain: a systematic review and a frequentist network meta-analysis.''</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43192692/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43192692</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>肩 · 肩痛</summary>
     <category term="肩"/>
   </entry>
   <entry>
-    <title>Platelet-Rich Plasma versus Corticosteroid Injections for Subacromial Impingement Syndrome: Systematic Review and Meta-analysis</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42988205/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42988205</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>肩峰下夾擠症候群患者接受高濃度血小板血漿或類固醇注射後，短期與中期疼痛分數無顯著差異，但研究間異質性高。
-
-肩 · 肩痛</summary>
+    <title>Effect of transcranial direct current stimulation in patients with low back pain: A systematic review and three-level meta-analysis</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43198762/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43198762</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>腰椎 · 下背痛</summary>
+    <category term="腰椎"/>
+  </entry>
+  <entry>
+    <title>Low graft rerupture and revision rates at mid- to long-term follow-up after combined anterior cruciate ligament reconstruction and lateral extra-articular tenodesis in athletes: A systematic review and meta-analysis</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43230929/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43230929</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 前十字韌帶損傷</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Lateral extra-articular procedures are associated with lower study-defined failure rates and postoperative laxity after revision anterior cruciate ligament reconstruction: A systematic review with pairwise and exploratory network meta-analysis</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43202803/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43202803</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 前十字韌帶損傷</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>In vivo tibiofemoral kinematics after total knee arthroplasty across implant philosophies: A systematic review of model-based radiostereometric analysis and radiographic three-dimensional-to-two-dimensional model-tracking studies</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43258085/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43258085</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 全膝關節置換術</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Clinical and biomechanical outcomes following posterior cruciate ligament reconstruction and repair with suture tape augmentation: A systematic review and meta-analysis</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43158040/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43158040</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 後十字韌帶損傷</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Low consistency of clinical outcome reporting in anterior shoulder instability literature: A systematic review</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43162349/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43162349</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>肩 · 肩關節前向不穩定</summary>
     <category term="肩"/>
   </entry>
   <entry>
-    <title>Prevalence and Characteristics of Asymptomatic Findings on Shoulder Magnetic Resonance Imaging (MRI): A Systematic Review</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43110193/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43110193</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>系統性回顧發現，無症狀肩膀的磁振造影也可見盂唇撕裂（25.9%）及旋轉肌袖撕裂（11%），各研究盛行率差異大。
-
-肩 · 肩關節骨關節炎</summary>
+    <title>Psychological Factors and Return to Sport After Primary Anterior Cruciate Ligament Reconstruction: A Systematic Review</title>
+    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13899378/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43230508</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 前十字韌帶損傷</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Return to Sport After Anterior Cruciate Ligament Reconstruction: Evolving Evidence on Criteria, Timing, and Risk Management</title>
+    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13877527/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43194549</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>膝 · 前十字韌帶損傷</summary>
+    <category term="膝"/>
+  </entry>
+  <entry>
+    <title>Smoking-induced intervertebral disc degeneration: a narrative review of endplate dysfunction, cellular stress, matrix dysregulation and pain sensitisation</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43197059/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43197059</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>腰椎 · 下背痛 · 椎間盤退化</summary>
+    <category term="腰椎"/>
+  </entry>
+  <entry>
+    <title>Psychosocial prognostic factors for pain and disability following minimally invasive interventional procedures in chronic low back pain: a systematic review and meta-analysis</title>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43197056/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43197056</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>腰椎 · 下背痛</summary>
+    <category term="腰椎"/>
+  </entry>
+  <entry>
+    <title>Surgical Management of Anterior Shoulder Instability in Contact and Collision Athletes: A Scoping Review of Procedure Selection, Clinical Outcomes, and Return to Sport</title>
+    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13917858/"/>
+    <id>https://review.sportsmedicine.tw/#pmid-43255817</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>肩 · 肩關節前向不穩定</summary>
     <category term="肩"/>
-  </entry>
-  <entry>
-    <title>Factors Associated with Functional Improvement After Reverse Shoulder Arthroplasty: A Comprehensive Systematic Review and Meta-analysis</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42988204/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42988204</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>反式全肩關節置換術後，曾接受肩部手術者的功能改善幅度較小，肱骨端採骨水泥固定者的 Constant 評分改善幅度較大。
-
-肩 · 反式全肩關節置換術</summary>
-    <category term="肩"/>
-  </entry>
-  <entry>
-    <title>Prognostic factors and prognostic models for recovery and treatment response in patients with painful cervical radiculopathy: a systematic review</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43073357/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43073357</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>針對伴隨疼痛的頸椎神經根病變，系統性回顧找出五個預測恢復或治療反應的模型，均未經外部驗證。
-
-頸椎 · 頸椎神經根病變</summary>
-    <category term="頸椎"/>
-  </entry>
-  <entry>
-    <title>Scoliosis and kyphosis management: current strategies and a proposed closed-loop intelligent wearable system</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43108119/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43108119</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>針對脊椎側彎與後凸，敘事回顧提出以即時感測回饋協調背架與神經肌肉電刺激的構想，尚待臨床前及臨床驗證。
-
-胸椎 · 青少年特發性脊柱側彎</summary>
-    <category term="胸椎"/>
-  </entry>
-  <entry>
-    <title>MRI-assessed paravertebral lumbar muscles and perceived disability in chronic low back pain: a scoping review</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43073358/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43073358</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>慢性非特異性下背痛患者的磁振造影研究中，腰椎旁肌肉脂肪含量及橫截面積與自評失能程度的關聯不一致。
-
-腰椎 · 下背痛</summary>
-    <category term="腰椎"/>
-  </entry>
-  <entry>
-    <title>The clinical use and applicability of magnetic resonance spectroscopy of the discovertebral segment: a scoping review</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42970112/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42970112</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>磁振頻譜分析可非侵入性評估椎間盤與鄰近椎體的生化指標，但研究少且方法不一，對下背痛的臨床意義仍不明確。
-
-腰椎 · 下背痛</summary>
-    <category term="腰椎"/>
-  </entry>
-  <entry>
-    <title>Inflammation-lipid interactions during intervertebral disc degeneration</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/42965671/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-42965671</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>椎間盤退化研究顯示，脂質異常可能引發發炎反應，但證據多來自細胞與動物實驗，尚無法確立人體中的因果關係。
-
-腰椎 · 椎間盤退化</summary>
-    <category term="腰椎"/>
-  </entry>
-  <entry>
-    <title>Paraspinal muscle radiomics from MRI alone or combined with CT for predicting outcomes after degenerative lumbar spine surgery: a scoping review</title>
-    <link href="https://pubmed.ncbi.nlm.nih.gov/43037685/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43037685</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>以脊椎旁肌肉影像組學預測腰椎退化性疾病術後結果的六項回溯性研究中，僅兩項經外部驗證，額外預測價值仍不明確。
-
-腰椎 · 腰椎退化性疾病</summary>
-    <category term="腰椎"/>
-  </entry>
-  <entry>
-    <title>Sex Does Not Influence Graft Failure or Functional Recovery After Anterior Cruciate Ligament Reconstruction: A Systematic Review and Meta-Analysis</title>
-    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13775940/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43048608</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>統合分析顯示，前十字韌帶重建後，男女的移植物失敗率和重返運動率均無顯著差異，膝關節功能恢復也相近。
-
-膝 · 前十字韌帶損傷</summary>
-    <category term="膝"/>
-  </entry>
-  <entry>
-    <title>Controversies in PCL Reconstruction: Why Does PCL Reconstruction Still Underperform? Failure Mechanisms, Residual Laxity, and a Risk Management Framework: A Current Concepts Review</title>
-    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13775200/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43048152</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>後十字韌帶重建的敘事回顧指出，膝後外側角功能不全未處理、脛骨後傾角偏小及復健時的移植物負荷都可能影響術後穩定性。
-
-膝 · 前十字韌帶損傷 · 後十字韌帶損傷</summary>
-    <category term="膝"/>
-  </entry>
-  <entry>
-    <title>The Application of Machine Learning in Sports Medicine: A Scoping Review</title>
-    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13775244/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43048126</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>運動醫學的機器學習研究多聚焦於前十字韌帶重建與髖關節鏡手術，模型常缺乏外部驗證，臨床價值仍待確認。
-
-膝 · 前十字韌帶損傷 · 髖關節鏡手術</summary>
-    <category term="膝"/>
-  </entry>
-  <entry>
-    <title>Surgical Reconstruction of the Lateral Patellofemoral Restraint Complex for Medial Patellar Instability: A Systematic Review of Techniques and Clinical Outcomes</title>
-    <link href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13769823/"/>
-    <id>https://review.sportsmedicine.tw/#pmid-43036448</id>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>部分髕骨內側不穩定患者在重建髕股關節外側穩定結構後功能改善，但研究樣本小且多缺乏對照，難以比較術式或確定療效。
-
-膝 · 髕骨不穩定</summary>
-    <category term="膝"/>
   </entry>
 </feed>
